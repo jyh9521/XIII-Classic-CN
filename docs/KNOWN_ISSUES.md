@@ -4,8 +4,8 @@
 
 ## XCN-1 显示缩放不是 100% 时画面显示不全
 
-- 状态：fix_pending_verification；严重程度：high
-- 归因：localization（补丁带的插件），置信度 high_confidence_deduction
+- 状态：verified（200% 缩放下画面完整；其他比例未测）；严重程度：high
+- 归因：localization（补丁带的插件），置信度 verified
 - 环境：Windows 11，2880×1800，显示缩放 200%，Mongoose Fix 无边框模式
 - 现象：主菜单放大，只看得到左上部分；中文能显示
 - 证据：测试截图；插件日志显示 `Display: 2880x1800 borderless`
@@ -21,6 +21,14 @@
 - 证据：日志 `HudScale: the interface text path was not found, menu text stays at its font size`
 - 原因：中文模块先挂钩 DrawString，HudScale 按特征码找不到函数
 - 修复：e26e363 起 HudScale 改用中文模块记下的地址。待重测确认日志不再有这行
+
+## XCN-8 对话气泡文字重叠、出现 #N 和 #C
+
+- 状态：fix_pending_verification；严重程度：critical
+- 归因：localization，置信度 verified（字节码反汇编与截图一致）
+- 现象：同一句话在气泡里重叠画好几遍，行首出现 `#N`，文字超出气泡，气泡左侧还有一层文字
+- 原因：HUD 脚本按空格切词换行，中文没有空格，见 [TECHNICAL](../TECHNICAL.md#断行)
+- 修复：构建时在汉字后插入不占宽度的断行点，同时收紧汉字字距。待重测
 
 ## XCN-3 MenuScale 丢弃 4 处缩放点
 

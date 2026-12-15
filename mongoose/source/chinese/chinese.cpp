@@ -17,6 +17,12 @@
 // DrawString splits the string into ASCII runs, which the original draws, and glyphs, drawn here
 // from the atlases in XIIIChinese.u through the same FCanvasUtil the original uses. hudscale wraps
 // this hook, so glyph quads get the interface scale the same way the font's own quads do.
+//
+// Line breaks: the HUD scripts wrap by cutting at spaces, so the build puts a space after every
+// glyph where a line may end (tools/cnencoding.py). A space that directly follows a glyph has no
+// width and is not drawn. CharSize sees one byte at a time, but every caller measures a string
+// front to back, so it remembers the byte before. Lead 0xBF is not a glyph block: 0xBF 0xC0 is a
+// narrow blank the build uses where the translation itself leaves a gap after a glyph.
 
 #define WIN32_LEAN_AND_MEAN
 #include <Windows.h>
@@ -44,6 +50,11 @@ namespace
     constexpr uint8_t nLead0 = 0x80;
     constexpr uint8_t nTrail0 = 0xC0;
     constexpr int nSpan = 64;
+    constexpr uint8_t nLeadMarks = 0xBF;
+    // Glyph pitch in 1/64 of the line height: the glyph is drawn 50/64 tall, so 56 leaves a small gap.
+    constexpr int nPitch = 56;
+    constexpr int nThinPitch = 16;
+    uint8_t nPrevMeasured = 0;
 
     // UCanvas, from UCanvas::WrappedPrint and the original DrawString.
     constexpr auto nOffsetSpaceX = 0x2C;
@@ -179,6 +190,13 @@ namespace
                 continue;
             }
 
+            if (nCode == 0x2005)
+            {
+                out.push_back(static_cast<char>(nLeadMarks));
+                out.push_back(static_cast<char>(nTrail0));
+                continue;
+            }
+
             auto it = glyphs.mIndex.find(nCode);
             if (it == glyphs.mIndex.end())
             {
@@ -295,10 +313,14 @@ namespace
     void __cdecl CharSize(void* pFont, int c, int* pW, int* pH)
     {
         c &= 0xFF;
+        const auto nPrev = nPrevMeasured;
+        nPrevMeasured = static_cast<uint8_t>(c);
 
         if (c < nLead0 || !bReady)
         {
             CallCharSize(pFont, c, pW, pH);
+            if (c == ' ' && nPrev >= nTrail0 && bReady)
+                *pW = 0;
             return;
         }
 
@@ -316,7 +338,7 @@ namespace
         if (h <= 0)
             CallCharSize(pFont, '0', &w, &h);
 
-        *pW = h;
+        *pW = (h * (c == nLeadMarks ? nThinPitch : nPitch) + 32) / 64;
         *pH = h;
     }
 
@@ -339,7 +361,9 @@ namespace
     {
         const auto nHeight = FontHeight(pFont);
         const auto fSpaceX = *reinterpret_cast<float*>(pCanvas + nOffsetSpaceX);
-        const auto nAdvance = static_cast<int>(std::lround(nHeight + fSpaceX));
+        const auto nAdvance = static_cast<int>(std::lround(nHeight * nPitch / 64.0f + fSpaceX));
+        // The cell is as tall as the line and wider than the pitch: centre it on the pitch.
+        nX -= (nHeight * (64 - nPitch) / 64) / 2;
 
         if (nHeight <= 0 || nGlyph >= glyphs.nCount || !LoadTextures() || !pCanvasUtils || pCanvasUtils->nNum <= 0)
             return nAdvance;
@@ -412,9 +436,15 @@ namespace
 
         std::string run;
         int nPen = 0;
+        bool bAfterGlyph = false;
 
         for (size_t i = 0; pText[i];)
         {
+            // A break space after a glyph: no width, nothing to draw.
+            if (bAfterGlyph && pText[i] == ' ')
+                i++;
+            bAfterGlyph = false;
+
             run.clear();
             while (pText[i] && pText[i] < nLead0)
                 run.push_back(static_cast<char>(pText[i++]));
@@ -428,13 +458,21 @@ namespace
             const auto nLead = pText[i];
             const auto nTrail = pText[i + 1];
 
-            if (nLead < nTrail0 && nTrail >= nTrail0)
+            if (nLead == nLeadMarks && nTrail >= nTrail0)
+            {
+                const auto nHeight = FontHeight(pFont);
+                nPen += static_cast<int>(std::lround(nHeight * nThinPitch / 64.0f));
+                bAfterGlyph = true;
+                i += 2;
+            }
+            else if (nLead < nTrail0 && nTrail >= nTrail0)
             {
                 // An empty run lets the original size and initialise its canvas utilities for this
                 // canvas, which the glyph quads then go through.
                 Original(nX + nPen, "");
                 const auto nGlyph = (nLead - nLead0) * nSpan + (nTrail - nTrail0);
                 nPen += DrawGlyph(pCanvas, pFont, nX + nPen, nY, nGlyph, nColour, bClip);
+                bAfterGlyph = true;
                 i += 2;
             }
             else
