@@ -37242,6 +37242,215 @@
      }
     }
    ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Skill.spadslogo"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      64,
+      126,
+      127
+     ],
+     "by": "lum",
+     "tol": 150,
+     "dilate": 2,
+     "margin": 2,
+     "grain": 0,
+     "ring": {
+      "cx": 64,
+      "cy": 72,
+      "r0": 40,
+      "r1": 60
+     },
+     "keep": [
+      [
+       0,
+       0,
+       128,
+       66
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      0,
+      128,
+      13
+     ],
+     "text": "特种突击摧毁部队",
+     "fill": "#101010",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     },
+     "tracking": 0.35,
+     "arc": {
+      "cx": 64,
+      "cy": 72,
+      "r": 48,
+      "a0": 266,
+      "a1": 94,
+      "inner": true
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Continue.dossier"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      20,
+      20,
+      130,
+      70
+     ],
+     "by": "red",
+     "tol": 100
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      8,
+      0,
+      146,
+      90
+     ],
+     "by": "red",
+     "tol": 60,
+     "dilate": 1,
+     "margin": 0,
+     "grain": 0.4,
+     "poly": [
+      [
+       10,
+       44
+      ],
+      [
+       138,
+       2
+      ],
+      [
+       144,
+       38
+      ],
+      [
+       14,
+       88
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      24,
+      142,
+      62
+     ],
+     "text": "绝　密",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15
+     },
+     "angle": 20,
+     "distress": 0.15,
+     "tracking": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Continue.dossiergris"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      20,
+      20,
+      130,
+      70
+     ],
+     "by": "lum",
+     "tol": 100
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      8,
+      0,
+      146,
+      90
+     ],
+     "by": "lum",
+     "tol": 140,
+     "dilate": 1,
+     "margin": 0,
+     "grain": 0.4,
+     "poly": [
+      [
+       10,
+       44
+      ],
+      [
+       138,
+       2
+      ],
+      [
+       144,
+       38
+      ],
+      [
+       14,
+       88
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      24,
+      142,
+      62
+     ],
+     "text": "绝　密",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15
+     },
+     "angle": 20,
+     "distress": 0.15,
+     "tracking": 0.15
+    }
+   ]
   }
  ]
 }
