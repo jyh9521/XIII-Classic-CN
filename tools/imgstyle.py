@@ -431,7 +431,7 @@ def _pixel_mask(op, style, lines, ch_h, aw, ah, al, va, bw, bh, px, py):
     for these sizes), whole pixels only, so every stroke of a small character
     survives. Heavy lettering gets a one-pixel bold, slanted lettering is
     sheared row by row. Returns (mask at SS, size) or None when it cannot fit."""
-    heavy = style.get('weight', 0.1) >= 0.16
+    heavy = style.get('weight', 0.1) >= 0.2
     slant = style.get('slant', 0.0)
     for size in (12, 10, 8):
         if size > ch_h + 0.8 + (min(op.get('_slack', 0), 1) * 2 if len(lines) == 1 else 0) or not PIXEL_FONTS[size].exists():
