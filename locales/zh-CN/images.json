@@ -34247,86 +34247,88 @@
      "op": "capture",
      "name": "i8_8",
      "box": [
-      8,
-      8,
-      93,
-      22
+      10,
+      12,
+      84,
+      21
      ],
-     "by": "sat",
-     "tol": 60
+     "by": "red",
+     "tol": 40
     },
     {
      "op": "inpaint",
      "box": [
-      7,
-      7,
-      94,
-      23
+      10,
+      12,
+      85,
+      21
      ],
-     "by": "sat",
-     "tol": 50,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "mask_box": [
+      [
+       10,
+       12,
+       85,
+       21
+      ]
+     ],
+     "margin": 1,
+     "grain": 0.6
     },
     {
      "op": "ctext",
      "box": [
-      8,
-      8,
-      93,
+      10,
+      10,
+      84,
       22
      ],
      "text": "电力",
-     "fill": "#a83020",
+     "fill": "ink:i8_8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     },
+     "tracking": 1.2
+    },
+    {
+     "op": "capture",
+     "name": "i29_36",
+     "box": [
+      33,
+      39,
+      63,
+      46
+     ],
+     "by": "light",
+     "tol": 150
+    },
+    {
+     "op": "fill",
+     "box": [
+      33,
+      39,
+      63,
+      46
+     ],
+     "color": "#7b3f29"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      32,
+      37,
+      64,
+      48
+     ],
+     "text": "区域",
+     "fill": "#d5beac",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22
      },
      "tracking": 0.4
-    },
-    {
-     "op": "capture",
-     "name": "i29_36",
-     "box": [
-      29,
-      36,
-      65,
-      48
-     ],
-     "by": "light",
-     "tol": 150
-    },
-    {
-     "op": "inpaint",
-     "box": [
-      28,
-      35,
-      66,
-      49
-     ],
-     "by": "light",
-     "tol": 140,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      29,
-      36,
-      65,
-      48
-     ],
-     "text": "区域",
-     "fill": "ink:i29_36",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     }
     },
     {
      "op": "capture",

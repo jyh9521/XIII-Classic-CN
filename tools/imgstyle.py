@@ -454,6 +454,8 @@ def _pixel_mask(op, style, lines, ch_h, aw, ah, al, va, bw, bh, px, py):
             a = np.asarray(im) > 127
             if heavy and size >= 10:
                 a = a | np.roll(a, 1, 1)
+                if style.get('weight', 0.1) >= 0.24 and size >= 12:
+                    a = a | np.roll(a, 1, 0)
             rows.append(a)
         cols = [np.nonzero(a.any(0))[0] for a in rows]
         ys_ = [np.nonzero(a.any(1))[0] for a in rows]
