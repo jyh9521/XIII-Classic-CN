@@ -34881,16 +34881,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      2,
-      105,
-      13
+      3,
+      3,
+      109,
+      14
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -34927,16 +34927,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      17,
-      105,
-      28
+      3,
+      18,
+      109,
+      29
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -34973,16 +34973,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      32,
-      105,
-      43
+      3,
+      33,
+      109,
+      45
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -35019,16 +35019,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      48,
-      105,
-      59
+      3,
+      49,
+      109,
+      62
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -35065,16 +35065,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      64,
-      105,
-      75
+      3,
+      66,
+      109,
+      78
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -35111,16 +35111,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      81,
-      105,
-      92
+      3,
+      82,
+      109,
+      94
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -35157,16 +35157,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      96,
-      105,
-      107
+      3,
+      98,
+      109,
+      110
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
@@ -35203,16 +35203,16 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      112,
-      105,
-      123
+      3,
+      114,
+      109,
+      125
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 25,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "bg": "#e6dcbc"
     },
     {
