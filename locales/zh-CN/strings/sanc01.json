@@ -348,7 +348,7 @@
   "review_source_sha256": null,
   "source_sha256": "979b27daffcecc73635223ecd6b12d9ad5e6ba73a6429f06f2302b080c7740c1",
   "target": "我们都决心破坏二十人集团的计划，但为了避免国家遭受最坏的结果，我们需要知道“全红”行动将从哪里发动。阴谋集团的首领们将在圣所地下召开最后一次会议，我们指望你悄悄潜入监视。他们现在已经有所防备，庄园戒备森严。一旦有任何风吹草动，会议就会取消。但请记住，我完全信任你。祝你好运！阿莫斯上校",
-  "text_role": "other"
+  "text_role": "story"
  },
  "sanc01.int:XIIISaveGameTrigger0:SaveDescription#0": {
   "disposition": "translated",

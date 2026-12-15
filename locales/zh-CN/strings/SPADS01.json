@@ -213,7 +213,7 @@
   "review_source_sha256": null,
   "source_sha256": "76d9459ee4572697338046ea48d84bc99769e1da5834898807cabbc6c5d1784b",
   "target": "如果金提供的情报准确，斯坦德威尔将军和威拉德参议员随时都会抵达岛上。你的任务是在麦考尔上校的帐篷里藏一个窃听器，让我能远程录下这次会议。我还怀疑麦考尔上校正通过 SPADS 营地转运大批武器，如果行动成功，你得在离开小岛之前摧毁这些弹药。祝你好运！琼斯少校",
-  "text_role": "other"
+  "text_role": "story"
  },
  "SPADS01.int:XIIISaveGameTrigger0:SaveDescription#0": {
   "disposition": "translated",

@@ -105,7 +105,7 @@
   "review_source_sha256": null,
   "source_sha256": "21241cbf92cb571b8f4a9178f0fbd69161886150418778ae73db4685bd47440a",
   "target": "主角逃出了吞噬圣所的大火，但阴谋集团的爪牙正紧追不舍。主角别无选择，只能正面迎敌，杀出一条路到达悬崖边缘。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "sanc03.int:XIIISaveGameTrigger1:SaveDescription#0": {
   "disposition": "translated",

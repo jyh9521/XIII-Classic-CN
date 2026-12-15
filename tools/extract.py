@@ -1,6 +1,7 @@
 """Extract display strings from the game's .int files into per-file catalogs (data contract v1).
 
-Usage: python extract.py <game>/system locales/zh-CN/catalog
+Usage: python extract.py <game>/system work/catalog
+(The catalogs hold the game text, so they stay out of the repository.)
 Existing catalogs are merged by id: a changed source keeps its target as a draft needing review.
 """
 import glob

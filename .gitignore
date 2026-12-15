@@ -14,3 +14,6 @@ __pycache__/
 *.unr
 *.uax
 *.bik
+# extracted catalogs carry the game text: local only
+locales/*/catalog/
+deps/

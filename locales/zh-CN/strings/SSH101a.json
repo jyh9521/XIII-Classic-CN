@@ -798,7 +798,7 @@
   "review_source_sha256": null,
   "source_sha256": "8bcf51babb0e073da05dc121c29a6f9126ed9ec8dd5df54069ccc700769c09a3",
   "target": "我确信此时此刻正是一号在指挥行动，我希望终于能看到他的真面目。你的任务是查明他的身份，并在一切为时已晚之前将他逮捕。找到 SSH1 的指挥所，尽快中止“全红”行动！现任总统约瑟夫·加尔布雷恩就在现场，但他仍以为这只是一场模拟战争状态。他完全没有想到，SPADS 部队即将控制全国所有的战略基地。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "SSH101a.int:XIIISaveGameTrigger0:SaveDescription#0": {
   "disposition": "translated",

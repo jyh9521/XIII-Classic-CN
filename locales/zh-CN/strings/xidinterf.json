@@ -15071,8 +15071,8 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "ef0845a9ef0e4a6255a230ec3dc96889cbefd3b6cc80e322387a464329c775d9",
-  "target": "徒手格斗：训练期间以优异成绩通过小臂击晕考核",
-  "text_role": "other"
+  "target": "徒手格斗：训练期间以优异成绩通过小臂击晕考核。",
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc1Text#0": {
   "disposition": "translated",
@@ -15090,7 +15090,7 @@
   "review_source_sha256": null,
   "source_sha256": "4759d17c9faf97d715a5ae92c6acda370326d7338c508c8d88fb2287153240e3",
   "target": "在“丛林”行动中因发现敌人的能力而表现突出，卡林顿将军称这名士兵的本领堪称真正的第六感。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc2Text#0": {
   "disposition": "translated",
@@ -15108,7 +15108,7 @@
   "review_source_sha256": null,
   "source_sha256": "4bac2a9f6630bfaec60893c4d3eec5b8a730a0769b93b97aac9121f345ade9c6",
   "target": "在接近敌方基地的任务中凭借潜行能力表现突出，抵达目标时未被任何敌人发现。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc3Text#0": {
   "disposition": "translated",
@@ -15125,8 +15125,8 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "2b243c86eee4b0d6501ec95636b94fb645346bdd72695bf08a26a466a37c5832",
-  "target": "保持 70 米深度自由潜水闭气纪录",
-  "text_role": "other"
+  "target": "保持 70 米深度自由潜水闭气纪录。",
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc4Text#0": {
   "disposition": "translated",
@@ -15144,7 +15144,7 @@
   "review_source_sha256": null,
   "source_sha256": "aece8fbc1960b1b003406a455be9c558954157740628599f67af67d11ff7ed81",
   "target": "在“开曼”行动中，尽管髋部负伤，仍以创纪录的时间抵达 C 点，恢复能力异于常人。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc5Text#0": {
   "disposition": "translated",
@@ -15161,8 +15161,8 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "74415ebc8107ade83cf4fa1d820666dafa11d6b9da28c85c1a4d9964e3c5648f",
-  "target": "能够同时使用两把手枪",
-  "text_role": "other"
+  "target": "能够同时使用两把手枪。",
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc6Text#0": {
   "disposition": "translated",
@@ -15179,8 +15179,8 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "c3334a5bad67ab60366ccf70b1583598f814b51c59ddde2c848163af97581301",
-  "target": "顺利通过开锁考核",
-  "text_role": "other"
+  "target": "顺利通过开锁考核。",
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc7Text#0": {
   "disposition": "translated",
@@ -15197,8 +15197,8 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "073c01f6b969534072c5911c69cb8de97baed5bfb2e952a5a63e313e879c71c1",
-  "target": "获得神射手证书",
-  "text_role": "other"
+  "target": "获得神射手证书。",
+  "text_role": "story"
  },
  "xidinterf.int:XIIIMenuSkill:Doc8Text#0": {
   "disposition": "translated",
@@ -16395,7 +16395,7 @@
   "review_source_sha256": null,
   "source_sha256": "ca1d8daf61f58f211e1c121b820d76b4221acd41e629e521a877722339c23add",
   "target": "你逃不了一辈子的，十三号！",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc1Text#0": {
   "disposition": "translated",
@@ -16413,7 +16413,7 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc2Text#0": {
   "disposition": "translated",
@@ -16431,7 +16431,7 @@
   "review_source_sha256": null,
   "source_sha256": "e51080fc2d8df44dcb1890d0fd15b6a5c7e9d7cd9b512933ee010ff4e824bd50",
   "target": "史蒂夫·罗兰，你被捕了。",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc3Text#0": {
   "disposition": "translated",
@@ -16449,7 +16449,7 @@
   "review_source_sha256": null,
   "source_sha256": "f8e49fb252d2980788d76297329dfa824b220385589340dcd9a36bd56f479a2d",
   "target": "我什么都想不起来……",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc4Text#0": {
   "disposition": "translated",
@@ -16467,7 +16467,7 @@
   "review_source_sha256": null,
   "source_sha256": "0d02c077854ccc8fd6066cb8cf758e05cd360e697fa7a9311e8cfbbd1a082347",
   "target": "……谋杀威廉·谢里丹！",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc5Text#0": {
   "disposition": "translated",
@@ -16485,7 +16485,7 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc6Text#0": {
   "disposition": "translated",
@@ -16503,7 +16503,7 @@
   "review_source_sha256": null,
   "source_sha256": "62be8928dfb2b5746152744cdc8be900c0304f2f412981f51ec66d46ff8f14eb",
   "target": "我是琼斯少校……想起来了吗？",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc7Text#0": {
   "disposition": "translated",
@@ -16521,7 +16521,7 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
-  "text_role": "other"
+  "text_role": "dialogue"
  },
  "xidinterf.int:XIIIMenuStory:Doc8Text#0": {
   "disposition": "translated",

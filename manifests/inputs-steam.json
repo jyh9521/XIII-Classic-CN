@@ -1,0 +1,277 @@
+{
+ "game": "XIII - Classic",
+ "platform": "Windows (Steam)",
+ "build": "Steam app 1170760, depot as installed 2026-12",
+ "files": [
+  {
+   "path": "system/Amos01.int",
+   "role": "text",
+   "size": 3949,
+   "sha256": "893fcc3ed13dd480f915e208c297e0449c985f4d94de0c818d4075edd8749673"
+  },
+  {
+   "path": "system/Base01.int",
+   "role": "text",
+   "size": 3524,
+   "sha256": "2788ff05aa4f2a741ad3926b122a04a096c6f7dae8d750fc2883a5932396fa53"
+  },
+  {
+   "path": "system/Bateau01.int",
+   "role": "text",
+   "size": 2554,
+   "sha256": "ff81e844e9dee2383f7ff0e6be9050f52fc23f261c2bafa2a55dfdfdc818846c"
+  },
+  {
+   "path": "system/Engine.int",
+   "role": "text",
+   "size": 22781,
+   "sha256": "77ef5de088bb471fc15b262f8ea78a3e1c69e756c719105915913d20372d4e39"
+  },
+  {
+   "path": "system/Hual01a.int",
+   "role": "text",
+   "size": 3350,
+   "sha256": "0616079c43e017b65395826656241b79e1216531264fc5b3e46e40e6e5b1a666"
+  },
+  {
+   "path": "system/Hual01b.int",
+   "role": "text",
+   "size": 2536,
+   "sha256": "a9972a76e5b6d3cab550916733a0a984d7aba5af7388a036e62f54fed0a6af4b"
+  },
+  {
+   "path": "system/Hual04a.int",
+   "role": "text",
+   "size": 1626,
+   "sha256": "6593201fde9643c19a5cbea5a62fe494cae6100de25e48146dd254db14b58101"
+  },
+  {
+   "path": "system/Hual04c.int",
+   "role": "text",
+   "size": 2431,
+   "sha256": "00d87664470b3e6249c6abf99ac06eeb707cc645ca48a0e68cc27a549740ede7"
+  },
+  {
+   "path": "system/Kello01a.int",
+   "role": "text",
+   "size": 2633,
+   "sha256": "bcb101808a847d636e39b3b5beff5f795257aed1bd3fcda40e31f58eac13358f"
+  },
+  {
+   "path": "system/PRock01a.int",
+   "role": "text",
+   "size": 4302,
+   "sha256": "02a47f77ae1e56df808b510b5870a681a67b576cfc002f35c067f65a919308ad"
+  },
+  {
+   "path": "system/PRock03.int",
+   "role": "text",
+   "size": 5852,
+   "sha256": "7872b44fbf5b14ed9e2550c83308f6f80b6e85faa516db392b72a4ec37c8a733"
+  },
+  {
+   "path": "system/PRock04a.int",
+   "role": "text",
+   "size": 1320,
+   "sha256": "fe9478db8252cc352e9e9265b0a3a24785319bd174b6886fd1a9ecd7fa7a4b68"
+  },
+  {
+   "path": "system/PRock04b.int",
+   "role": "text",
+   "size": 1224,
+   "sha256": "7882aae8e9231e706ebff82d209a90cceedffcafe9f455f810c4404cae3e9f5c"
+  },
+  {
+   "path": "system/Plage00.int",
+   "role": "text",
+   "size": 1169,
+   "sha256": "e796ac4bb72645e89132195cd1b64332a03e939527da43a6d289425d18e2b9ea"
+  },
+  {
+   "path": "system/SMarin01.int",
+   "role": "text",
+   "size": 3914,
+   "sha256": "31c9831ff764d674a64ca5b7c8a68f762e9e83dd48083ed617a7ef38652e38d7"
+  },
+  {
+   "path": "system/SMarin02.int",
+   "role": "text",
+   "size": 1554,
+   "sha256": "7b69d4d83231bb4599f4720458fb72599f9532c88a1b5ae940dfd76ed9619ea1"
+  },
+  {
+   "path": "system/SPADS01.int",
+   "role": "text",
+   "size": 2329,
+   "sha256": "9a84b252566f9a71556cfadab2d83df42678695e14f98b0c9358d53399e21abd"
+  },
+  {
+   "path": "system/SSH101a.int",
+   "role": "text",
+   "size": 5667,
+   "sha256": "dc6df5e5e7141d2a34f80881ce8ada674bca59bfc27c48b761e6771513c74f49"
+  },
+  {
+   "path": "system/SSH101b.int",
+   "role": "text",
+   "size": 1829,
+   "sha256": "ea6212ef8b343f8e14eb1877bdae93e8589df4be276348f7da0baf0fa5e25d3c"
+  },
+  {
+   "path": "system/SSH101c.int",
+   "role": "text",
+   "size": 3597,
+   "sha256": "0f8f4efa817e60f50b0f00d04d73f83a4fe8f7c1fb350669b632307812777855"
+  },
+  {
+   "path": "system/SSH102b.int",
+   "role": "text",
+   "size": 2406,
+   "sha256": "c855026a44a7be6a33c8d826c7ab9e21c93344c3a015f066567d5eaf2a0e7844"
+  },
+  {
+   "path": "system/Spads02a.int",
+   "role": "text",
+   "size": 4117,
+   "sha256": "78a79ce2b415f23bfa31a030350efab265150385a8f261680a8ea229a4a0dd16"
+  },
+  {
+   "path": "system/Spads02b.int",
+   "role": "text",
+   "size": 2883,
+   "sha256": "9d168c2e1eee31a7d7050b4c383e5d07be12d31f8608a3168080931a08d3ed5e"
+  },
+  {
+   "path": "system/Toits01.int",
+   "role": "text",
+   "size": 3861,
+   "sha256": "0a05fbfef5b1632ee5d3f304fb959a2b1595062db37445d9a31b1a5113dc155c"
+  },
+  {
+   "path": "system/USA01.int",
+   "role": "text",
+   "size": 2386,
+   "sha256": "873331466231fc561a7881e70ade970c77784e2b531bbf92d3f2ae3a6ae0d137"
+  },
+  {
+   "path": "system/XIII.int",
+   "role": "text",
+   "size": 8650,
+   "sha256": "545e709b5fd1eeec4e22b245dad5ac971c15fcd80e7e86a397b12815400ac965"
+  },
+  {
+   "path": "system/banque01.int",
+   "role": "text",
+   "size": 6182,
+   "sha256": "5060b26d69ebcb0721fe27a957158158934700f4c0fcff7841a205dafd2b1a3f"
+  },
+  {
+   "path": "system/hual02.int",
+   "role": "text",
+   "size": 3834,
+   "sha256": "dc0bf3fa230d510e5771515b3ac617c063428690f07ec74a11ac6c6849e1942d"
+  },
+  {
+   "path": "system/kello01b.int",
+   "role": "text",
+   "size": 3109,
+   "sha256": "f27c42e86811a6e22ec4b1d8f2e0a1de80cd9a1cd2a342b3c64f5237bbeaad0b"
+  },
+  {
+   "path": "system/palace01.int",
+   "role": "text",
+   "size": 6010,
+   "sha256": "d691df55df48e475f4be27cefb8fff6f7ba730bee813142dbaf05c34b673ccfd"
+  },
+  {
+   "path": "system/plage01.int",
+   "role": "text",
+   "size": 2040,
+   "sha256": "aa7227f5b5495bb112421da40b482fb7faefaa75c902d93b5944720446c03b13"
+  },
+  {
+   "path": "system/sanc01.int",
+   "role": "text",
+   "size": 3472,
+   "sha256": "c328687b69b43ec3ca5e590e73fdbe9c61879abbf0dab62784e1e90b754feae7"
+  },
+  {
+   "path": "system/sanc02a.int",
+   "role": "text",
+   "size": 2355,
+   "sha256": "71817dc899b004827fa50075e074623815121124840a2559c894e92ee05b43bb"
+  },
+  {
+   "path": "system/sanc02b.int",
+   "role": "text",
+   "size": 2524,
+   "sha256": "9dd41928cf1e10c88523204d2ade5ace2c727c0d7bc4b29c4c12f294fa72e577"
+  },
+  {
+   "path": "system/sanc03.int",
+   "role": "text",
+   "size": 935,
+   "sha256": "ebf4a8c1e916ad573f8b45952957fa63ed09f9332a91afa9477fd2e1e16ceb76"
+  },
+  {
+   "path": "system/usa02.int",
+   "role": "text",
+   "size": 2533,
+   "sha256": "96eeabcd7587f8596471c883d03febaf6c9385a039b74fa8d3fffbcf328a5f69"
+  },
+  {
+   "path": "system/xidinterf.int",
+   "role": "text",
+   "size": 71952,
+   "sha256": "7849f804f685d0384377e97dbe3bd6a5e243b43869a89d6f5387be60f85ac0ae"
+  },
+  {
+   "path": "system/xidmaps.int",
+   "role": "text",
+   "size": 1788,
+   "sha256": "ec814b9683e551f17279cfc615fc44da218fadce61401e5c8ff894f71ffb19ff"
+  },
+  {
+   "path": "system/xiiimp.int",
+   "role": "text",
+   "size": 3051,
+   "sha256": "097a87bf2d1659984452d3965e16ccfcca5ce4e693d63cde1ddfeaf9ab09dda6"
+  },
+  {
+   "path": "TexturesPC/XIIIMenu.utx",
+   "role": "texture",
+   "size": 2061147,
+   "sha256": "3bbd8f7637d15f2201e3c6e2ba6d108d2b59f7ba1ac88049708d4814aa09dce3"
+  },
+  {
+   "path": "TexturesPC/XIIIMenuStart.utx",
+   "role": "texture",
+   "size": 7605086,
+   "sha256": "b00e23d73da5c6df151f07ec7c4408da89be849d029bbbe111cd81f851ff94ec"
+  },
+  {
+   "path": "TexturesPC/XIIIVignettes.utx",
+   "role": "texture",
+   "size": 721926,
+   "sha256": "c54ad50c8e22add3433c616d65ce10b530de3f9a5e6400bf1f35602c13aca7bc"
+  },
+  {
+   "path": "system/XIII.exe",
+   "role": "runtime",
+   "size": 126976,
+   "sha256": "b03fc295654f7cdd4e2b119fd929df2e3f8ba1e299013647b73a45697903a7d8"
+  },
+  {
+   "path": "system/Engine.dll",
+   "role": "runtime",
+   "size": 2408448,
+   "sha256": "92839b5036c001b267f29654930facabdeaf3ae3ebb15ac531d5c3dd0757312c"
+  },
+  {
+   "path": "system/Core.dll",
+   "role": "runtime",
+   "size": 561152,
+   "sha256": "35653a9d4134fe86446ad876eef5086596bc697284b7492108efddf340c2dd0b"
+  }
+ ]
+}

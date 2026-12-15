@@ -1086,7 +1086,7 @@
   "review_source_sha256": null,
   "source_sha256": "913b5ea6039c3896548364140208b76eb0e0f3dcd59d3af8d49383d03b885027",
   "target": "我们的监听设备已经就位，我的人随时准备行动。悄悄潜入 41 号房间，然后等待我的指示。房间的窗户正对着温斯洛和威拉德会面的会议室，你的任务是用定向麦克风录下他们的谈话。务必小心！一旦有任何风吹草动，两人就会取消会面，我们追查一号的所有希望也就落空了。阿莫斯上校",
-  "text_role": "other"
+  "text_role": "story"
  },
  "palace01.int:XIIISaveGameTrigger0:SaveDescription#0": {
   "disposition": "translated",
@@ -1094,7 +1094,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "6aab62884cf68de43f7eafb5ee724a5497c648d72298097695ce7b024ee490f0",
-  "target": "布里斯托套房酒店",
+  "target": "布里斯托尔套房酒店",
   "text_role": "other"
  },
  "palace01.int:XIIISaveGameTrigger1:SaveDescription#0": {

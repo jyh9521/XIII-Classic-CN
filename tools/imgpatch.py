@@ -1,0 +1,387 @@
+"""Redraw texture text in Chinese and write patched copies of texture packages.
+
+The pixels are never stored in this repository. Each build starts from the
+original package, applies the operations listed in locales/zh-CN/images.json
+to the decoded texture, encodes it again in the same format and size, and
+writes the result over the original bytes of a copy of the package.
+
+Usage: python imgpatch.py <TexturesPC folder> [<TexturesPC folder> ...] <dist folder>
+       python imgpatch.py --preview <TexturesPC folder> <out folder> [name filter]
+Each package is read from the first folder that has it (give the backup first).
+
+Spec format (images.json):
+{
+  "fonts": {"marker": "<path relative to repo or absolute>", ...},
+  "groups": [
+    {"package": "XIIIMenu", "tiles": [["Menu.pause3"]],
+     "ops": [ {"op": "fill", "box": [x0, y0, x1, y1], "color": "sample" | "pixel:x,y" | "#rrggbb"},
+              {"op": "erase", "box": [...], "delta": 35, "sat": 60, "neutral": 0, "dilate": 1,
+               "radius": 6},  # removes ink darker than the paper and fills it from the paper around it
+              {"op": "text", "box": [...], "text": "...", "font": "marker", "size": 30,
+               "color": "#ffffff", "stroke": 0, "stroke_color": "#000000",
+               "align": "center" | "left" | "right", "valign": "middle" | "top",
+               "spacing": 4, "angle": 0, "wrap": true, "weight": "Bold"} ]}
+  ]
+}
+"tiles" is a grid of texture names that form one picture; boxes are in the
+coordinates of the assembled picture. Operations run in order.
+"""
+import json
+import shutil
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+from upkg import Package  # noqa: E402
+import textures  # noqa: E402
+
+SPEC = ROOT / 'locales' / 'zh-CN' / 'images.json'
+
+
+# ---------------------------------------------------------------- encoders
+
+def _blocks(img):
+    h, w = img.shape[:2]
+    return img.reshape(h // 4, 4, w // 4, 4, -1).transpose(0, 2, 1, 3, 4).reshape(-1, 16, img.shape[2])
+
+
+def _to565(c):
+    c = np.clip(np.rint(c), 0, 255).astype(np.int32)
+    return ((c[..., 0] >> 3) << 11) | ((c[..., 1] >> 2) << 5) | (c[..., 2] >> 3)
+
+
+def _from565(v):
+    r = (v >> 11) & 31
+    g = (v >> 5) & 63
+    b = v & 31
+    return np.stack([(r << 3) | (r >> 2), (g << 2) | (g >> 4), (b << 3) | (b >> 2)], -1).astype(np.float32)
+
+
+def _colour_part(rgb, opaque_only=True):
+    """rgb: N x 16 x 3 float. Returns N x 8 bytes (two 565 colours + indices), 4-colour mode."""
+    mean = rgb.mean(1, keepdims=True)
+    d = rgb - mean
+    cov = np.einsum('nki,nkj->nij', d, d)
+    # principal axis by a few power iterations
+    axis = np.ones((len(rgb), 3), np.float32)
+    for _ in range(8):
+        axis = np.einsum('nij,nj->ni', cov, axis)
+        axis /= np.linalg.norm(axis, axis=1, keepdims=True) + 1e-9
+    proj = np.einsum('nki,ni->nk', d, axis)
+    lo = mean[:, 0] + axis * proj.min(1)[:, None]
+    hi = mean[:, 0] + axis * proj.max(1)[:, None]
+    c0 = _to565(hi)
+    c1 = _to565(lo)
+    # four-colour mode needs c0 > c1
+    swap = c0 < c1
+    c0, c1 = np.where(swap, c1, c0), np.where(swap, c0, c1)
+    same = c0 == c1
+    c0 = np.where(same & (c0 < 0xFFFF), c0 + 1, c0)
+    c1 = np.where(same & (c0 == 0xFFFF) & (c1 > 0), c1 - 1, c1)
+    p0, p1 = _from565(c0), _from565(c1)
+    pal = np.stack([p0, p1, (2 * p0 + p1) / 3, (p0 + 2 * p1) / 3], 1)
+    dist = ((rgb[:, :, None, :] - pal[:, None, :, :]) ** 2).sum(-1)
+    idx = dist.argmin(2).astype(np.uint32)
+    bits = np.zeros(len(rgb), np.uint32)
+    for i in range(16):
+        bits |= idx[:, i] << np.uint32(2 * i)
+    out = np.zeros((len(rgb), 8), np.uint8)
+    out[:, 0] = c0 & 0xFF
+    out[:, 1] = c0 >> 8
+    out[:, 2] = c1 & 0xFF
+    out[:, 3] = c1 >> 8
+    for i in range(4):
+        out[:, 4 + i] = (bits >> np.uint32(8 * i)) & 0xFF
+    return out
+
+
+def encode_dxt1(rgba):
+    b = _blocks(rgba.astype(np.float32))
+    return _colour_part(b[:, :, :3]).tobytes()
+
+
+def encode_dxt3(rgba):
+    b = _blocks(rgba.astype(np.float32))
+    a = np.clip(np.rint(b[:, :, 3] / 17), 0, 15).astype(np.uint8)
+    alpha = np.zeros((len(b), 8), np.uint8)
+    for i in range(8):
+        alpha[:, i] = a[:, 2 * i] | (a[:, 2 * i + 1] << 4)
+    return np.concatenate([alpha, _colour_part(b[:, :, :3])], 1).tobytes()
+
+
+def encode_dxt5(rgba):
+    b = _blocks(rgba.astype(np.float32))
+    a = b[:, :, 3]
+    a0 = a.max(1).astype(np.int32)
+    a1 = a.min(1).astype(np.int32)
+    a1 = np.where(a0 == a1, np.maximum(a0 - 1, 0), a1)
+    a0 = np.where(a0 == a1, a1 + 1, a0)
+    lut = np.stack([a0, a1] + [((7 - k) * a0 + k * a1) / 7 for k in range(1, 7)], 1)
+    idx = np.abs(a[:, :, None] - lut[:, None, :]).argmin(2).astype(np.uint64)
+    bits = np.zeros(len(b), np.uint64)
+    for i in range(16):
+        bits |= idx[:, i] << np.uint64(3 * i)
+    alpha = np.zeros((len(b), 8), np.uint8)
+    alpha[:, 0] = a0
+    alpha[:, 1] = a1
+    for i in range(6):
+        alpha[:, 2 + i] = ((bits >> np.uint64(8 * i)) & np.uint64(0xFF)).astype(np.uint8)
+    return np.concatenate([alpha, _colour_part(b[:, :, :3])], 1).tobytes()
+
+
+def encode(rgba, fmt):
+    if fmt == 3:
+        return encode_dxt1(rgba)
+    if fmt == 7:
+        return encode_dxt3(rgba)
+    if fmt == 8:
+        return encode_dxt5(rgba)
+    if fmt == 5:
+        return np.ascontiguousarray(rgba[:, :, [2, 1, 0, 3]]).tobytes()
+    raise ValueError(f'format {fmt} not supported')
+
+
+# ---------------------------------------------------------------- drawing
+
+def colour(c):
+    c = c.lstrip('#')
+    return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4)) + ((int(c[6:8], 16),) if len(c) == 8 else (255,))
+
+
+def sample_colour(img, box):
+    """Most common colour on the border of the box (the paper or background)."""
+    x0, y0, x1, y1 = box
+    a = np.asarray(img)
+    edge = np.concatenate([a[y0, x0:x1], a[y1 - 1, x0:x1], a[y0:y1, x0], a[y0:y1, x1 - 1]])
+    q = (edge[:, :3] // 8).astype(np.int32)
+    keys = q[:, 0] * 1024 + q[:, 1] * 32 + q[:, 2]
+    k = np.bincount(keys).argmax()
+    sel = edge[keys == k]
+    return tuple(int(v) for v in sel[:, :3].mean(0)) + (255,)
+
+
+def wrap(draw, text, font, width):
+    lines = []
+    for para in text.split('\n'):
+        line = ''
+        for ch in para:
+            if line and draw.textlength(line + ch, font=font) > width:
+                # keep closing punctuation on the same line
+                if ch in '，。、；：！？）》」』”’…':
+                    line += ch
+                    continue
+                lines.append(line)
+                line = ch
+            else:
+                line += ch
+        lines.append(line)
+    return lines
+
+
+def draw_text(img, op, fonts):
+    x0, y0, x1, y1 = op['box']
+    size = op.get('size', 16)
+    font = ImageFont.truetype(fonts[op.get('font', 'marker')], size)
+    if op.get('weight'):
+        font.set_variation_by_name(op['weight'])
+    layer = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    lines = wrap(d, op['text'], font, x1 - x0) if op.get('wrap', True) else op['text'].split('\n')
+    spacing = op.get('spacing', max(1, size // 5))
+    asc, desc = font.getmetrics()
+    lh = asc + desc + spacing
+    total = lh * len(lines) - spacing
+    va = op.get('valign', 'middle')
+    y = y0 if va == 'top' else (y1 - total if va == 'bottom' else y0 + (y1 - y0 - total) // 2)
+    stroke = op.get('stroke', 0)
+    for line in lines:
+        w = d.textlength(line, font=font)
+        al = op.get('align', 'center')
+        x = x0 if al == 'left' else (x1 - w if al == 'right' else x0 + (x1 - x0 - w) / 2)
+        d.text((x, y), line, font=font, fill=colour(op.get('color', '#000000')),
+               stroke_width=stroke, stroke_fill=colour(op.get('stroke_color', '#000000')))
+        y += lh
+    angle = op.get('angle', 0)
+    if angle:
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        layer = layer.rotate(angle, resample=Image.BICUBIC, center=(cx, cy))
+    img.alpha_composite(layer)
+
+
+def _blur(a, r):
+    """Box blur of a 2-D float array with radius r (separable, edge-clamped)."""
+    k = 2 * r + 1
+    for axis in (0, 1):
+        pad = [(r, r) if i == axis else (0, 0) for i in range(a.ndim)]
+        p = np.pad(a, pad, mode='edge')
+        c = np.cumsum(p, axis=axis, dtype=np.float64)
+        c = np.concatenate([np.zeros_like(np.take(c, [0], axis=axis)), c], axis=axis)
+        a = (np.take(c, range(k, c.shape[axis]), axis=axis) - np.take(c, range(0, c.shape[axis] - k), axis=axis)) / k
+    return a
+
+
+def erase(img, op):
+    """Remove ink (pixels darker or more saturated than the paper) inside a box and fill
+    from the surrounding paper, keeping its tone and stains."""
+    x0, y0, x1, y1 = op['box']
+    a = np.asarray(img).astype(np.float32)
+    reg = a[y0:y1, x0:x1, :3]
+    lum = reg @ np.array([0.299, 0.587, 0.114], np.float32)
+    sat = reg.max(2) - reg.min(2)
+    paper = np.median(lum)
+    mask = lum < paper - op.get('delta', 35)
+    if op.get('neutral'):
+        mask &= sat < op.get('neutral')  # leave coloured marks such as stamps or blood
+    else:
+        mask |= sat > np.median(sat) + op.get('sat', 60)
+    d = op.get('dilate', 1)
+    if d:
+        m = _blur(mask.astype(np.float32), d) > 0.01
+        mask = m
+    keep = (~mask).astype(np.float32)
+    r = op.get('radius', 6)
+    num = np.stack([_blur(reg[:, :, i] * keep, r) for i in range(3)], -1)
+    den = _blur(keep, r)[:, :, None]
+    fill = np.where(den > 0.05, num / np.maximum(den, 1e-6), paper)
+    # second pass for holes wider than the radius
+    hole = den[:, :, 0] <= 0.05
+    if hole.any():
+        num2 = np.stack([_blur(reg[:, :, i] * keep, r * 4) for i in range(3)], -1)
+        den2 = _blur(keep, r * 4)[:, :, None]
+        fill = np.where(hole[:, :, None], num2 / np.maximum(den2, 1e-6), fill)
+    out = np.where(mask[:, :, None], fill, reg)
+    a[y0:y1, x0:x1, :3] = out
+    img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+
+
+def apply_ops(img, ops, fonts):
+    for op in ops:
+        if op['op'] == 'fill':
+            box = op['box']
+            spec = op.get('color', 'sample')
+            if spec == 'sample':
+                c = sample_colour(img, box)
+            elif spec.startswith('pixel:'):
+                px, py = (int(v) for v in spec[6:].split(','))
+                c = img.getpixel((px, py))
+            else:
+                c = colour(spec)
+            ImageDraw.Draw(img).rectangle([box[0], box[1], box[2] - 1, box[3] - 1], fill=c)
+        elif op['op'] == 'text':
+            draw_text(img, op, fonts)
+        elif op['op'] == 'erase':
+            erase(img, op)
+        else:
+            raise ValueError(op['op'])
+
+
+# ---------------------------------------------------------------- packages
+
+def find_package(dirs, name):
+    for d in dirs:
+        p = Path(d) / f'{name}.utx'
+        if p.exists():
+            return p
+    raise FileNotFoundError(name)
+
+
+def patch(orig_dirs, dist):
+    spec = json.loads(SPEC.read_text(encoding='utf-8'))
+    fonts = {k: str((ROOT / v) if not Path(v).is_absolute() else v) for k, v in spec['fonts'].items()}
+    by_pkg = {}
+    for g in spec['groups']:
+        by_pkg.setdefault(g['package'], []).append(g)
+    out_dir = Path(dist) / 'TexturesPC'
+    out_dir.mkdir(parents=True, exist_ok=True)
+    count = 0
+    for pname, groups in sorted(by_pkg.items()):
+        src = find_package(orig_dirs, pname)
+        pkg = Package(str(src))
+        data = bytearray(pkg.data)
+        index = {pkg.full_name(i + 1): i for i in textures.textures(pkg)}
+        expected = {}
+        for g in groups:
+            tiles = g['tiles']
+            infos = [[textures.texture_info(pkg, index[n]) for n in row] for row in tiles]
+            tw = [infos[0][c]['mips'][0]['w'] for c in range(len(tiles[0]))]
+            th = [infos[r][0]['mips'][0]['h'] for r in range(len(tiles))]
+            canvas = Image.new('RGBA', (sum(tw), sum(th)))
+            y = 0
+            for r, row in enumerate(tiles):
+                x = 0
+                for c, n in enumerate(row):
+                    a = textures.decode(pkg, index[n])
+                    canvas.paste(Image.fromarray(a, 'RGBA'), (x, y))
+                    x += tw[c]
+                y += th[r]
+            apply_ops(canvas, g['ops'], fonts)
+            y = 0
+            for r, row in enumerate(tiles):
+                x = 0
+                for c, n in enumerate(row):
+                    info = infos[r][c]
+                    tile = canvas.crop((x, y, x + tw[c], y + th[r]))
+                    if info['fmt'] == 3:
+                        # DXT1 here is opaque; keep alpha out of the colour fit
+                        tile.putalpha(255)
+                    expected[n] = np.asarray(tile.convert('RGBA')).astype(np.int16)
+                    for m in info['mips']:
+                        im = tile if (m['w'], m['h']) == tile.size else tile.resize((m['w'], m['h']), Image.LANCZOS)
+                        a = np.asarray(im.convert('RGBA'))
+                        if m['w'] < 4 or m['h'] < 4:
+                            continue
+                        raw = encode(a, info['fmt'])
+                        assert len(raw) == m['size'], (n, len(raw), m['size'])
+                        data[m['pos']:m['pos'] + m['size']] = raw
+                    count += 1
+                    x += tw[c]
+                y += th[r]
+        out = out_dir / f'{pname}.utx'
+        out.write_bytes(bytes(data))
+        # read back: the written package must parse and decode to the intended pixels
+        check = Package(str(out))
+        cindex = {check.full_name(i + 1): i for i in textures.textures(check)}
+        for n, want in expected.items():
+            got = textures.decode(check, cindex[n]).astype(np.int16)
+            err = np.abs(got[..., :3] - want[..., :3]).mean()
+            if err > 6:
+                raise SystemExit(f'{pname}.{n}: read-back differs from the redrawn image (mean error {err:.1f})')
+        if len(data) != len(pkg.data):
+            raise SystemExit(f'{pname}.utx changed size')
+        print(f'{pname}.utx: {sum(len(sum(g["tiles"], [])) for g in groups)} textures redrawn')
+    return count
+
+
+def preview(orig_dir, out, only=None):
+    """Write PNG previews of every redrawn group to out/ (local check only)."""
+    spec = json.loads(SPEC.read_text(encoding='utf-8'))
+    fonts = {k: str((ROOT / v) if not Path(v).is_absolute() else v) for k, v in spec['fonts'].items()}
+    Path(out).mkdir(parents=True, exist_ok=True)
+    pk = {}
+    for g in spec['groups']:
+        name = g['tiles'][0][0]
+        if only and only not in name:
+            continue
+        pkg = pk.setdefault(g['package'], Package(str(Path(orig_dir) / f"{g['package']}.utx")))
+        index = {pkg.full_name(i + 1): i for i in textures.textures(pkg)}
+        rows = []
+        for row in g['tiles']:
+            rows.append(np.concatenate([textures.decode(pkg, index[n]) for n in row], 1))
+        canvas = Image.fromarray(np.concatenate(rows, 0), 'RGBA')
+        before = canvas.copy()
+        apply_ops(canvas, g['ops'], fonts)
+        both = Image.new('RGBA', (canvas.width * 2 + 8, canvas.height), (255, 0, 255, 255))
+        both.paste(before, (0, 0))
+        both.paste(canvas, (canvas.width + 8, 0))
+        both.convert('RGB').save(Path(out) / f'{name}.png')
+
+
+if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == '--preview':
+        preview(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)
+    else:
+        patch(sys.argv[1:-1], sys.argv[-1])

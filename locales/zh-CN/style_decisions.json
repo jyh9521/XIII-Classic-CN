@@ -1,0 +1,20 @@
+{
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[110]#0": {
+  "source_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+  "target": ".",
+  "decision": "not a sentence",
+  "reason": "keyboard key label shown in the controls menu: the character is the key itself ('.'), so it is kept as is"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[221]#0": {
+  "source_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+  "target": ")",
+  "decision": "not a sentence",
+  "reason": "keyboard key label shown in the controls menu: the character is the key itself (')'), so it is kept as is"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[222]#0": {
+  "source_sha256": "265fda17a34611b1533d8a281ff680dc5791b0ce0a11c25b35e11c8e75685509",
+  "target": "'",
+  "decision": "not a sentence",
+  "reason": "keyboard key label shown in the controls menu: the character is the key itself (\"'\"), so it is kept as is"
+ }
+}

@@ -357,7 +357,7 @@
   "review_source_sha256": null,
   "source_sha256": "3ed572aeba3ac975588c05acbee052441a23c352bce506c09cb6e229c7d42521",
   "target": "卡林顿将军知道你的真实身份，似乎能够证明你的清白。他在失踪前一直在对谢里丹总统遇刺案进行反调查，并因此将怀疑对象锁定在国内几位有权有势的人物身上。其中一些人甚至可能就在五角大楼，这也解释了他为何突然失踪。执行这次任务时你必须格外小心，一旦触发警报，将军就可能被处决……",
-  "text_role": "other"
+  "text_role": "story"
  },
  "Hual01a.int:LevelInfo0:Title#0": {
   "disposition": "keep_source",

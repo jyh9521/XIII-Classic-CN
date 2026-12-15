@@ -62,6 +62,21 @@ def check(entry, quoted):
     return out
 
 
+# Text role by content (baseline STYLE.md): spoken lines are dialogue, briefings and the
+# service record are story, everything else is interface or system text.
+ROLE_PATTERNS = [
+    ('dialogue', re.compile(r'/Sentences\.|:EndMsgMap:|:XIIIMenuStory:Doc\d+LabText')),
+    ('story', re.compile(r':TexteDuBriefing|:XIIIMenuSkill:Doc\d+LabText')),
+]
+
+
+def text_role(sid):
+    for role, pat in ROLE_PATTERNS:
+        if pat.search(sid):
+            return role
+    return 'other'
+
+
 def load_tm():
     tm = {}
     for p in sorted(glob.glob(str(ROOT / 'work' / 'tm' / '*.json'))):
@@ -84,9 +99,20 @@ def originals(game):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--game', required=True)
-    ap.add_argument('--font', default=str(ROOT.parent / 'dl' / 'font' / 'LxgwMarkerGothic-v1.015' / 'fonts' / 'ttf' / 'LXGWMarkerGothic-Regular.ttf'))
+    ap.add_argument('--font', default=str(ROOT / 'deps' / 'fonts' / 'LXGWMarkerGothic-Regular.ttf'))
     ap.add_argument('--strict', action='store_true', help='fail on any untranslated entry')
+    ap.add_argument('--allow-unknown-input', action='store_true',
+                    help='build even when the originals do not match manifests/inputs-steam.json (unsupported)')
     args = ap.parse_args()
+
+    import deps
+    deps.fetch()
+    import inputs
+    bad = inputs.verify(args.game)
+    for b in bad:
+        print('INPUT', b)
+    if bad and not args.allow_unknown_input:
+        sys.exit('originals do not match the supported-input manifest; nothing was written')
 
     tm = load_tm()
     tracked = {}
@@ -103,7 +129,7 @@ def main():
         entries = []
         for sp in f.spans:
             e = {'id': sp.id, 'resource': f'system/{name}', 'context': sp.context,
-                 'text_role': 'dialogue' if '/Sentences.' in sp.id or ':EndMsgMap:' in sp.id else 'other',
+                 'text_role': text_role(sp.id),
                  'source': sp.text, 'source_sha256': sha(sp.text), 'target': None,
                  'disposition': 'untranslated', 'review': 'draft', 'review_source_sha256': None, 'reason': ''}
             if not sp.text.strip():
@@ -119,7 +145,7 @@ def main():
                     e.update(target=tgt, disposition='translated')
             elif sp.id in tracked and tracked[sp.id]['source_sha256'] == e['source_sha256']:
                 t = tracked[sp.id]
-                e.update({k: t[k] for k in ('target', 'disposition', 'review', 'review_source_sha256', 'reason', 'text_role')})
+                e.update({k: t[k] for k in ('target', 'disposition', 'review', 'review_source_sha256', 'reason')})
             if e['target'] is None:
                 missing += 1
             elif e['disposition'] != 'intentional_empty':
@@ -192,11 +218,31 @@ def main():
     plugin = ROOT / 'mongoose' / 'data' / 'system' / 'plugins'
     shutil.copy2(plugin / 'XIIIMongooseFix.asi', DIST / 'system' / 'plugins')
     shutil.copy2(plugin / 'XIIIMongooseFix.ini', DIST / 'system' / 'plugins')
-    loader = ROOT.parent / 'dl' / 'mongoose_rel' / 'system' / 'dinput8.dll'
+    loader = ROOT / 'deps' / 'mongoose' / 'dinput8.dll'
     shutil.copy2(loader, DIST / 'system')
+    # image text: redrawn from the original textures; the backup wins over a patched game folder
+    if (LOCALE / 'images.json').exists():
+        subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'imgpatch.py'),
+                               str(Path(args.game) / BACKUP_DIR / 'TexturesPC'),
+                               str(Path(args.game) / 'TexturesPC'), str(DIST)])
     for extra in sorted((ROOT / 'assets' / 'textures').glob('*.utx')) if (ROOT / 'assets' / 'textures').exists() else []:
         (DIST / 'TexturesPC').mkdir(exist_ok=True)
         shutil.copy2(extra, DIST / 'TexturesPC')
+    # license notices for what the payload contains or was generated from
+    lic = DIST / 'system' / 'plugins' / 'XIIIChinese' / 'licenses'
+    lic.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ROOT / 'mongoose' / 'LICENSE', lic / 'MIT-XIIIMongooseFix.txt')
+    for p in sorted((ROOT / 'deps' / 'fonts').glob('OFL-*.txt')):
+        shutil.copy2(p, lic / p.name)
+
+    # payload manifest: what install.py may write, with hashes for verification
+    payload = []
+    for p in sorted(q for q in DIST.rglob('*') if q.is_file()):
+        rel = p.relative_to(DIST).as_posix()
+        payload.append({'path': rel, 'size': p.stat().st_size, 'sha256': hashlib.sha256(p.read_bytes()).hexdigest()})
+    (DIST.parent / 'payload-manifest.json').write_text(json.dumps(
+        {'package': 'XIII-Classic-CN', 'inputs': hashlib.sha256(inputs.MANIFEST.read_bytes()).hexdigest(),
+         'files': payload}, indent=1) + '\n', encoding='utf-8')
     print('written', DIST)
 
 

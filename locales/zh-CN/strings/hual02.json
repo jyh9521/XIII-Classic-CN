@@ -708,7 +708,7 @@
   "review_source_sha256": null,
   "source_sha256": "42e84a2d2fb51b39b91a6f9837c65dcaf330cb687b4180722a8bc8670de039b4",
   "target": "卡林顿将军被关押在瓦尔帕军事基地，主角的任务是潜入基地救出这名囚犯。控制基地的雇佣兵一旦察觉任何异常就会处决将军，完成第一个目标后，主角必须护送将军到基地出口。",
-  "text_role": "other"
+  "text_role": "story"
  },
  "hual02.int:LevelInfo0:Title#0": {
   "disposition": "keep_source",
