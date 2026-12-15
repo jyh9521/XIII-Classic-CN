@@ -34,12 +34,32 @@ void Init()
     MongooseFix::onInitEvent().executeAll();
 }
 
+// The game declares no DPI awareness, so with Windows display scaling above 100% it is given
+// scaled coordinates while the display code sizes the window and back buffer from the real
+// monitor mode. At 200% the frame then lands in a window twice the screen and only its top-left
+// quarter shows. Declaring awareness before the game creates its window keeps both in pixels.
+static void DeclareDpiAware()
+{
+    using SetContext_t = BOOL(WINAPI*)(HANDLE);
+    if (auto hUser = GetModuleHandleW(L"user32.dll"))
+    {
+        if (auto pSetContext = reinterpret_cast<SetContext_t>(GetProcAddress(hUser, "SetProcessDpiAwarenessContext")))
+        {
+            // DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2
+            if (pSetContext(reinterpret_cast<HANDLE>(static_cast<intptr_t>(-4))))
+                return;
+        }
+        SetProcessDPIAware();
+    }
+}
+
 extern "C"
 {
     void __declspec(dllexport) InitializeASI()
     {
         std::call_once(CallbackHandler::flag, []()
         {
+            DeclareDpiAware();
             CallbackHandler::RegisterCallback(Init);
             CallbackHandler::RegisterCallback(L"Engine.dll", []() { MongooseFix::onEngineInitEvent().executeAll(); });
             CallbackHandler::RegisterCallback(L"D3DDrv.dll", []() { MongooseFix::onD3DDrvInitEvent().executeAll(); });
