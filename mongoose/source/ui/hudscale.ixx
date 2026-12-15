@@ -2,6 +2,9 @@ module;
 
 #include <common.hxx>
 
+// chinese.cpp: the engine's DrawString after that module has hooked it, or null.
+void* CnDrawStringTarget();
+
 export module hudscale;
 
 import common;
@@ -1001,7 +1004,11 @@ static void InitEngine()
     // then, so EBP is the only copy left.
     auto patternCharSize = module_pattern(L"Engine.dll", "8B 4E 0C 89 4D 00 5F 5E 5D 5B C3");
 
-    if (!pGuiPreRender || !pGuiPostRender || patternDrawString.empty() || patternCharSize.empty())
+    // The Chinese text module hooks DrawString first, which replaces the bytes the pattern
+    // looks for; hooking its address again chains this scaling in front of that module.
+    void* pDrawString = patternDrawString.empty() ? CnDrawStringTarget() : patternDrawString.get_first();
+
+    if (!pGuiPreRender || !pGuiPostRender || !pDrawString || patternCharSize.empty())
     {
         LogWarn("HudScale: the interface text path was not found, menu text stays at its font size");
         return;
@@ -1091,7 +1098,7 @@ static void InitEngine()
 
     shGuiPreRender = safetyhook::create_inline(pGuiPreRender, GuiPreRender);
     shGuiPostRender = safetyhook::create_inline(pGuiPostRender, GuiPostRender);
-    shDrawString = safetyhook::create_inline(patternDrawString.get_first(), DrawString);
+    shDrawString = safetyhook::create_inline(pDrawString, DrawString);
     mhCharSize = safetyhook::create_mid(patternCharSize.get_first(6), CharSize);
 
     if (!shGuiPreRender || !shGuiPostRender || !shDrawString || !mhCharSize)

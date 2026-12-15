@@ -37,6 +37,10 @@ import logging;
 
 namespace
 {
+    // Start of the engine's DrawString, kept for hudscale: once this module has hooked it, the
+    // function's first bytes are a jump and hudscale's byte pattern no longer finds it.
+    void* pDrawStringTarget = nullptr;
+
     constexpr uint8_t nLead0 = 0x80;
     constexpr uint8_t nTrail0 = 0xC0;
     constexpr int nSpan = 64;
@@ -493,6 +497,7 @@ namespace
         }
 
         pOrigCharSize = shCharSize.original<void*>();
+        pDrawStringTarget = patternDrawString.get_first(0);
         bReady = true;
         LogInfo("Chinese: {} glyphs in {} textures, text path hooked", glyphs.nCount, glyphs.nTextures);
     }
@@ -506,6 +511,12 @@ namespace
             MongooseFix::onEngineInitEvent().add([]() { InitEngine(); }, 50);
         }
     } chinese;
+}
+
+// Where hudscale should hook DrawString when its pattern no longer matches (see above).
+void* CnDrawStringTarget()
+{
+    return pDrawStringTarget;
 }
 
 // The Mongoose menu's own labels: the English text in, the engine's encoded Chinese out.
