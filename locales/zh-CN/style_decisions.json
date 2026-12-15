@@ -1,9 +1,9 @@
 {
  "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[110]#0": {
   "source_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
-  "target": ".",
+  "target": "小键盘 .",
   "decision": "not a sentence",
-  "reason": "keyboard key label shown in the controls menu: the character is the key itself ('.'), so it is kept as is"
+  "reason": "keyboard key label shown in the controls menu: '.' is the key itself (numpad decimal point), not a sentence end"
  },
  "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[221]#0": {
   "source_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",

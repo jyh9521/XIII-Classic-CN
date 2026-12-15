@@ -115,6 +115,10 @@ def main():
         sys.exit('originals do not match the supported-input manifest; nothing was written')
 
     tm = load_tm()
+    # Per-id targets that win over the memory, for a source text that needs a different
+    # translation in one place (the key labels: "Left" is a direction elsewhere).
+    opath = LOCALE / 'overrides.json'
+    overrides = json.loads(opath.read_text(encoding='utf-8')) if opath.exists() else {}
     tracked = {}
     for p in glob.glob(str(LOCALE / 'strings' / '*.json')):
         tracked.update(json.loads(Path(p).read_text(encoding='utf-8')))
@@ -134,6 +138,8 @@ def main():
                  'disposition': 'untranslated', 'review': 'draft', 'review_source_sha256': None, 'reason': ''}
             if not sp.text.strip():
                 e.update(target=sp.text, disposition='keep_source', reason='empty in the source')
+            elif sp.id in overrides and overrides[sp.id]['source_sha256'] == e['source_sha256']:
+                e.update(target=overrides[sp.id]['target'], disposition='translated')
             elif sp.text in tm:
                 # The local translation memory is the working copy and wins.
                 tgt = tm[sp.text]

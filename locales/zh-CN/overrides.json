@@ -1,0 +1,402 @@
+{
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[1]#0": {
+  "source_sha256": "896e4979eb837a7ccb132510dc1593ce6f497f0391924f7a33cef89cdd74f306",
+  "target": "鼠标左键",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[2]#0": {
+  "source_sha256": "d2fcbccab8f4110b4d2110847492f06a77264b3b396a35ece5a0fbc64bee08b6",
+  "target": "鼠标右键",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[3]#0": {
+  "source_sha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+  "target": "中断",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[4]#0": {
+  "source_sha256": "618ced35327b3ff0c8956d897c2b19b95d017dc9b15a79b0475c7be7124416bc",
+  "target": "鼠标中键",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[8]#0": {
+  "source_sha256": "292fffe328d07afdaba6f7f1a135258b1b6d2586b5edc54e6e22e599dd3ec077",
+  "target": "退格",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[12]#0": {
+  "source_sha256": "83b6054c6973b37fef217c478283a6d6a4bfb9a49f0fa34b83e2a32e432e340b",
+  "target": "小键盘 5",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[13]#0": {
+  "source_sha256": "dc8659db6d416dc32fcad510cc921af3c7eaf1176ddedfbe050ecf708fbac087",
+  "target": "回车",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[19]#0": {
+  "source_sha256": "858e4ba7a29fd38b630ed73a79e2738333b3fc6778fafa90252f5556c1262fdc",
+  "target": "暂停",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[20]#0": {
+  "source_sha256": "3cf63e3593c4115bf6b27859740dc65d47914e1ce5d08c0fbfe64b64a9d26bb8",
+  "target": "大写锁定",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[27]#0": {
+  "source_sha256": "037c968467aa3fd7c059c7d0b57e3460aa332f30db816efcd98943724a1d8db0",
+  "target": "Esc",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[32]#0": {
+  "source_sha256": "20eac5aae274985fd88629d19eddccbbec21dacd82a8c7a7dd99661f2135be02",
+  "target": "空格",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[37]#0": {
+  "source_sha256": "58eb9032e3bb83f0e39d644ebc87ca254117b95bf458483bec7379bea0b419d0",
+  "target": "方向键左",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[38]#0": {
+  "source_sha256": "55490a4bf3a8e8cb5eed69720293a700ff01ef7da2bfc749f332f626cb584916",
+  "target": "方向键上",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[39]#0": {
+  "source_sha256": "883361d5d682a1574410961ce51450b6e036a779c9f098dec71e28aec832bfa6",
+  "target": "方向键右",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[40]#0": {
+  "source_sha256": "b86d11af79188e58af384b421f2799b08bfb151939b4404679d948aae2720b0b",
+  "target": "方向键下",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[41]#0": {
+  "source_sha256": "2a78025de6aae5e7ff88e5a951bb3a78ddd67388913529cf9e2dd9653e62b02d",
+  "target": "选择",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[42]#0": {
+  "source_sha256": "df0fe79898ef413ea686b3c25368cff678815b14862c796aa366ca40bdb547c7",
+  "target": "打印",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[43]#0": {
+  "source_sha256": "e3a67d9540e9a204f7dc4aa9d44a0ec652856cfa932a21196bf9df23aa0e4cd1",
+  "target": "执行",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[44]#0": {
+  "source_sha256": "cf6a862397ef4702522adbb59270956b474828684b7718eb75f924e6598ddb07",
+  "target": "截屏",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[45]#0": {
+  "source_sha256": "8aa318eb7eaa233aada0d332bec14cb6a631c8fda25deb2c7d4f402888f1b1e2",
+  "target": "插入",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[46]#0": {
+  "source_sha256": "e2d0a54968ead24efc0dffa6ac78fc606dceec34a0f586177a74a54cc2272cf8",
+  "target": "删除",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[47]#0": {
+  "source_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+  "target": "帮助",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[96]#0": {
+  "source_sha256": "5063138722c831acc174dc0cdbd69e7a2f60e612a2bfa2f5210c0d5427383190",
+  "target": "小键盘 0",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[97]#0": {
+  "source_sha256": "9a33cf00bbdcca3b60a4d88aa0361cd310ffcfa5ee759368743c1fb458708202",
+  "target": "小键盘 1",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[98]#0": {
+  "source_sha256": "a034cb4a7aac1f6ba03c4a4ce12010e6fc5f14c9722f6f0ed366000195a467c8",
+  "target": "小键盘 2",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[99]#0": {
+  "source_sha256": "99e5215551c782d2fcde04d4e76b77661bb772c4912b3f97527aadca9339ce2f",
+  "target": "小键盘 3",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[100]#0": {
+  "source_sha256": "32f1c31606ba17b697902c5f019604652080219e2d1f822d48d8c6160b702d0f",
+  "target": "小键盘 4",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[101]#0": {
+  "source_sha256": "83b6054c6973b37fef217c478283a6d6a4bfb9a49f0fa34b83e2a32e432e340b",
+  "target": "小键盘 5",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[102]#0": {
+  "source_sha256": "6afa20a455dc00863224e67c8a7754997627c95f4c6b059ad9228a84a867bfc1",
+  "target": "小键盘 6",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[103]#0": {
+  "source_sha256": "7e9891898ccc2490539a09dd91a72c806262ef7f3bddb2b085302dd17481a384",
+  "target": "小键盘 7",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[104]#0": {
+  "source_sha256": "b9d2d549e298a9e0fbee7af02e5dae1307e98094c3dba9eca498bab186d37d49",
+  "target": "小键盘 8",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[105]#0": {
+  "source_sha256": "800677199e5fda790a852dbe2629f7d5a99686ff1038cff0b03bb0c55d1502e5",
+  "target": "小键盘 9",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[106]#0": {
+  "source_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+  "target": "小键盘 *",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[107]#0": {
+  "source_sha256": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+  "target": "小键盘 +",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[108]#0": {
+  "source_sha256": "be237eda7fff4fd3596647c9665e5ec5f502602c74167b939b587a2abcbda156",
+  "target": "小键盘分隔符",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[109]#0": {
+  "source_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "target": "小键盘 -",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[110]#0": {
+  "source_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+  "target": "小键盘 .",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[111]#0": {
+  "source_sha256": "8a5edab282632443219e051e4ade2d1d5bbc671c781051bf1437897cbdfea0f1",
+  "target": "小键盘 /",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[144]#0": {
+  "source_sha256": "5746ae843158310abe313731abb28dfda349f4ce700d8693bc871f5f139a2ee9",
+  "target": "数字锁定",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[145]#0": {
+  "source_sha256": "964af83f75ca80b10fa44c19be5eb4a788da5c981a690d4c2ac4bbec395ba11d",
+  "target": "滚动锁定",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[160]#0": {
+  "source_sha256": "18d9a993282a4a7261173cbe390b4f4b8b3abcb53aa81922b53c8d6d931e8640",
+  "target": "左 Shift",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[161]#0": {
+  "source_sha256": "06b4509235e70e66d92360957374ce70be91d2a3d36cdc109fee739fe3695e48",
+  "target": "右 Shift",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[162]#0": {
+  "source_sha256": "4cabb15b36b04cb19f30b9b0f8644528b82b592de2bcf4a667b0629c4ced5eb9",
+  "target": "左 Ctrl",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[163]#0": {
+  "source_sha256": "efdb5c65e848bdc102901d49df1b5c5cefeccbab195f1ae02786283cbafbddeb",
+  "target": "右 Ctrl",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[164]#0": {
+  "source_sha256": "677f12aa7b3158030c15d6dc7e4796ed5b8d726747d7e824a88557d26b566809",
+  "target": "左 Alt",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[165]#0": {
+  "source_sha256": "366871516b79a87347e0c9adc1e2622104ead699d5aa977f90c3fcb45773dca0",
+  "target": "右 Alt",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[186]#0": {
+  "source_sha256": "1a68548f90da2bfcb7adc4c2a80f4b612643ee7f89259b998b008c4309397b8a",
+  "target": ";",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[200]#0": {
+  "source_sha256": "a2fda04c1a98e38c33dbe18dc449f1cd01e1d1ad1969e4acda55672e7807dcb9",
+  "target": "手柄键 1",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[201]#0": {
+  "source_sha256": "cdb1040efd979d959344643dcb9218c22e97c63c7ccf113f3c44090661effe18",
+  "target": "手柄键 2",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[202]#0": {
+  "source_sha256": "2b34cc6ec957f5f1b60b0d7ad629d39e3c3588d0043003d5558ce6254875a53d",
+  "target": "手柄键 3",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[203]#0": {
+  "source_sha256": "1ef37683aae3756e4d85679afe06feb80065b0fb2689c3010b35c47a4c92c4d8",
+  "target": "手柄键 4",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[204]#0": {
+  "source_sha256": "16e37f7868773a9e2c709aa13cff81c2cf019408fc69cddaeacef3400ea554f6",
+  "target": "手柄键 5",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[205]#0": {
+  "source_sha256": "830f2b4cb4ed1c3ec81460ff1fbaaef7a2a9ad10b9384f25021e9f06403b02fd",
+  "target": "手柄键 6",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[206]#0": {
+  "source_sha256": "4e6496475ff94454fea31640c8d992d0658a99cc0c0e461d01ed207729a04ed6",
+  "target": "手柄键 7",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[207]#0": {
+  "source_sha256": "6124b3580bfd940964e1870021918790048efa8a17d366b6c6ab9678656d2441",
+  "target": "手柄键 8",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[208]#0": {
+  "source_sha256": "c4d204a35e1c52d4ea98478709b60cf78f331165fa1f567efbcc3ee96e19fe54",
+  "target": "手柄键 9",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[209]#0": {
+  "source_sha256": "5534bd27fee3778a952f78cfcc39d84947b906fc299e0207da2bbd9bfd94704f",
+  "target": "手柄键 10",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[210]#0": {
+  "source_sha256": "37ca9c440fb8336af355da3b1fa1604a9a471aa1eecf10c88ed8dc9af1833374",
+  "target": "手柄键 11",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[211]#0": {
+  "source_sha256": "89792ab075605038b270f097ce946695c740d710e1845de0bdfbe08f9018f1c1",
+  "target": "手柄键 12",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[212]#0": {
+  "source_sha256": "23d3fa2d1f16871db20dc152ef928b0fbea61f22440adcbd63e1b8d13c0cbcfc",
+  "target": "手柄键 13",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[213]#0": {
+  "source_sha256": "d6325a6ae8b194137d4d22799d8c52b2cb2b29e1c72fa4ab8ed801968ff8b39d",
+  "target": "手柄键 14",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[214]#0": {
+  "source_sha256": "339328f5e194250463c5ad3731a2d63d2b036312c816ad6cb69afb6f24a016d3",
+  "target": "手柄键 15",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[215]#0": {
+  "source_sha256": "a3a29149a2a211aa1ac0b77d50bfa98f0f341080378ce20cda5388327b8c6c64",
+  "target": "手柄键 16",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[224]#0": {
+  "source_sha256": "884d308dca594ebebc44b4ed70acfabe8a74a939fdddd093482ff29b202ad805",
+  "target": "手柄 X 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[225]#0": {
+  "source_sha256": "f34641e411064b73ed4d2533eb5f80166c9d9da0891c1961a3c9f6381824cd23",
+  "target": "手柄 Y 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[226]#0": {
+  "source_sha256": "a06b5723edb88473d827b6ead5b1c22ec028b825597c2e442f94fd550159a90b",
+  "target": "手柄 Z 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[227]#0": {
+  "source_sha256": "e60b257af0d9853feab50748b47ab941f951ea694ef0103ce7423867e6425c9d",
+  "target": "手柄 R 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[228]#0": {
+  "source_sha256": "e1e022c7ccdc017cc04b999f2817e505302984853e29685a98b8db237925bfa0",
+  "target": "鼠标 X 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[229]#0": {
+  "source_sha256": "5ea16613dda5c1c3e51f183bb35c537ff4ce6762bf583a98d8bfcccaee418248",
+  "target": "鼠标 Y 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[230]#0": {
+  "source_sha256": "caeda322c24e840845d38896bae9ca6fa2eb727f57a902c75d190f2d873bfe35",
+  "target": "鼠标 Z 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[231]#0": {
+  "source_sha256": "161ec872b624fd854bbbbcc7c91d8d032498f3b038ccd9aa371807fbace26eb8",
+  "target": "鼠标 W 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[232]#0": {
+  "source_sha256": "c1309adc8bef8da1799b1fe106106fc3f0de2c41284a22a4d0f82e9c2152718a",
+  "target": "手柄 U 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[233]#0": {
+  "source_sha256": "a9d1f186eeac0e10ae57421b83b3b97d8e870d986a28187ad193f354f3c71c71",
+  "target": "手柄 V 轴",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[236]#0": {
+  "source_sha256": "bb74ab39a8f495341303afeac43c30b699894bcfd84423b95ec377b3292ea73d",
+  "target": "滚轮上",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[237]#0": {
+  "source_sha256": "05bf68b1c76227584fd8b3616a5219e80583ea8e1ebc9f3d6f54df76f201f18e",
+  "target": "滚轮下",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[240]#0": {
+  "source_sha256": "bee6fe9c17a61b87390f4454752ac72184f69ad7320501327f0f7bdf03693c03",
+  "target": "手柄方向键上",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[241]#0": {
+  "source_sha256": "654cd0efda65099c9cc75dfc8c9072c172ec4f5846ac155a4abc03003b51e775",
+  "target": "手柄方向键下",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[242]#0": {
+  "source_sha256": "271b924ac2fbbab52fd6ddb7abf6320c4343d152ae7b5bfec551360338b33d96",
+  "target": "手柄方向键左",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[243]#0": {
+  "source_sha256": "1169da67c0d1edcbbdff75b64414760d4ce9d06e8ace3e2ec7bbf5961b49da01",
+  "target": "手柄方向键右",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[252]#0": {
+  "source_sha256": "6545a810cfbbdaef53475f427f9f5cbb269381e34bdd24009b605cb34929b0a3",
+  "target": "无名称",
+  "reason": "key label in the controls menu; the same English word elsewhere is translated differently"
+ }
+}
