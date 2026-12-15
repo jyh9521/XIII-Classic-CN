@@ -39,7 +39,7 @@ Ops (all boxes in picture coordinates, x0 y0 x1 y1):
 """
 import math
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import ImageDraw, Image, ImageDraw, ImageFilter, ImageFont
 
 SS = 4  # supersampling factor for the glyph masks
 
@@ -176,6 +176,11 @@ def inpaint(img, op, store, rng):
         yy, xx = np.mgrid[y0:y1, x0:x1]
         rr = np.sqrt((xx - rg['cx']) ** 2 + (yy - rg['cy']) ** 2)
         m &= (rr >= rg['r0']) & (rr <= rg['r1'])
+    if op.get('poly'):
+        # only inside a polygon (lettering on a slanted band)
+        pm = Image.new('L', (x1 - x0, y1 - y0), 0)
+        ImageDraw.Draw(pm).polygon([(px - x0, py - y0) for px, py in op['poly']], fill=255)
+        m &= np.asarray(pm) > 127
     for b in op.get('keep', []):
         # parts of the picture that overlap the lettering and must stay
         m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
