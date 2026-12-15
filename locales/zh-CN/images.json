@@ -25964,6 +25964,3673 @@
      }
     }
    ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "magnetic_card"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      15,
+      51,
+      61,
+      61
+     ],
+     "tol": 40,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      14,
+      39,
+      62,
+      49
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      62,
+      62
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark",
+     "keep": [
+      [
+       0,
+       0,
+       64,
+       50
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      16,
+      40,
+      60,
+      48
+     ],
+     "text": "13182 号",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "angle": 180
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      51,
+      60,
+      61
+     ],
+     "text": "通行证",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.26
+     },
+     "angle": 180,
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "medikitmed"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "r",
+     "box": [
+      26,
+      8,
+      35,
+      42
+     ],
+     "tol": 60,
+     "by": "sat"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      12,
+      6,
+      37,
+      43
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "sat"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      13,
+      6,
+      36,
+      43
+     ],
+     "text": "急\n救",
+     "fill": "ink:r",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "line_gap": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "mediketiket"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "r",
+     "box": [
+      5,
+      1,
+      61,
+      11
+     ],
+     "tol": 60,
+     "by": "sat"
+    },
+    {
+     "op": "capture",
+     "name": "g",
+     "box": [
+      8,
+      24,
+      60,
+      28
+     ],
+     "tol": 40,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      0,
+      63,
+      23
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "sat"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      23,
+      63,
+      64
+     ],
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      1,
+      62,
+      13
+     ],
+     "text": "医疗箱",
+     "fill": "ink:r",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.26
+     },
+     "tracking": 0.15
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      13,
+      62,
+      22
+     ],
+     "text": "急救用品",
+     "fill": "ink:r",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     },
+     "tracking": 0.1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      23,
+      63,
+      29
+     ],
+     "text": "创可贴",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      30,
+      63,
+      36
+     ],
+     "text": "卷装纱布绷带",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      37,
+      63,
+      43
+     ],
+     "text": "酒精消毒液",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      44,
+      63,
+      50
+     ],
+     "text": "三联抗生素片",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      51,
+      63,
+      57
+     ],
+     "text": "剪刀、急救胶布",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      57,
+      63,
+      63
+     ],
+     "text": "烧伤喷雾 3 盎司",
+     "fill": "ink:g",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossierPentagone01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      30,
+      14,
+      110,
+      50
+     ],
+     "tol": 50,
+     "by": "dark",
+     "bg": "median:40,60,50,64"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      24,
+      8,
+      124,
+      62
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark",
+     "bg": "median:40,60,50,64"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      22,
+      24,
+      118,
+      40
+     ],
+     "text": "五角大楼",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.16
+     },
+     "angle": -28,
+     "tracking": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "bouteille3"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      45,
+      55,
+      78,
+      64
+     ],
+     "tol": 50,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      44,
+      54,
+      79,
+      65
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      46,
+      93,
+      77,
+      103
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      45,
+      54,
+      78,
+      65
+     ],
+     "text": "烈性",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      46,
+      93,
+      77,
+      103
+     ],
+     "text": "干金酒",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.1
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "bouteille2"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      44,
+      64,
+      80,
+      74
+     ],
+     "tol": 40,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      30,
+      52,
+      98,
+      112
+     ],
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 2,
+     "by": "dark",
+     "ring": {
+      "cx": 64,
+      "cy": 82,
+      "r0": 9,
+      "r1": 27
+     },
+     "keep": [
+      [
+       40,
+       73,
+       88,
+       92
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      0,
+      56,
+      12
+     ],
+     "text": "波本",
+     "fill": "#4a2c12",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "tracking": 0.4,
+     "arc": {
+      "cx": 64,
+      "cy": 82,
+      "r": 17,
+      "a0": -62,
+      "a1": 62
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      0,
+      60,
+      12
+     ],
+     "text": "威士忌",
+     "fill": "#4a2c12",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "tracking": 0.3,
+     "arc": {
+      "cx": 64,
+      "cy": 82,
+      "r": 17,
+      "a0": 242,
+      "a1": 118,
+      "inner": true
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "whitehousepass"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      27,
+      108,
+      228,
+      122
+     ],
+     "tol": 60,
+     "by": "dark"
+    },
+    {
+     "op": "capture",
+     "name": "r",
+     "box": [
+      45,
+      35,
+      90,
+      85
+     ],
+     "tol": 150,
+     "by": "sat"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      85,
+      2,
+      157,
+      18
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      106,
+      229,
+      123
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      40,
+      3,
+      215,
+      92
+     ],
+     "tol": 120,
+     "dilate": 2,
+     "grain": 0.15,
+     "margin": 2,
+     "by": "sat",
+     "keep": [
+      [
+       140,
+       48,
+       212,
+       100
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      86,
+      2,
+      156,
+      9
+     ],
+     "text": "白宫",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.14
+     },
+     "tracking": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      100,
+      10,
+      142,
+      17
+     ],
+     "text": "华盛顿",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.12
+     },
+     "tracking": 0.4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      44,
+      22,
+      212,
+      80
+     ],
+     "text": "通行证",
+     "fill": "ink:r",
+     "hand": {
+      "pen": "round",
+      "weight": 0.15,
+      "jitter": [
+       0.03,
+       0.06,
+       6
+      ]
+     },
+     "angle": 16,
+     "tracking": 0.2,
+     "distress": 0.1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      27,
+      107,
+      228,
+      122
+     ],
+     "text": "无印章无效",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.16
+     },
+     "tracking": 0.6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "amoscarte"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      24,
+      106,
+      150,
+      117
+     ],
+     "tol": 60,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      23,
+      104,
+      151,
+      119
+     ],
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      61,
+      137,
+      94,
+      144
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      23,
+      209,
+      153,
+      230
+     ],
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "by": "dark"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      24,
+      105,
+      150,
+      118
+     ],
+     "text": "特别探员",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      60,
+      137,
+      95,
+      144
+     ],
+     "text": "签名",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      24,
+      209,
+      152,
+      230
+     ],
+     "text": "兹证明本证所示签名及照片之持有人\n为联邦调查局正式委任之特别探员。",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     },
+     "line_gap": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "soutiensfinance01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      12,
+      86,
+      80,
+      92
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "#e6e6e6"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      10,
+      64,
+      250,
+      212
+     ],
+     "by": "dark",
+     "bg": "#e6e6e6",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.3,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      64,
+      90,
+      71
+     ],
+     "text": "支持者名单",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      212,
+      64,
+      245,
+      71
+     ],
+     "text": "州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      86,
+      80,
+      92
+     ],
+     "text": "威尔弗里德·富勒",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      86,
+      86,
+      92
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      86,
+      205,
+      92
+     ],
+     "text": "房地产业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      86,
+      212,
+      92
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      86,
+      250,
+      92
+     ],
+     "text": "加州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      93,
+      80,
+      99
+     ],
+     "text": "埃利斯·特纳",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      93,
+      86,
+      99
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      93,
+      205,
+      99
+     ],
+     "text": "安保系统",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      93,
+      212,
+      99
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      93,
+      250,
+      99
+     ],
+     "text": "加州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      100,
+      80,
+      106
+     ],
+     "text": "詹姆斯·S·佩里",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      100,
+      86,
+      106
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      100,
+      205,
+      106
+     ],
+     "text": "制药业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      100,
+      212,
+      106
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      100,
+      250,
+      106
+     ],
+     "text": "德州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      107,
+      80,
+      113
+     ],
+     "text": "杰米·沃恩",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      107,
+      86,
+      113
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      107,
+      205,
+      113
+     ],
+     "text": "计算机与电子业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      107,
+      212,
+      113
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      107,
+      250,
+      113
+     ],
+     "text": "加州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      114,
+      80,
+      120
+     ],
+     "text": "杰森·维泽",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      114,
+      86,
+      120
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      114,
+      205,
+      120
+     ],
+     "text": "生物技术研究",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      114,
+      212,
+      120
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      114,
+      250,
+      120
+     ],
+     "text": "亚拉巴马",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      121,
+      80,
+      127
+     ],
+     "text": "杰弗里·鲁宾斯坦",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      121,
+      86,
+      127
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      121,
+      205,
+      127
+     ],
+     "text": "商业经纪",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      121,
+      212,
+      127
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      121,
+      250,
+      127
+     ],
+     "text": "马里兰",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      128,
+      80,
+      134
+     ],
+     "text": "罗伯特·W·戴维斯",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      128,
+      86,
+      134
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      128,
+      205,
+      134
+     ],
+     "text": "保险业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      128,
+      212,
+      134
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      128,
+      250,
+      134
+     ],
+     "text": "纽约",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      135,
+      80,
+      141
+     ],
+     "text": "珍妮特·M·麦迪逊",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      135,
+      86,
+      141
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      135,
+      205,
+      141
+     ],
+     "text": "娱乐业·监制",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      135,
+      212,
+      141
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      135,
+      250,
+      141
+     ],
+     "text": "加州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      142,
+      80,
+      148
+     ],
+     "text": "迈克尔·里布斯",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      142,
+      86,
+      148
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      142,
+      205,
+      148
+     ],
+     "text": "农业化工",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      142,
+      212,
+      148
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      142,
+      250,
+      148
+     ],
+     "text": "德州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      149,
+      80,
+      155
+     ],
+     "text": "拉里·史密斯",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      149,
+      86,
+      155
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      149,
+      205,
+      155
+     ],
+     "text": "石油业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      149,
+      212,
+      155
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      149,
+      250,
+      155
+     ],
+     "text": "佛州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      156,
+      80,
+      162
+     ],
+     "text": "罗伯特·J·埃利奥特",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      156,
+      86,
+      162
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      156,
+      205,
+      162
+     ],
+     "text": "银行业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      156,
+      212,
+      162
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      156,
+      250,
+      162
+     ],
+     "text": "马里兰",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      163,
+      80,
+      169
+     ],
+     "text": "布兰·李",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      163,
+      86,
+      169
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      163,
+      205,
+      169
+     ],
+     "text": "娱乐业·歌手",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      163,
+      212,
+      169
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      163,
+      250,
+      169
+     ],
+     "text": "加州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      170,
+      80,
+      176
+     ],
+     "text": "冈瑟·范德诺特",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      170,
+      86,
+      176
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      170,
+      205,
+      176
+     ],
+     "text": "建筑业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      170,
+      212,
+      176
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      170,
+      250,
+      176
+     ],
+     "text": "纽约",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      177,
+      80,
+      183
+     ],
+     "text": "本杰明·爱德华兹",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      177,
+      86,
+      183
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      177,
+      205,
+      183
+     ],
+     "text": "重工业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      177,
+      212,
+      183
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      177,
+      250,
+      183
+     ],
+     "text": "堪萨斯",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      184,
+      80,
+      190
+     ],
+     "text": "加里·詹宁斯",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      184,
+      86,
+      190
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      184,
+      205,
+      190
+     ],
+     "text": "产权律师",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      184,
+      212,
+      190
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      184,
+      250,
+      190
+     ],
+     "text": "宾州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      191,
+      80,
+      197
+     ],
+     "text": "利亚姆·坎贝尔",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      191,
+      86,
+      197
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      191,
+      205,
+      197
+     ],
+     "text": "银行业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      191,
+      212,
+      197
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      191,
+      250,
+      197
+     ],
+     "text": "纽约",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      198,
+      80,
+      204
+     ],
+     "text": "加勒特·约翰斯顿",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      198,
+      86,
+      204
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      198,
+      205,
+      204
+     ],
+     "text": "汽车业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      198,
+      212,
+      204
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      198,
+      250,
+      204
+     ],
+     "text": "俄勒冈",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      205,
+      80,
+      211
+     ],
+     "text": "埃莉诺·谢泼德",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      81,
+      205,
+      86,
+      211
+     ],
+     "text": "：",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      88,
+      205,
+      205,
+      211
+     ],
+     "text": "旅游业",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      207,
+      205,
+      212,
+      211
+     ],
+     "text": "-",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      205,
+      250,
+      211
+     ],
+     "text": "佛州",
+     "fill": "#262626",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.17
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.55
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "一",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "二",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier03"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "三",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier05"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "五",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier07"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "七",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier09"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "九",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier17"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "十七",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossier20"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "二十",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossierXIII01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      40,
+      14,
+      92,
+      58
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "median:30,58,40,62"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      36,
+      10,
+      96,
+      60
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:30,58,40,62",
+     "dilate": 1
+    },
+    {
+     "op": "capture",
+     "name": "w",
+     "box": [
+      30,
+      60,
+      110,
+      114
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      26,
+      50,
+      120,
+      118
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      38,
+      14,
+      94,
+      56
+     ],
+     "text": "十三",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.24
+     },
+     "tracking": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      70,
+      110,
+      98
+     ],
+     "text": "绝密",
+     "fill": "ink:w",
+     "angle": 32,
+     "distress": 0.06,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "tracking": 0.2
+    }
+   ]
+  },
+  {
+   "package": "XIIIMeshObjets",
+   "tiles": [
+    [
+     "dossierWhitehouse01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      24,
+      71,
+      114,
+      93
+     ],
+     "by": "dark",
+     "tol": 40,
+     "bg": "median:30,100,90,104"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      20,
+      67,
+      118,
+      99
+     ],
+     "by": "dark",
+     "tol": 35,
+     "bg": "median:30,100,90,104",
+     "dilate": 1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      24,
+      69,
+      114,
+      94
+     ],
+     "text": "白宫\n华盛顿",
+     "fill": "ink:k",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "line_gap": 0.1,
+     "tracking": 0.2
+    }
+   ]
   }
  ]
 }
