@@ -21,7 +21,7 @@ CELL = 64            # texels per glyph cell
 TEX = 1024           # atlas size
 COLS = TEX // CELL   # 16
 PER_TEX = COLS * COLS
-EM = 54              # rendered em size inside the cell, leaves room for the outline
+EM = 50            # rendered em size inside the cell, about 0.78 of the line height
 OUTLINE = 2          # dark rim so white text reads on bright panels, like the stock fonts
 
 
@@ -111,7 +111,7 @@ class PackageWriter:
     def _props(self, usize, vsize, fmt):
         ubits, vbits = usize.bit_length() - 1, vsize.bit_length() - 1
         out = bytearray()
-        out += write_idx(self.name('bAlphaTexture')) + bytes([0x83])
+        out += write_idx(self.name('bAlphaTexture')) + bytes([0xD3, 0x00])
         out += write_idx(self.name('Format')) + bytes([0x01, fmt])
         out += write_idx(self.name('UBits')) + bytes([0x01, ubits])
         out += write_idx(self.name('VBits')) + bytes([0x01, vbits])
@@ -179,7 +179,7 @@ def main():
         atlas = np.zeros((TEX, TEX), dtype=np.uint8)
         for j, cell in enumerate(cells[t * PER_TEX:(t + 1) * PER_TEX]):
             r, c = divmod(j, COLS)
-            atlas[r * CELL:(r + 1) * CELL, c * CELL:(c + 1) * CELL] = add_outline(cell)
+            atlas[r * CELL:(r + 1) * CELL, c * CELL:(c + 1) * CELL] = cell
         if '--preview' in sys.argv:
             Image.fromarray(atlas).save(out / f'preview_{t}.png')
         pkg.add_texture(f'Glyphs{t}', TEX, TEX, 8, dxt5(atlas))

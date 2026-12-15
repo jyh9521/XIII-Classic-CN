@@ -4,6 +4,9 @@ module;
 #include <cstdio>
 #include <fstream>
 
+// chinese.cpp: the menu's English labels in, encoded Chinese out.
+const char* CnTranslate(const char* szText);
+
 export module mongoosemenu;
 
 import common;
@@ -739,6 +742,7 @@ static void Measure(void* pCanvas, const char* szText, float& fW, float& fH)
 {
     fW = 0.0f;
     fH = 0.0f;
+    szText = CnTranslate(szText);
 
     auto pFont = MenuFont(pCanvas);
     if (!pFont || !pWrappedPrint)
@@ -764,6 +768,7 @@ static void Measure(void* pCanvas, const char* szText, float& fW, float& fH)
 // X and Y in authored 640x480 space; centring in canvas units, where the metrics are.
 static void Text(const Draw& d, float fX, float fY, const char* szText, FColour colour, bool bCentre = false)
 {
+    szText = CnTranslate(szText);
     auto pFont = MenuFont(d.pCanvas);
     if (!pFont || !pWrappedPrint)
         return;
