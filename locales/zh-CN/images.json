@@ -31812,6 +31812,1123 @@
      }
     }
    ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tpub04"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i3_4",
+     "box": [
+      3,
+      4,
+      73,
+      21
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      0,
+      77,
+      25
+     ],
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3,
+     "mask_box": [
+      [
+       2,
+       3,
+       74,
+       22
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      4,
+      73,
+      21
+     ],
+     "text": "泡泡糖",
+     "fill": "#f2ead2",
+     "hand": {
+      "pen": "round",
+      "weight": 0.2,
+      "jitter": [
+       0.03,
+       0.06,
+       5
+      ]
+     },
+     "tracking": 0.1,
+     "outline": {
+      "width": 1.2,
+      "color": "#3a2410"
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i8_40",
+     "box": [
+      8,
+      40,
+      36,
+      58
+     ],
+     "by": "sat",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      39,
+      37,
+      59
+     ],
+     "by": "sat",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      40,
+      36,
+      58
+     ],
+     "text": "新品!",
+     "fill": "ink:i8_40",
+     "hand": {
+      "pen": "round",
+      "weight": 0.18,
+      "jitter": [
+       0.03,
+       0.06,
+       5
+      ]
+     },
+     "angle": -10
+    },
+    {
+     "op": "capture",
+     "name": "i10_69",
+     "box": [
+      10,
+      69,
+      111,
+      81
+     ],
+     "by": "bright",
+     "tol": 150
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      8,
+      67,
+      113,
+      83
+     ],
+     "by": "bright",
+     "tol": 135,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      10,
+      69,
+      111,
+      81
+     ],
+     "text": "牙　膏",
+     "fill": "ink:i10_69",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.2
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "capture",
+     "name": "i6_114",
+     "box": [
+      6,
+      114,
+      38,
+      124
+     ],
+     "by": "bright",
+     "tol": 140
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      112,
+      40,
+      126
+     ],
+     "by": "bright",
+     "tol": 125,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      114,
+      38,
+      124
+     ],
+     "text": "微笑",
+     "fill": "ink:i6_114",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i57_114",
+     "box": [
+      57,
+      114,
+      127,
+      124
+     ],
+     "by": "bright",
+     "tol": 140
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      55,
+      112,
+      129,
+      126
+     ],
+     "by": "bright",
+     "tol": 125,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      57,
+      114,
+      127,
+      124
+     ],
+     "text": "忘掉烦恼！",
+     "fill": "ink:i57_114",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tpub01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i13_6",
+     "box": [
+      13,
+      6,
+      119,
+      38
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      12,
+      5,
+      120,
+      39
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      13,
+      6,
+      119,
+      38
+     ],
+     "text": "肥肉丁",
+     "fill": "ink:i13_6",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     },
+     "tracking": 0.15
+    },
+    {
+     "op": "capture",
+     "name": "i12_42",
+     "box": [
+      12,
+      42,
+      119,
+      54
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      41,
+      120,
+      55
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      42,
+      119,
+      54
+     ],
+     "text": "超级食品店",
+     "fill": "ink:i12_42",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "tracking": 0.15
+    },
+    {
+     "op": "capture",
+     "name": "i7_69",
+     "box": [
+      7,
+      69,
+      61,
+      101
+     ],
+     "by": "sat",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      68,
+      62,
+      102
+     ],
+     "by": "sat",
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      69,
+      61,
+      101
+     ],
+     "text": "大",
+     "fill": "#b03030",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.26
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i9_100",
+     "box": [
+      9,
+      100,
+      56,
+      122
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      8,
+      99,
+      57,
+      123
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      9,
+      100,
+      56,
+      122
+     ],
+     "text": "布朗克斯\n烤肉",
+     "fill": "ink:i9_100",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "line_gap": 0.1
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tpub02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i2_11",
+     "box": [
+      2,
+      11,
+      72,
+      32
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:62,36,72,42"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      10,
+      73,
+      33
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "median:62,36,72,42"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      11,
+      72,
+      32
+     ],
+     "text": "畅　饮",
+     "fill": "ink:i2_11",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i2_44",
+     "box": [
+      2,
+      44,
+      58,
+      63
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:62,36,72,42"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      43,
+      59,
+      64
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "median:62,36,72,42"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      44,
+      58,
+      63
+     ],
+     "text": "汽水",
+     "fill": "ink:i2_44",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i5_107",
+     "box": [
+      5,
+      107,
+      123,
+      126
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      106,
+      124,
+      127
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      107,
+      123,
+      126
+     ],
+     "text": "温斯洛银行",
+     "fill": "ink:i5_107",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "tracking": 0.1
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "TSheridan"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i3_1",
+     "box": [
+      3,
+      1,
+      126,
+      26
+     ],
+     "by": "bright",
+     "tol": 150
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      0,
+      127,
+      27
+     ],
+     "by": "bright",
+     "tol": 140,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      1,
+      126,
+      26
+     ],
+     "text": "谢里丹",
+     "fill": "ink:i3_1",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "tracking": 0.4
+    },
+    {
+     "op": "capture",
+     "name": "i3_111",
+     "box": [
+      3,
+      111,
+      126,
+      126
+     ],
+     "by": "bright",
+     "tol": 140
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      106,
+      128,
+      128
+     ],
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3,
+     "mask_box": [
+      [
+       0,
+       110,
+       128,
+       126
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      111,
+      126,
+      126
+     ],
+     "text": "竞选总统",
+     "fill": "ink:i3_111",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "tracking": 0.4
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tgalbrain"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i0_1",
+     "box": [
+      0,
+      1,
+      122,
+      19
+     ],
+     "by": "light",
+     "tol": 180
+    },
+    {
+     "op": "capture",
+     "name": "i4_109",
+     "box": [
+      4,
+      109,
+      126,
+      127
+     ],
+     "by": "light",
+     "tol": 180
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      0,
+      128,
+      21
+     ],
+     "color": "#dec2a9"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      1,
+      122,
+      19
+     ],
+     "text": "总　统",
+     "fill": "ink:i0_1",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      104,
+      128,
+      128
+     ],
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3,
+     "mask_box": [
+      [
+       2,
+       107,
+       128,
+       128
+      ]
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      109,
+      126,
+      127
+     ],
+     "text": "加尔布雷恩",
+     "fill": "ink:i4_109",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.17
+     },
+     "tracking": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tmotel3"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i8_6",
+     "box": [
+      8,
+      6,
+      122,
+      56
+     ],
+     "by": "light",
+     "tol": 90
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      4,
+      124,
+      58
+     ],
+     "by": "light",
+     "tol": 80,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      6,
+      122,
+      56
+     ],
+     "text": "汽车旅馆",
+     "fill": "ink:i8_6",
+     "hand": {
+      "pen": "round",
+      "weight": 0.13,
+      "wobble": 0.02,
+      "slant": 0.15
+     },
+     "glow": {
+      "radius": 3,
+      "color": "#ff7020",
+      "strength": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tmotel4"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i8_6",
+     "box": [
+      8,
+      6,
+      122,
+      56
+     ],
+     "by": "sat",
+     "tol": 80
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      4,
+      124,
+      58
+     ],
+     "by": "sat",
+     "tol": 70,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      6,
+      122,
+      56
+     ],
+     "text": "汽车旅馆",
+     "fill": "ink:i8_6",
+     "hand": {
+      "pen": "round",
+      "weight": 0.13,
+      "wobble": 0.02,
+      "slant": 0.15
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tpub03"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i6_18",
+     "box": [
+      6,
+      18,
+      72,
+      31
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      17,
+      73,
+      32
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      18,
+      72,
+      31
+     ],
+     "text": "任务",
+     "fill": "ink:i6_18",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.25
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i12_31",
+     "box": [
+      12,
+      31,
+      46,
+      43
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      30,
+      47,
+      44
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      31,
+      46,
+      43
+     ],
+     "text": "目标",
+     "fill": "ink:i12_31",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.25
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i6_43",
+     "box": [
+      6,
+      43,
+      72,
+      57
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      42,
+      73,
+      58
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      43,
+      72,
+      57
+     ],
+     "text": "土星",
+     "fill": "ink:i6_43",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22,
+      "slant": 0.25
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i84_67",
+     "box": [
+      84,
+      67,
+      126,
+      123
+     ],
+     "by": "sat",
+     "tol": 70
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      83,
+      66,
+      127,
+      124
+     ],
+     "by": "sat",
+     "tol": 60,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      84,
+      67,
+      126,
+      123
+     ],
+     "text": "买\n它!",
+     "fill": "ink:i84_67",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "line_gap": 0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIIToits",
+   "tiles": [
+    [
+     "Tgaz"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i70_8",
+     "box": [
+      70,
+      8,
+      92,
+      60
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      69,
+      7,
+      93,
+      61
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      70,
+      8,
+      92,
+      60
+     ],
+     "text": "小心\n易爆",
+     "fill": "ink:i70_8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "angle": 90,
+     "line_gap": 0.1
+    }
+   ]
   }
  ]
 }
