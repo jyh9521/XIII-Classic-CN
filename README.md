@@ -41,7 +41,7 @@ python tools\install.py uninstall "C:\Program Files (x86)\Steam\steamapps\common
 | Mongoose Fix 设置页（39 条） | 已翻译，草稿 |
 | 载入画面、暂停画面、警报图、剧情文件（60 张图，72 个贴图） | 已重绘，见[图片清单](docs/IMAGES.md) |
 | 拟声词、标志、文件夹封面、护照、银行转账单、关卡场景贴图 | 保留原文，原因见图片清单 |
-| 过场视频（`.bik`） | 没有字幕，未处理 |
+| 过场视频（`.bik`，16 段） | 对白和画面英文都加了中文字幕（159 条），草稿，未实机验证 |
 
 主机版和联机服务相关的文本（PS2、Xbox Live、ubi.com）也一并翻译了，但 PC 版里多半不会出现，无法验证。
 

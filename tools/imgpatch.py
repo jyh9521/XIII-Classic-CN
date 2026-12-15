@@ -38,6 +38,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from upkg import Package  # noqa: E402
 import textures  # noqa: E402
+import imgstyle  # noqa: E402
 
 SPEC = ROOT / 'locales' / 'zh-CN' / 'images.json'
 
@@ -259,7 +260,11 @@ def erase(img, op):
 
 
 def apply_ops(img, ops, fonts):
+    store = {}
+    rng = np.random.default_rng(7)
     for op in ops:
+        if imgstyle.run(img, op, fonts, store, rng):
+            continue
         if op['op'] == 'fill':
             box = op['box']
             spec = op.get('color', 'sample')

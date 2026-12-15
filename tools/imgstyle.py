@@ -1,0 +1,480 @@
+"""Style-matched text redraw for textures.
+
+The plain "text" op in imgpatch.py draws a font as it is. The ops here copy the
+look of the lettering that is being replaced: the colours, gradient and wear
+of the original strokes, outline, shadow, glow, bevel, stencil bridges,
+typewriter jitter and the slant or perspective of the sign.
+
+Ops (all boxes in picture coordinates, x0 y0 x1 y1):
+
+  {"op": "capture", "name": "ink", "box": [...], "bg": "#rrggbb" | "sample", "tol": 40}
+      Remembers the pixels of the original lettering in the box (pixels whose
+      colour is farther than tol from the background colour).
+  {"op": "inpaint", "box": [...], "bg": ..., "tol": 40, "dilate": 1, "grain": 1.0}
+      Removes the lettering and rebuilds the plate or paper under it from the
+      pixels around, then puts back the grain of the plate.
+  {"op": "ctext", "box": [...], "text": "...", "font": "key", "size": 20, ...}
+      Draws text. Options:
+        scale_x       horizontal scale of every glyph (condensed lettering)
+        tracking      extra space between glyphs, px
+        line_gap      extra space between lines, px
+        align, valign left|center|right, top|middle|bottom
+        fit           shrink until the text fits the box (default true)
+        bold          thicken strokes by this many px
+        fill          "#rrggbb", {"grad": ["#top", "#bottom"]} or "ink:<name>"
+        noise         extra brightness noise in the fill, 0-1
+        outline       {"width": px, "color": c}
+        shadow        {"dx": px, "dy": px, "color": c, "blur": px, "opacity": 0-1}
+        glow          {"radius": px, "color": c, "strength": 0-3}
+        bevel         strength of a raised edge light, 0-1
+        stencil       bridge width in px; cuts the strokes the way a stencil does
+        distress      0-1; eats into the strokes with noise like worn paint
+        jitter        [dx, dy, ink]; typewriter: per glyph offset and ink density
+        blur          soften by this radius (match a blurry source)
+        angle         rotation in degrees
+        quad          [[x,y] * 4] maps the box onto this quadrilateral
+        blend         normal | multiply (ink printed on paper)
+        opacity       0-1
+        seed          random seed for noise, jitter and distress
+"""
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+SS = 4  # supersampling factor for the glyph masks
+
+
+def _col(c):
+    if isinstance(c, (list, tuple)):
+        return tuple(c) + ((255,) if len(c) == 3 else ())
+    c = c.lstrip('#')
+    v = tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
+    return v + ((int(c[6:8], 16),) if len(c) == 8 else (255,))
+
+
+def _bg_colour(a, box, spec):
+    if spec and spec.startswith('pixel:'):
+        px, py = (int(v) for v in spec[6:].split(','))
+        return a[py, px, :3].astype(np.float32)
+    if spec and spec.startswith('median:'):
+        bx = [int(v) for v in spec[7:].split(',')]
+        return np.median(a[bx[1]:bx[3], bx[0]:bx[2], :3].reshape(-1, 3), 0).astype(np.float32)
+    if spec and spec != 'sample':
+        return np.array(_col(spec)[:3], np.float32)
+    x0, y0, x1, y1 = box
+    edge = np.concatenate([a[y0, x0:x1], a[y1 - 1, x0:x1], a[y0:y1, x0], a[y0:y1, x1 - 1]])[:, :3]
+    q = (edge // 12).astype(np.int32)
+    k = q[:, 0] * 10000 + q[:, 1] * 100 + q[:, 2]
+    vals, counts = np.unique(k, return_counts=True)
+    return edge[k == vals[counts.argmax()]].mean(0).astype(np.float32)
+
+
+def ink_mask(img, box, bg=None, tol=40, dilate=0):
+    a = np.asarray(img).astype(np.float32)
+    x0, y0, x1, y1 = box
+    ref = _bg_colour(a, box, bg)
+    reg = a[y0:y1, x0:x1, :3]
+    m = np.sqrt(((reg - ref) ** 2).sum(2)) > tol
+    if dilate:
+        mi = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * dilate + 1))
+        m = np.asarray(mi) > 127
+    return m, ref
+
+
+def capture(img, op, store):
+    m, ref = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40))
+    x0, y0, x1, y1 = op['box']
+    if op.get('alpha'):
+        m = np.asarray(img)[y0:y1, x0:x1, 3] > 128
+        ref = np.zeros(3, np.float32) + 1000
+    a = np.asarray(img).astype(np.float32)[y0:y1, x0:x1, :3]
+    ys, xs = np.nonzero(m)
+    if len(ys) < 4:
+        raise ValueError(f'capture {op["name"]}: no lettering found in {op["box"]}')
+    px = a[ys, xs]
+    # keep the core of the strokes (drop anti-aliased edges toward the background)
+    d = np.sqrt(((px - ref) ** 2).sum(1))
+    core = d >= np.percentile(d, 35)
+    ys, xs, px = ys[core], xs[core], px[core]
+    t = (ys - ys.min()) / max(1, ys.max() - ys.min())
+    A = np.stack([np.ones_like(t), t], 1)
+    coef, *_ = np.linalg.lstsq(A, px, rcond=None)
+    resid = px - A @ coef
+    store[op['name']] = {'top': coef[0], 'bottom': coef[0] + coef[1], 'std': resid.std(0),
+                         'pixels': px, 'bg': ref}
+
+
+def _pullpush(reg, keep):
+    """Fill the holes (keep == 0) by multi-scale averaging of the kept pixels."""
+    h, w = keep.shape
+    levels = [(reg * keep[..., None], keep.copy())]
+    while min(levels[-1][1].shape) > 2:
+        c, k = levels[-1]
+        hh, ww = (c.shape[0] + 1) // 2 * 2, (c.shape[1] + 1) // 2 * 2
+        c = np.pad(c, ((0, hh - c.shape[0]), (0, ww - c.shape[1]), (0, 0)))
+        k = np.pad(k, ((0, hh - k.shape[0]), (0, ww - k.shape[1])))
+        c = c.reshape(hh // 2, 2, ww // 2, 2, 3).sum((1, 3))
+        k = k.reshape(hh // 2, 2, ww // 2, 2).sum((1, 3))
+        levels.append((c, k))
+    c, k = levels[-1]
+    est = c / np.maximum(k, 1e-6)[..., None]
+    for c, k in reversed(levels[:-1]):
+        up = np.repeat(np.repeat(est, 2, 0), 2, 1)[:c.shape[0], :c.shape[1]]
+        up = np.asarray(Image.fromarray(np.clip(up, 0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))).astype(np.float32)
+        here = c / np.maximum(k, 1e-6)[..., None]
+        wgt = np.clip(k, 0, 1)[..., None]
+        est = here * wgt + up * (1 - wgt)
+    return est[:h, :w]
+
+
+def inpaint(img, op, store, rng):
+    x0, y0, x1, y1 = op['box']
+    if op.get('alpha'):
+        a0 = np.asarray(img).copy()
+        sub = a0[y0:y1, x0:x1]
+        hit = sub[..., 3] > op.get('alpha_min', 8)
+        if 'mask_box' in op:
+            mm = np.zeros_like(hit)
+            for b in op['mask_box']:
+                mm[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
+            hit &= mm
+        sub[hit, 3] = 0
+        a0[y0:y1, x0:x1] = sub
+        img.paste(Image.fromarray(a0, 'RGBA'))
+        return
+    if op.get('clean'):
+        _plate(img, op, rng)
+        return
+    if 'mask_box' in op:
+        m = np.zeros((y1 - y0, x1 - x0), bool)
+        for b in op['mask_box']:
+            m[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
+    else:
+        m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1))
+    a = np.asarray(img).astype(np.float32).copy()
+    reg = a[y0:y1, x0:x1, :3]
+    keep = (~m).astype(np.float32)
+    smooth = _pullpush(reg, keep)
+    grain = op.get('grain', 1.0)
+    if grain and keep.sum() > 16:
+        # high-pass of the plate, copied from random kept pixels into the holes
+        low = np.asarray(Image.fromarray(np.clip(reg, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32)
+        hp = reg - low
+        far = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(7))) < 128
+        ky, kx = np.nonzero(far)
+        if len(ky) < 16:
+            ky, kx = np.nonzero(keep > 0)
+        hy, hx = np.nonzero(m)
+        pick = rng.integers(0, len(ky), len(hy))
+        noise = np.zeros_like(reg)
+        noise[hy, hx] = hp[ky[pick], kx[pick]]
+        smooth = smooth + noise * grain
+    reg = np.where(m[..., None], smooth, reg)
+    a[y0:y1, x0:x1, :3] = reg
+    img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+
+
+def _plate(img, op, rng):
+    """Rebuild a plain plate: each row takes the colour of the clean margins in that
+    row (boxes in op['clean']), columns are blended between left and right margins,
+    and grain copied from the clean pixels is laid on top."""
+    x0, y0, x1, y1 = op['box']
+    a = np.asarray(img).astype(np.float32).copy()
+    h, w = y1 - y0, x1 - x0
+    cl = np.zeros(a.shape[:2], bool)
+    for b in op['clean']:
+        cl[b[1]:b[3], b[0]:b[2]] = True
+    src = a[..., :3]
+    low = np.asarray(img.convert('RGB').filter(ImageFilter.GaussianBlur(op.get('smooth', 1.5)))).astype(np.float32)
+    # per-row colour from the left and right clean pixels of that row
+    out = np.zeros((h, w, 3), np.float32)
+    cx = (x0 + x1) / 2
+    for j, y in enumerate(range(y0, y1)):
+        xs = np.nonzero(cl[y])[0]
+        if len(xs) == 0:
+            out[j] = np.nan
+            continue
+        L, R = xs[xs < cx], xs[xs >= cx]
+        cL = np.median(low[y, L], 0) if len(L) else np.median(low[y, R], 0)
+        cR = np.median(low[y, R], 0) if len(R) else cL
+        t = np.linspace(0, 1, w)[:, None]
+        out[j] = cL * (1 - t) + cR * t
+    # rows without clean pixels: interpolate
+    bad = np.isnan(out[:, 0, 0])
+    if bad.all():
+        out[:] = np.median(low[cl], 0)
+    elif bad.any():
+        good = np.nonzero(~bad)[0]
+        for j in np.nonzero(bad)[0]:
+            up, dn = good[good < j], good[good > j]
+            if len(up) and len(dn):
+                t = (j - up[-1]) / (dn[0] - up[-1])
+                out[j] = out[up[-1]] * (1 - t) + out[dn[0]] * t
+            else:
+                out[j] = out[(up if len(up) else dn)[-1 if len(up) else 0]]
+    grain = op.get('grain', 1.0)
+    if grain:
+        hp = src - low
+        ys, xs = np.nonzero(cl)
+        pick = rng.integers(0, len(ys), h * w)
+        out += hp[ys[pick], xs[pick]].reshape(h, w, 3) * grain
+    a[y0:y1, x0:x1, :3] = out
+    img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+
+
+# ---------------------------------------------------------------- glyph masks
+
+def _glyph_mask(op, fonts, box, rng):
+    """Render the text big, crop it to its ink, then fit the ink into the box.
+
+    size      largest ink height in px (default: the box height minus pad)
+    pad       space kept free inside the box, px (number or [x, y])
+    scale_x   horizontal scale; squeeze (default true) narrows the glyphs down
+              to min_scale_x before shrinking the whole text to fit the width
+    tracking  space between glyphs, as a fraction of the glyph height
+    line_gap  space between lines, as a fraction of the glyph height
+    """
+    x0, y0, x1, y1 = box
+    bw, bh = (x1 - x0) * SS, (y1 - y0) * SS
+    N = 96 * SS
+    font = ImageFont.truetype(fonts[op.get('font', 'marker')], N)
+    if op.get('weight'):
+        font.set_variation_by_name(op['weight'])
+    lines = op['text'].split('\n')
+    tr = op.get('tracking', 0.06) * N
+    gap = op.get('line_gap', 0.18) * N
+    jit = op.get('jitter')
+    # each line rendered on its own canvas and cropped to ink, so that lines stack evenly
+    line_imgs, line_dens = [], []
+    for line in lines:
+        W = int(sum(font.getlength(c) + tr for c in line) + N)
+        im = Image.new('L', (max(W, N), int(N * 1.6)), 0)
+        dn = Image.new('L', im.size, 255)
+        d = ImageDraw.Draw(im)
+        x = N * 0.2
+        for ch in line:
+            if ch != ' ':
+                dx = dy = 0
+                ink = 255
+                if jit:
+                    dx = rng.normal(0, jit[0]) * N / 16
+                    dy = rng.normal(0, jit[1]) * N / 16
+                    if len(jit) > 2:
+                        ink = int(np.clip(255 * (1 - abs(rng.normal(0, jit[2]))), 90, 255))
+                d.text((x + dx, N * 0.2 + dy), ch, font=font, fill=255)
+                if ink < 255:
+                    g = Image.new('L', im.size, 0)
+                    ImageDraw.Draw(g).text((x + dx, N * 0.2 + dy), ch, font=font, fill=255)
+                    dn.paste(ink, (0, 0), g)
+            x += font.getlength(ch) + tr
+        bb = im.getbbox()
+        if not bb:
+            bb = (0, 0, 1, N)
+        # keep a common vertical frame: crop x to ink, y to the line's em box
+        top, bottom = int(N * 0.2 - N * 0.02), int(N * 0.2 + N * 1.04)
+        if op.get('ink_height', True):
+            top, bottom = bb[1], bb[3]
+        line_imgs.append(im.crop((bb[0], top, bb[2], bottom)))
+        line_dens.append(dn.crop((bb[0], top, bb[2], bottom)))
+    lw = max(i.width for i in line_imgs)
+    lh = max(i.height for i in line_imgs)
+    if not op.get('ink_height', True):
+        lh = line_imgs[0].height
+    H = int(lh * len(lines) + gap * (len(lines) - 1))
+    M = Image.new('L', (lw, H), 0)
+    D = Image.new('L', (lw, H), 255)
+    al = op.get('align', 'center')
+    for i, (im, dn) in enumerate(zip(line_imgs, line_dens)):
+        xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
+        yo = int(i * (lh + gap) + (lh - im.height) / 2)
+        M.paste(im, (xo, yo))
+        D.paste(dn, (xo, yo))
+    pad = op.get('pad', 1)
+    px, py = (pad, pad) if not isinstance(pad, list) else pad
+    aw, ah = bw - 2 * px * SS, bh - 2 * py * SS
+    maxh = op.get('size', None)
+    s = ah / H
+    if maxh:
+        s = min(s, maxh * SS / (H / len(lines)) if len(lines) == 1 else maxh * SS / lh)
+    sx = op.get('scale_x', 1.0)
+    if lw * s * sx > aw:
+        if op.get('squeeze', True):
+            sx = max(op.get('min_scale_x', 0.62), aw / (lw * s))
+        if lw * s * sx > aw:
+            s = aw / (lw * sx)
+    tw, th = max(1, int(lw * s * sx)), max(1, int(H * s))
+    M = M.resize((tw, th), Image.LANCZOS)
+    D = D.resize((tw, th), Image.LANCZOS)
+    va = op.get('valign', 'middle')
+    ox = px * SS + (0 if al == 'left' else (aw - tw if al == 'right' else (aw - tw) // 2))
+    oy = py * SS + (0 if va == 'top' else (ah - th if va == 'bottom' else (ah - th) // 2))
+    mask = Image.new('L', (bw, bh), 0)
+    dens = Image.new('L', (bw, bh), 255)
+    mask.paste(M, (int(ox), int(oy)))
+    dens.paste(D, (int(ox), int(oy)))
+    m = np.asarray(mask).astype(np.float32) / 255
+    if op.get('bold'):
+        k = int(op['bold'] * SS) * 2 + 1
+        m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(k))).astype(np.float32) / 255
+    if op.get('stencil'):
+        m = _stencil(m, op['stencil'] * SS, op.get('stencil_every', 0.5), rng)
+    if op.get('distress'):
+        m = _distress(m, op['distress'], op.get('distress_scale', 2.0), rng)
+    return m, np.asarray(dens).astype(np.float32) / 255
+
+
+def _stencil(m, gap, every, rng):
+    """Cut bridges across strokes: at the middle of each long horizontal and
+    vertical run a gap is left, like the ties of a stencil plate."""
+    b = m > 0.5
+    out = m.copy()
+    h, w = b.shape
+    g = max(1, int(gap))
+    # vertical strokes: tall runs in a column get a horizontal cut
+    for axis in (0, 1):
+        bb = b if axis == 0 else b.T
+        o = out if axis == 0 else out.T
+        hh, ww = bb.shape
+        step = max(g * 3, int(ww * 0.03))
+        for x in range(0, ww, 1):
+            col = bb[:, x]
+            if not col.any():
+                continue
+            d = np.diff(np.concatenate([[0], col.astype(np.int8), [0]]))
+            starts, ends = np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]
+            for s, e in zip(starts, ends):
+                if e - s > hh * every:
+                    c = (s + e) // 2
+                    o[c - g // 2:c + g - g // 2, x] = 0
+    return out
+
+
+def _noise(shape, scale, rng):
+    h, w = shape
+    sh, sw = max(2, int(h / scale)), max(2, int(w / scale))
+    n = rng.random((sh, sw)).astype(np.float32)
+    return np.asarray(Image.fromarray((n * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+
+
+def _distress(m, amount, scale, rng):
+    n = 0.6 * _noise(m.shape, scale * SS * 2, rng) + 0.4 * _noise(m.shape, scale * SS * 0.6, rng)
+    return m * (n > amount * 0.7).astype(np.float32)
+
+
+def _down(a):
+    h, w = a.shape[:2]
+    return a.reshape(h // SS, SS, w // SS, SS, *a.shape[2:]).mean((1, 3))
+
+
+def _blurf(a, r):
+    if r <= 0:
+        return a
+    im = Image.fromarray(np.clip(a * 255, 0, 255).astype(np.uint8))
+    return np.asarray(im.filter(ImageFilter.GaussianBlur(r))).astype(np.float32) / 255
+
+
+def ctext(img, op, fonts, store, rng):
+    x0, y0, x1, y1 = op['box']
+    m_ss, dens_ss = _glyph_mask(op, fonts, op['box'], rng)
+    m = _down(m_ss)
+    dens = _down(dens_ss)
+    h, w = m.shape
+    # fill colour per pixel
+    fill = op.get('fill', '#000000')
+    yy = np.linspace(0, 1, h)[:, None, None]
+    ys = np.nonzero(m.sum(1) > 0.01)[0]
+    if len(ys):
+        t = np.clip((np.arange(h) - ys.min()) / max(1, ys.max() - ys.min()), 0, 1)[:, None, None]
+    else:
+        t = yy
+    noise_amt = op.get('noise', 0)
+    if isinstance(fill, str) and fill.startswith('ink:'):
+        c = store[fill[4:]]
+        rgb = c['top'] * (1 - t) + c['bottom'] * t
+        rgb = np.broadcast_to(rgb, (h, w, 3)).copy()
+        lum = _noise((h, w), op.get('ink_grain', 1.5), rng) - 0.5
+        rgb += lum[..., None] * 2 * c['std'].mean() * op.get('ink_noise', 0.8)
+    elif isinstance(fill, dict) and 'grad' in fill:
+        a_, b_ = np.array(_col(fill['grad'][0])[:3], np.float32), np.array(_col(fill['grad'][1])[:3], np.float32)
+        rgb = np.broadcast_to(a_ * (1 - t) + b_ * t, (h, w, 3)).copy()
+    else:
+        rgb = np.broadcast_to(np.array(_col(fill)[:3], np.float32), (h, w, 3)).copy()
+    if noise_amt:
+        rgb *= (1 + (rng.random((h, w, 1)) - 0.5) * noise_amt)
+    if op.get('bevel'):
+        hm = _blurf(m, 1.0)
+        gy, gx = np.gradient(hm)
+        light = (-gx - gy) * op['bevel'] * 400
+        rgb = rgb + light[..., None]
+    alpha = m * dens
+    layers = []  # (rgb, alpha) bottom to top
+    if op.get('glow'):
+        g = op['glow']
+        ga = _blurf(m, g.get('radius', 3)) * g.get('strength', 1.5)
+        layers.append((np.broadcast_to(np.array(_col(g['color'])[:3], np.float32), (h, w, 3)), np.clip(ga, 0, 1)))
+    if op.get('shadow'):
+        s = op['shadow']
+        sm = np.roll(np.roll(m, s.get('dy', 1), 0), s.get('dx', 1), 1)
+        sm = _blurf(sm, s.get('blur', 0)) * s.get('opacity', 1.0)
+        layers.append((np.broadcast_to(np.array(_col(s.get('color', '#000000'))[:3], np.float32), (h, w, 3)), sm))
+    if op.get('outline'):
+        o = op['outline']
+        k = int(round(o['width'] * SS)) * 2 + 1
+        om = np.asarray(Image.fromarray((m_ss * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(k))).astype(np.float32) / 255
+        layers.append((np.broadcast_to(np.array(_col(o['color'])[:3], np.float32), (h, w, 3)), _down(om)))
+    layers.append((rgb, alpha))
+    # composite onto a transparent layer of the box size
+    out_rgb = np.zeros((h, w, 3), np.float32)
+    out_a = np.zeros((h, w), np.float32)
+    for c, a in layers:
+        a = np.clip(a, 0, 1)
+        na = a + out_a * (1 - a)
+        out_rgb = (c * a[..., None] + out_rgb * (out_a * (1 - a))[..., None]) / np.maximum(na, 1e-6)[..., None]
+        out_a = na
+    if op.get('blur'):
+        r = op['blur']
+        pre = Image.fromarray(np.clip(out_rgb, 0, 255).astype(np.uint8))
+        out_rgb = np.asarray(pre.filter(ImageFilter.GaussianBlur(r))).astype(np.float32)
+        out_a = _blurf(out_a, r)
+    out_a *= op.get('opacity', 1.0)
+    layer = Image.fromarray(np.dstack([np.clip(out_rgb, 0, 255), np.clip(out_a * 255, 0, 255)]).astype(np.uint8), 'RGBA')
+    full = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    full.paste(layer, (x0, y0))
+    if op.get('angle'):
+        full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
+    if op.get('quad'):
+        full = _warp(full, op['box'], op['quad'])
+    if op.get('blend') == 'multiply':
+        base = np.asarray(img).astype(np.float32)
+        la = np.asarray(full).astype(np.float32)
+        a = la[..., 3:4] / 255
+        mul = base[..., :3] * la[..., :3] / 255
+        base[..., :3] = base[..., :3] * (1 - a) + mul * a
+        img.paste(Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGBA'))
+    else:
+        img.alpha_composite(full)
+
+
+def _warp(layer, box, quad):
+    """Map the box rectangle onto quad (four corners: tl, tr, br, bl)."""
+    x0, y0, x1, y1 = box
+    src = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+    # PIL's PERSPECTIVE maps output -> input, so solve for quad -> box
+    A, B = [], []
+    for (X, Y), (u, v) in zip(quad, src):
+        A.append([X, Y, 1, 0, 0, 0, -u * X, -u * Y]); B.append(u)
+        A.append([0, 0, 0, X, Y, 1, -v * X, -v * Y]); B.append(v)
+    coef = np.linalg.solve(np.array(A, np.float64), np.array(B, np.float64))
+    return layer.transform(layer.size, Image.PERSPECTIVE, tuple(coef), Image.BICUBIC)
+
+
+def run(img, op, fonts, store, rng):
+    kind = op['op']
+    if kind == 'capture':
+        capture(img, op, store)
+    elif kind == 'inpaint':
+        inpaint(img, op, store, rng)
+    elif kind == 'ctext':
+        ctext(img, op, fonts, store, np.random.default_rng(op.get('seed', 13)))
+    else:
+        return False
+    return True

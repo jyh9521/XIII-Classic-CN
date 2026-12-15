@@ -23,21 +23,63 @@ MAX_W = MOVIE_W - 2 * 40
 OUTLINE = 2
 
 
+CLOSE = '，。、；：？！）」』》”’…—'
+
+
+def _greedy(para, font):
+    lines, line = [], ''
+    for ch in para:
+        if font.getlength(line + ch) > MAX_W and line:
+            # keep closing punctuation on the line it closes
+            if ch in CLOSE:
+                line += ch
+                continue
+            lines.append(line)
+            line = ch
+        else:
+            line += ch
+    lines.append(line)
+    return lines
+
+
 def wrap(text, font):
+    """Lines no wider than MAX_W. A line that needs two rows is split at the
+    punctuation mark that gives the most even rows, or else near the middle."""
     lines = []
     for para in text.split('\n'):
-        line = ''
-        for ch in para:
-            if font.getlength(line + ch) > MAX_W and line:
-                # keep closing punctuation on the line it closes
-                if ch in '，。、；：？！）」』》”’…—':
-                    line += ch
-                    continue
-                lines.append(line)
-                line = ch
+        if font.getlength(para) <= MAX_W:
+            lines.append(para)
+            continue
+        best = None
+        for i, ch in enumerate(para[:-1]):
+            if ch in CLOSE and para[i + 1] not in CLOSE:
+                a, b = para[:i + 1], para[i + 1:]
+                wa, wb = font.getlength(a), font.getlength(b)
+                if max(wa, wb) <= MAX_W and (best is None or max(wa, wb) < best[0]):
+                    best = (max(wa, wb), a, b)
+        if best and best[0] < MAX_W * 0.9 + 1:
+            lines += [best[1], best[2]]
+            continue
+        total = font.getlength(para)
+        if total <= 2 * MAX_W:
+            # even split by width, never starting a row with closing punctuation
+            half = total / 2
+            acc = 0
+            for i, ch in enumerate(para):
+                acc += font.getlength(ch)
+                if acc >= half:
+                    j = i + 1
+                    while j < len(para) and para[j] in CLOSE:
+                        j += 1
+                    a, b = para[:j], para[j:]
+                    if font.getlength(a) <= MAX_W and font.getlength(b) <= MAX_W:
+                        lines += [a, b] if b else [a]
+                        break
             else:
-                line += ch
-        lines.append(line)
+                lines += _greedy(para, font)
+            if acc >= half:
+                continue
+        lines += _greedy(para, font)
     return lines
 
 
