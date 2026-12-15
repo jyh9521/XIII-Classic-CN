@@ -1,0 +1,53 @@
+# 已知问题
+
+字段含义沿用汉化基准：状态、严重程度、归因、归因置信度分开记录。
+
+## XCN-1 高 DPI 屏幕上画面只显示左上角
+
+- 状态：fix_pending_verification；严重程度：high
+- 归因：localization（补丁带的插件），置信度 high_confidence_deduction
+- 环境：Windows 11，2880×1800，显示缩放 200%，Mongoose Fix 无边框模式
+- 现象：主菜单放大，只看得到左上部分；中文能显示
+- 证据：测试截图；插件日志显示 `Display: 2880x1800 borderless`
+- 原因：`XIII.exe` 未声明 DPI 感知，窗口和后台缓冲区按真实像素设置，Windows 又按 200% 放大
+- 修复：6ed29b0 起插件在建窗口前声明 DPI 感知。待用新版本重测
+- 临时办法：在 `XIII.exe` 属性 → 兼容性 → 更改高 DPI 设置 → 勾选“替代高 DPI 缩放行为”，由“应用程序”执行
+
+## XCN-2 菜单界面缩放被跳过
+
+- 状态：fix_pending_verification；严重程度：high
+- 归因：localization，置信度 verified（日志）
+- 证据：日志 `HudScale: the interface text path was not found, menu text stays at its font size`
+- 原因：中文模块先挂钩 DrawString，HudScale 按特征码找不到函数
+- 修复：e26e363 起 HudScale 改用中文模块记下的地址。待重测确认日志不再有这行
+
+## XCN-3 MenuScale 丢弃 4 处缩放点
+
+- 状态：investigating；严重程度：medium
+- 归因：unknown，置信度 unverified_hypothesis
+- 证据：日志 `MenuScale: dropped 4 live site(s) whose bytecode moved`
+- 说明：这段是 Mongoose Fix 原有代码，尚不清楚未装汉化时是否也会出现。需要在原版 Mongoose Fix 下对比一次
+
+## XCN-4 译文未经审校
+
+- 状态：open；严重程度：medium
+- 4691 条全部是草稿（review = draft），没有逐条对照游戏场景审校。术语表和标点规则已检查通过，但这不等于审校
+
+## XCN-5 过场视频没有字幕
+
+- 状态：deferred；严重程度：low
+- `.bik` 视频没有字幕轨，需要另做字幕方案
+
+## XCN-6 部分图片文字未处理
+
+- 状态：deferred；严重程度：low
+- 银行转账单、护照、验尸单、关卡场景贴图等保留英文，见[图片清单](IMAGES.md#保留原文)
+
+## XCN-7 主机和联机文本无法验证
+
+- 状态：wont_fix（无法测试）；严重程度：cosmetic
+- PS2、Xbox Live、ubi.com 相关文本已翻译，但 PC 版不会进入这些界面
+
+## 报告新问题
+
+请附上：游戏版本、补丁提交号、显示分辨率和缩放比例、场景与操作步骤、截图、`system\plugins\XIIIMongooseFix.log`，以及卸载汉化后同一场景是否正常。
