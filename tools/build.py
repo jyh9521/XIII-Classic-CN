@@ -221,6 +221,10 @@ def main():
 
     subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'build_font.py'), str(gpath), args.font, str(DIST)])
 
+    if (LOCALE / 'subtitles.json').exists():
+        subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'build_subtitles.py'),
+                               str(LOCALE / 'subtitles.json'), args.font, str(DIST)])
+
     plugin = ROOT / 'mongoose' / 'data' / 'system' / 'plugins'
     shutil.copy2(plugin / 'XIIIMongooseFix.asi', DIST / 'system' / 'plugins')
     shutil.copy2(plugin / 'XIIIMongooseFix.ini', DIST / 'system' / 'plugins')
