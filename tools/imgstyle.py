@@ -80,6 +80,9 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
         m = reg.mean(2) < ref.mean() - tol
     elif by == 'light':
         m = reg.min(2) > tol
+    elif by == 'bright':
+        # brighter than an absolute level
+        m = reg.mean(2) > tol
     elif by == 'lum':
         # darker than an absolute level (lettering on a patterned plate)
         m = reg.mean(2) < tol
