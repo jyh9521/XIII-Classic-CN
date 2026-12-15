@@ -14041,6 +14041,10043 @@
      "tracking": 0.3
     }
    ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Johansson01",
+     "Doc.Acount3_Johansson02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "西摩·D·麦考尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "北埃尔梅特街 1718 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "德克萨斯州达拉斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "爱德华·W·约翰森",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "哈里斯堡 20 街 1080 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "宾夕法尼亚州",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_MacCall01",
+     "Doc.Acount3_MacCall02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "威廉·斯坦德威尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "罗得岛大道 1739 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "华盛顿特区",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "西摩·D·麦考尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "北埃尔梅特街 1718 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "德克萨斯州达拉斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Pacha01",
+     "Doc.Acount3_Pacha02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "威廉·斯坦德威尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "罗得岛大道 1739 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "华盛顿特区",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "富兰克林·埃德尔布莱特",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "圣安德鲁斯路 2604 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "亚拉巴马州",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Rowland01",
+     "Doc.Acount3_Rowland02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "西摩·D·麦考尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "北埃尔梅特街 1718 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "德克萨斯州达拉斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "史蒂夫·罗兰",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "伊斯顿 17 街 612 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "马里兰州",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Kim01",
+     "Doc.Acount3_Kim02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "西摩·D·麦考尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "北埃尔梅特街 1718 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "德克萨斯州达拉斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "金·罗兰",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "伊斯顿 17 街 612 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "马里兰州",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Standwell01",
+     "Doc.Acount3_Standwell02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      101,
+      39,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      98,
+      271,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      161,
+      100,
+      199,
+      109
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      394,
+      98,
+      431,
+      106
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      117,
+      45,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      116,
+      285,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      117,
+      131,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      306,
+      116,
+      339,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      161,
+      116,
+      221,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      394,
+      115,
+      453,
+      124
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      144,
+      38,
+      153
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      160,
+      143,
+      198,
+      157
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      202,
+      143,
+      244,
+      157
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      142,
+      291,
+      151
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      393,
+      141,
+      437,
+      150
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      172,
+      49,
+      181
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      194,
+      289,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      395,
+      191,
+      413,
+      199
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      228,
+      27,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      223,
+      501,
+      233
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      136,
+      33,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      136,
+      69,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      136,
+      99,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      105,
+      136,
+      123,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      133,
+      136,
+      155,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      134,
+      269,
+      142
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      275,
+      134,
+      303,
+      142
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      99
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      391,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      101,
+      38,
+      111
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      162,
+      100,
+      198,
+      109
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      395,
+      98,
+      430,
+      106
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      117,
+      44,
+      126
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      116,
+      284,
+      125
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      117,
+      130,
+      126
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      307,
+      116,
+      338,
+      125
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      162,
+      116,
+      220,
+      125
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      395,
+      115,
+      452,
+      124
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      144,
+      37,
+      153
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      161,
+      143,
+      197,
+      157
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      203,
+      143,
+      243,
+      157
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      142,
+      290,
+      151
+     ],
+     "text": "冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      394,
+      141,
+      436,
+      150
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      172,
+      48,
+      181
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      194,
+      288,
+      202
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      396,
+      191,
+      412,
+      199
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      228,
+      26,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      223,
+      500,
+      233
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      137,
+      32,
+      144
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      137,
+      68,
+      144
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      137,
+      98,
+      144
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      106,
+      137,
+      122,
+      144
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      134,
+      137,
+      154,
+      144
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      135,
+      268,
+      141
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      276,
+      135,
+      302,
+      141
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "卡尔文·瓦克斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "中央公园西 96 街",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "纽约州纽约市",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "威廉·斯坦德威尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "罗得岛大道 1739 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      98
+     ],
+     "text": "华盛顿特区",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Waxpsd01",
+     "Doc.Acount3_Waxpsd02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      104,
+      39,
+      114
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      103,
+      287,
+      112
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      103,
+      203,
+      113
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      102,
+      447,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      121,
+      46,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      120,
+      296,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      121,
+      131,
+      130
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      318,
+      120,
+      351,
+      129
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      165,
+      119,
+      226,
+      127
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      118,
+      471,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      149,
+      36,
+      159
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      164,
+      148,
+      204,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      208,
+      148,
+      250,
+      162
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      148,
+      305,
+      161
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      147,
+      451,
+      156
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      177,
+      49,
+      185
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      195,
+      293,
+      203
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      409,
+      194,
+      426,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      229,
+      26,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      225,
+      499,
+      235
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      139,
+      33,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      139,
+      69,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      73,
+      139,
+      101,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      107,
+      139,
+      123,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      135,
+      139,
+      157,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      258,
+      139,
+      277,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      286,
+      139,
+      312,
+      149
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      86,
+      501,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      403,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      104,
+      38,
+      114
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      103,
+      286,
+      112
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      103,
+      202,
+      113
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      102,
+      446,
+      111
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      121,
+      45,
+      130
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      120,
+      295,
+      129
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      121,
+      130,
+      130
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      319,
+      120,
+      350,
+      129
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      166,
+      119,
+      225,
+      127
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      118,
+      470,
+      126
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      149,
+      35,
+      159
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      165,
+      148,
+      203,
+      161
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      209,
+      148,
+      249,
+      162
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      148,
+      304,
+      161
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      147,
+      450,
+      156
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      177,
+      48,
+      185
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      195,
+      292,
+      203
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      410,
+      194,
+      425,
+      202
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      229,
+      25,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      225,
+      498,
+      235
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      140,
+      32,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      140,
+      68,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      74,
+      140,
+      100,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      108,
+      140,
+      122,
+      148
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      136,
+      140,
+      156,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      259,
+      140,
+      276,
+      148
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      287,
+      140,
+      311,
+      148
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      58,
+      500,
+      71
+     ],
+     "text": "卡尔文·瓦克斯",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      72,
+      500,
+      86
+     ],
+     "text": "中央公园西 96 街",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      87,
+      500,
+      101
+     ],
+     "text": "纽约州纽约市",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.Acount3_Willard01",
+     "Doc.Acount3_Willard02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      11,
+      201,
+      29
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      89,
+      35,
+      167,
+      47
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      335,
+      33,
+      413,
+      45
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      50,
+      69,
+      59
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      50,
+      317,
+      58
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      101,
+      39,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      98,
+      271,
+      111
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      161,
+      100,
+      199,
+      109
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      394,
+      98,
+      431,
+      106
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      117,
+      45,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      116,
+      285,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      117,
+      131,
+      126
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      306,
+      116,
+      339,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      161,
+      116,
+      221,
+      125
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      394,
+      115,
+      453,
+      124
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      144,
+      38,
+      153
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      160,
+      143,
+      198,
+      157
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      202,
+      143,
+      244,
+      157
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      142,
+      291,
+      151
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      393,
+      141,
+      437,
+      150
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      172,
+      49,
+      181
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      194,
+      289,
+      202
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      395,
+      191,
+      413,
+      199
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      228,
+      27,
+      237
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      302,
+      223,
+      501,
+      233
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      136,
+      33,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      136,
+      69,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      136,
+      99,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      105,
+      136,
+      123,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      133,
+      136,
+      155,
+      145
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      255,
+      134,
+      269,
+      142
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      275,
+      134,
+      303,
+      142
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      57,
+      239,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      71,
+      239,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      86,
+      201,
+      102
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      239,
+      57,
+      501,
+      72
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      239,
+      71,
+      501,
+      87
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      239,
+      86,
+      501,
+      99
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      256,
+      201,
+      391,
+      218
+     ],
+     "by": "dark",
+     "bg": "#eeeeee",
+     "tol": 14,
+     "dilate": 1,
+     "grain": 0.1,
+     "margin": 4
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      11,
+      200,
+      29
+     ],
+     "text": "双向借贷转账单",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      35,
+      166,
+      47
+     ],
+     "text": "借方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      336,
+      33,
+      412,
+      45
+     ],
+     "text": "贷方交易",
+     "fill": "#1c1c1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      50,
+      68,
+      59
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      50,
+      316,
+      58
+     ],
+     "text": "姓名及地址",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      101,
+      38,
+      111
+     ],
+     "text": "社保号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      162,
+      100,
+      198,
+      109
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      395,
+      98,
+      430,
+      106
+     ],
+     "text": "账户码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      117,
+      44,
+      126
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      116,
+      284,
+      125
+     ],
+     "text": "税期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      117,
+      130,
+      126
+     ],
+     "text": "交易日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      307,
+      116,
+      338,
+      125
+     ],
+     "text": "标识",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      162,
+      116,
+      220,
+      125
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      395,
+      115,
+      452,
+      124
+     ],
+     "text": "交易代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      144,
+      37,
+      153
+     ],
+     "text": "金额",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      161,
+      143,
+      197,
+      157
+     ],
+     "text": "附属代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      203,
+      143,
+      243,
+      157
+     ],
+     "text": "570 冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      142,
+      290,
+      151
+     ],
+     "text": "冻结码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      394,
+      141,
+      436,
+      150
+     ],
+     "text": "拒付代码",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      172,
+      48,
+      181
+     ],
+     "text": "说明",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      194,
+      288,
+      202
+     ],
+     "text": "经办人",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      396,
+      191,
+      412,
+      199
+     ],
+     "text": "日期",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      228,
+      26,
+      237
+     ],
+     "text": "表号",
+     "fill": "#1c1c1c",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      303,
+      223,
+      500,
+      233
+     ],
+     "text": "温斯洛银行公司·交易凭证",
+     "fill": "#1c1c1c",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      137,
+      32,
+      144
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      137,
+      68,
+      144
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      137,
+      98,
+      144
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      106,
+      137,
+      122,
+      144
+     ],
+     "text": "日",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      134,
+      137,
+      154,
+      144
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      256,
+      135,
+      268,
+      141
+     ],
+     "text": "年",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      276,
+      135,
+      302,
+      141
+     ],
+     "text": "月",
+     "fill": "#1c1c1c",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      58,
+      238,
+      71
+     ],
+     "text": "威廉·斯坦德威尔",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      72,
+      238,
+      86
+     ],
+     "text": "罗得岛大道 1739 号",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      87,
+      200,
+      101
+     ],
+     "text": "华盛顿特区",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      240,
+      58,
+      500,
+      71
+     ],
+     "text": "克莱顿·威拉德",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      240,
+      72,
+      500,
+      86
+     ],
+     "text": "圣格雷瓜尔骑士修道院",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      240,
+      87,
+      500,
+      98
+     ],
+     "text": "新泽西州奈顿路",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      257,
+      202,
+      378,
+      217
+     ],
+     "text": "J·温斯洛",
+     "fill": "#161616",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
   }
  ]
 }

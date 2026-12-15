@@ -176,9 +176,30 @@ def inpaint(img, op, store, rng):
         # parts of the picture that overlap the lettering and must stay
         m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
     a = np.asarray(img).astype(np.float32).copy()
+    # fill from a margin around the box too, so a box that is almost all
+    # lettering still has clean plate to pull from
+    pad = op.get('margin', 0)
+    H, Wd = a.shape[:2]
+    X0, Y0, X1, Y1 = max(0, x0 - pad), max(0, y0 - pad), min(Wd, x1 + pad), min(H, y1 + pad)
+    big = np.zeros((Y1 - Y0, X1 - X0), bool)
+    big[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0] = m
+    if pad:
+        dark_out = np.ones_like(big)
+        dark_out[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0] = False
+        ref = a[Y0:Y1, X0:X1, :3].mean(2)
+        inside = a[y0:y1, x0:x1, :3].mean(2)
+        if (~m).any():
+            lo, hi = np.percentile(inside[~m], [5, 95])
+            # margin pixels that look like the plate, not lines or other print
+            big_keep = ~big & (~dark_out | ((ref >= lo - 10) & (ref <= hi + 10)))
+        else:
+            big_keep = ~big
+    else:
+        big_keep = ~big
+    full = _pullpush(a[Y0:Y1, X0:X1, :3], big_keep.astype(np.float32))
     reg = a[y0:y1, x0:x1, :3]
     keep = (~m).astype(np.float32)
-    smooth = _pullpush(reg, keep)
+    smooth = full[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0]
     grain = op.get('grain', 1.0)
     if grain and keep.sum() > 16:
         # high-pass of the plate, copied from random kept pixels into the holes
