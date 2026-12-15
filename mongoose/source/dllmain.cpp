@@ -34,10 +34,12 @@ void Init()
     MongooseFix::onInitEvent().executeAll();
 }
 
-// The game declares no DPI awareness, so with Windows display scaling above 100% it is given
-// scaled coordinates while the display code sizes the window and back buffer from the real
-// monitor mode. At 200% the frame then lands in a window twice the screen and only its top-left
-// quarter shows. Declaring awareness before the game creates its window keeps both in pixels.
+// The game declares no DPI awareness, so under any Windows display scaling other than 100% it is
+// given scaled coordinates while the display code sizes the window and back buffer from the real
+// monitor mode, and Windows stretches the result again: at 125% a fifth of the frame is cut off,
+// at 200% only the top-left quarter shows. Per-monitor awareness (v2) puts every coordinate in
+// physical pixels on every monitor, whatever its scale, so nothing here depends on the factor.
+// The plugin is loaded with WinDrv.dll, which creates the game window afterwards.
 static void DeclareDpiAware()
 {
     using SetContext_t = BOOL(WINAPI*)(HANDLE);
@@ -49,6 +51,7 @@ static void DeclareDpiAware()
             if (pSetContext(reinterpret_cast<HANDLE>(static_cast<intptr_t>(-4))))
                 return;
         }
+        // Windows 8.1 and older, or awareness already fixed by a compatibility setting
         SetProcessDPIAware();
     }
 }

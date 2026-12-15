@@ -293,6 +293,24 @@ static int __fastcall SetRes(uint8_t* pThis, void*, void* pViewport, int nX, int
     LogInfo("Display: {}x{} {} {} Hz, vsync {}", nBackBufferWidth.load(), nBackBufferHeight.load(),
         aszMode[nMode], *reinterpret_cast<int*>(pThis + nOffsetRefreshRate), bVSync ? "on" : "off");
 
+    // Which DPI the window really runs at; "unaware" with scaling above 100% means a cropped frame.
+    if (auto hUser = GetModuleHandleW(L"user32.dll"); hUser && GameWindow())
+    {
+        using GetDpiForWindow_t = UINT(WINAPI*)(HWND);
+        using GetCtx_t = HANDLE(WINAPI*)(HWND);
+        using Awareness_t = int(WINAPI*)(HANDLE);
+        auto pDpi = reinterpret_cast<GetDpiForWindow_t>(GetProcAddress(hUser, "GetDpiForWindow"));
+        auto pCtx = reinterpret_cast<GetCtx_t>(GetProcAddress(hUser, "GetWindowDpiAwarenessContext"));
+        auto pAware = reinterpret_cast<Awareness_t>(GetProcAddress(hUser, "GetAwarenessFromDpiAwarenessContext"));
+        if (pDpi && pCtx && pAware)
+        {
+            static constexpr const char* aszAware[] = { "unaware", "system aware", "per-monitor aware" };
+            const auto nAware = pAware(pCtx(GameWindow()));
+            LogInfo("DPI: window {} at {} percent scaling", (nAware >= 0 && nAware <= 2) ? aszAware[nAware] : "unknown",
+                static_cast<int>(pDpi(GameWindow()) * 100 / 96));
+        }
+    }
+
     onDeviceResetEvent().executeAll();
     return nResult;
 }

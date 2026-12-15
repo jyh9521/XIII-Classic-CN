@@ -29,7 +29,7 @@
 
 **与 Mongoose Fix 其他模块的关系。** 中文模块先挂 DrawString，之后函数开头变成跳转，HudScale 的特征码就找不到它，于是整套界面缩放被跳过，日志出现 `HudScale: the interface text path was not found`。现在中文模块记下 DrawString 的地址，HudScale 找不到特征码时改用这个地址再挂一层，缩放套在中文绘制外面。（代码已改，日志中的警告是否消失待验证）
 
-**高 DPI。** `XIII.exe` 没有声明 DPI 感知。在 Windows 显示缩放大于 100% 的屏幕上，Mongoose Fix 按显示器真实分辨率设置窗口和后台缓冲区，而 Windows 又把画面放大一次，结果只能看到左上角。插件现在在游戏创建窗口之前调用 `SetProcessDpiAwarenessContext(PER_MONITOR_AWARE_V2)`（旧系统退回 `SetProcessDPIAware`）。（2880×1800、200% 缩放的笔记本上观察到问题；修复效果待验证）
+**高 DPI。** `XIII.exe` 没有声明 DPI 感知。只要 Windows 显示缩放不是 100%，Mongoose Fix 就会按显示器真实分辨率设置窗口和后台缓冲区，Windows 再按缩放比例放大一次，画面被裁掉一部分：125% 时少五分之一，200% 时只剩左上角四分之一。插件现在在游戏创建窗口之前调用 `SetProcessDpiAwarenessContext(PER_MONITOR_AWARE_V2)`（Windows 8.1 及更早的系统退回 `SetProcessDPIAware`），所有坐标都按物理像素计算，和缩放比例无关；多显示器缩放不同时也一样。插件随 WinDrv.dll 加载（它导入 dinput8.dll），游戏窗口由 WinDrv 在这之后创建，所以声明能生效。日志里的 `DPI: window ... at N percent scaling` 一行显示游戏窗口实际的感知方式和缩放比例，应为 `per-monitor aware`。（问题在 2880×1800、200% 缩放的笔记本上观察到；修复效果待验证，其他缩放比例未测试）
 
 Mongoose Fix 设置页的标签通过 `locales/zh-CN/menu.tsv` 翻译，插件读取 `system\plugins\XIIIChinese\menu.txt`。
 
