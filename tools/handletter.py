@@ -19,6 +19,7 @@ Style keys (all optional):
   jitter     random offset and rotation per character, for comic lettering
              [dx, dy, degrees] as fractions of the character height
   bounce     vertical offset alternating per character (comic), fraction
+  ramp       [first, last] scale of the characters along the line (comic)
   thin_dense keep dense characters legible by thinning them (default true)
 """
 import json
@@ -259,6 +260,11 @@ def render_line(text, height, style, rng, ss=4):
         img = img.crop((x0, int(off), x1, int(off + H)))
         if cond != 1.0 and not style.get('skeleton'):
             img = img.resize((max(1, int(img.width * cond)), img.height), Image.LANCZOS)
+        ramp = style.get('ramp')
+        if ramp and len(text) > 1:
+            # comic lettering that grows or shrinks along the word
+            k = ramp[0] + (ramp[1] - ramp[0]) * i / (len(text) - 1)
+            img = img.resize((max(1, int(img.width * k)), max(1, int(img.height * k))), Image.LANCZOS)
         rot = 0
         dy = 0
         if jit:

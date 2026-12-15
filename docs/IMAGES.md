@@ -2,7 +2,7 @@
 
 重绘说明在 [locales/zh-CN/images.json](../locales/zh-CN/images.json)，处理方法见 [TECHNICAL](../TECHNICAL.md#贴图)。下表的单位是“一张图”，几块贴图拼成的文件算一张。对照预览用 `tools/imgpatch.py --preview` 在本地生成，游戏内截图还没有。
 
-## 已重绘（60 张图，72 个贴图）
+## 菜单与文件（60 张图，72 个贴图）
 
 | 包 | 贴图 | 张数 | 原文 | 中文与字体 |
 |---|---|---|---|---|
@@ -23,15 +23,36 @@
 | XIIIMenuStart | `Doc.livretmilitaire1`、`Doc.livretmilitaire2` | 2 | 军方档案的 DIED DURING MISSION 印章和放大镜里的文字 | 印章“任务中阵亡”，放大镜内文字翻译；表格底层小字保留 |
 | XIIIMenuStart | `Doc.traiteurzoom2` | 1 | 酒会订单放大镜里的送货地址 | Noto Serif SC |
 
+## 场景贴图（逐笔重绘）
+
+关卡包里的招牌、海报、包装、证件、门牌等，共 166 组，按原图的笔形、颜色、磨损和透视逐字重画，不套现成字体。人名按 [glossary](../locales/zh-CN/glossary.json)，游艇为“蜜蜂夫人号”，SPADS 等缩写保留。
+
+| 包 | 组数 | 例子 |
+|---|---|---|
+| XIII_SSH1 | 25 | 通缉令、指示牌、储物柜 |
+| XIIIMeshObjets | 19 | 档案封面、门禁卡、急救箱、酒瓶、白宫通行证、支持者名单 |
+| XIIIBar | 11 | 酒吧招牌、啤酒广告 |
+| XIIIPlage、XIIIToits | 18 | 海滩告示、菜单、屋顶广告牌（谢里丹竞选、汽车旅馆霓虹） |
+| XIIIMeshArmes | 8 | 武器和弹药箱 |
+| XIIIHual2、XIII_Hualpar | 13 | 基地标牌、隧道指示、部队徽章 |
+| XIIIMenuStart（文件） | 若干 | `Doc.dossier*` 档案编号、`Doc.Acount3_*` 转账单、`Doc.passport*`、`Skill.Info`、`Skill.spadslogo` 环形字、`Doc.ficheCoroner*` 验尸单、`Continue.dossier*` 印章 |
+| 其余关卡包 | 约 40 | 银行、管理局、船舱、宫殿平面图、监狱、医院、教堂、港口、缆车等 |
+
+## 拟声词（漫画字重画）
+
+36 张透明底漫画字，按原图配色、黑描边、倾斜和大小渐变重画成中文拟声词：
+
+| 位置 | 原文 → 中文 |
+|---|---|
+| 主菜单、选项、按键设置 | SLAM 砰、BAM 嘭、WOO WOO 呜呜、KSSHH 嘶嘶嘶、BAOOMM 轰隆隆、BRRRR 嗡嗡嗡嗡、BUZZZ 滋滋滋、TIP TAP 嗒嗒、BANG 砰、CRASH 哗啦、CLAP CLAP 啪啪 |
+| 游戏内特效（`XIIICine/effets.*`） | BANG 砰、BLAM 嘭、BAOOMM 轰隆、BZZZ 嗡嗡嗡、PLOUF 扑通、TA/TAC 嗒、VROOMM 轰轰、VROOOSH 呼呼呼、WHOOSH 嗖嗖、AAHH 啊啊、CLING 叮、CRASH 哗啦、CRAC 咔嚓、EEE 咿、KROAA 嘎啊、KSSHHH 嘶嘶嘶、QUACK 嘎嘎、TIC-TAC 嘀嗒 |
+| 惨叫字母（`XIIIMenu/SFX.*`） | A 啊、H ！（拼出“啊啊啊！”） |
+
 ## 保留原文
 
 | 内容 | 贴图 | 原因 |
 |---|---|---|
-| 拟声词 | `interface_home.*`、`interface_options.*`、`Controle_PC.*` 中的 BANG、CRASH、SLAM、TAP TAP 等 | 漫画风格的一部分，译文对话里也保留“TAP TAP” |
-| 标志和封面 | `Doc.dossier*`（TOP SECRET、PENTAGON、WHITE HOUSE、FBI 文件夹）、`Skill.spadslogo`、XIII 标志 | 属于美术设计，文件夹里的内容已有中文界面文本 |
-| 表格类证件 | `Doc.Acount3_*`（银行转账单 14 张）、`Doc.passport*`、`Skill.Info`、`Doc.ficheCoroner*`（验尸单） | 主要是姓名、编号、金额和手写字，翻译收益小，涂改风险大；暂缓 |
-| 地图 | `Doc.USArougetotal1`–`2` | 只有地名缩写和标记 |
-| 关卡场景贴图 | 关卡包里的招牌、海报等 | 数量多、属于场景美术，未盘点 |
-| 视频 | `.bik` 过场里的章节标题、地点、文件 | 不改视频，改用插件叠加中文字幕，见 `locales/zh-CN/subtitles.json` |
-
-“暂缓”的条目没有排除在范围外，后续可以补。关卡场景贴图还没有盘点，所以这份清单不代表全部图片文字。
+| SPADS 标志 | `XIIICamp/CStapimegalo`、各处 SPADS 字样 | 部队缩写，按术语表保留 |
+| 贴花 | `XIII_SSH1/SHdecalcoM` | 纯装饰，看不出完整文字 |
+| FBI 文件夹 | `Doc.dossierFBI1` | 缩写在中文里通用 |
+| 视频 | `.bik` 过场里的章节标题、地点、文件、拟声词 | 不改视频，改用插件叠加中文字幕，见 `locales/zh-CN/subtitles.json` |

@@ -37451,6 +37451,1852 @@
      "tracking": 0.15
     }
    ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.loadgameSlam"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      7,
+      249,
+      121
+     ],
+     "text": "砰！",
+     "fill": "#736db4",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080810"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 4
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.multiplayerBam"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      6,
+      122,
+      122
+     ],
+     "text": "嘭！",
+     "fill": "#acce31",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080800"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.newgameWoowoo"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      7,
+      250,
+      120
+     ],
+     "text": "呜！呜！",
+     "fill": "#ffc241",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080800"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.newgameksshhh"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      25,
+      13,
+      222,
+      93
+     ],
+     "text": "嘶嘶嘶",
+     "fill": "#ac998b",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.onlineBaomm"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      15,
+      11,
+      241,
+      115
+     ],
+     "text": "轰隆隆",
+     "fill": "#f6d331",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.15,
+       0.8
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#180c08"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 8
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_home.optionBrrrr"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      7,
+      250,
+      58
+     ],
+     "text": "嗡嗡嗡嗡",
+     "fill": "#b45b29",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.75
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_options.optionDifficultyBrrrr"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      7,
+      249,
+      121
+     ],
+     "text": "嗡嗡嗡嗡",
+     "fill": "#64ae4a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.75
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -14
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_options.optionSonBrrrr"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      7,
+      249,
+      121
+     ],
+     "text": "嗡嗡嗡嗡",
+     "fill": "#64ae4a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.75
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -14
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_options.optionSonBuzzz"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      11,
+      8,
+      244,
+      117
+     ],
+     "text": "滋滋滋",
+     "fill": "#8381cd",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.85
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000008"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_options.optionSonWoooo"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      8,
+      250,
+      120
+     ],
+     "text": "呜呜呜！",
+     "fill": "#e6ce31",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080800"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "interface_options.optionVideoTiptap"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      8,
+      249,
+      121
+     ],
+     "text": "嗒！嗒！",
+     "fill": "#bd5552",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#040000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Controle_PC.Bang"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      3,
+      124,
+      60
+     ],
+     "text": "砰！",
+     "fill": "#e67e41",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 1.5,
+      "color": "#201408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Controle_PC.Crash"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      4,
+      125,
+      60
+     ],
+     "text": "哗啦！",
+     "fill": "#99de6a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 1.5,
+      "color": "#101408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Controle_PC.clapclap"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      5,
+      123,
+      123
+     ],
+     "text": "啪\n啪",
+     "fill": "#eed673",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -8
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Controle_PC.ksshss"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      4,
+      124,
+      60
+     ],
+     "text": "嘶嘶嘶",
+     "fill": "#8b99c5",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.8
+      ]
+     },
+     "outline": {
+      "width": 1.5,
+      "color": "#101018"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 8
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Bang"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      23,
+      123,
+      110
+     ],
+     "text": "砰",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080c08"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 4
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Baommm"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      256
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      69,
+      251,
+      182
+     ],
+     "text": "轰隆",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.85
+      ]
+     },
+     "outline": {
+      "width": 4.6,
+      "color": "#000400"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 10
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Blam"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      11,
+      122,
+      116
+     ],
+     "text": "嘭",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -6
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Bzzz"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      38,
+      125,
+      76
+     ],
+     "text": "嗡嗡嗡",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.0,
+       0.8
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Plouf"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      26,
+      123,
+      87
+     ],
+     "text": "扑通！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Ta"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      64,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      7,
+      61,
+      58
+     ],
+     "text": "嗒",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 1.5,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Vroomm"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      36,
+      124,
+      89
+     ],
+     "text": "轰轰",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.85
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Vroosh"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      256
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      30,
+      250,
+      206
+     ],
+     "text": "呼呼呼",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.4,
+       0.6
+      ]
+     },
+     "outline": {
+      "width": 4.6,
+      "color": "#000400"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 12
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.WhooshM"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      256
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      61,
+      248,
+      185
+     ],
+     "text": "嗖嗖",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.15,
+       0.8
+      ]
+     },
+     "outline": {
+      "width": 4.6,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -8
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.aahh"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      37,
+      122,
+      92
+     ],
+     "text": "啊啊",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.15,
+       0.7
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#202020"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.cling"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      16,
+      123,
+      99
+     ],
+     "text": "叮",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080c08"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -6
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.craash"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      256,
+      256
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      17,
+      52,
+      247,
+      205
+     ],
+     "text": "哗啦",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 4.6,
+      "color": "#000400"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -10
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.crac"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      26,
+      123,
+      109
+     ],
+     "text": "咔嚓",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 8
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.iiik"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      23,
+      124,
+      102
+     ],
+     "text": "咿！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -8
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.kroaa"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      20,
+      119,
+      107
+     ],
+     "text": "嘎啊",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.1,
+       0.85
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 14
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.ksshhh"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      40,
+      121,
+      76
+     ],
+     "text": "嘶嘶嘶",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "ramp": [
+       1.0,
+       0.85
+      ]
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.quack"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      14,
+      123,
+      108
+     ],
+     "text": "嘎嘎",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -12
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.tac"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      64,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      6,
+      62,
+      58
+     ],
+     "text": "嗒",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 1.5,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.tictac"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      40,
+      125,
+      86
+     ],
+     "text": "嘀嗒",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenu",
+   "tiles": [
+    [
+     "SFX.ALetterM"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      19,
+      12,
+      98,
+      111
+     ],
+     "text": "啊",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -6
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenu",
+   "tiles": [
+    [
+     "SFX.HLetterM"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      31,
+      11,
+      98,
+      121
+     ],
+     "text": "！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05
+    }
+   ]
   }
  ]
 }
