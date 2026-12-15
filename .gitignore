@@ -1,0 +1,15 @@
+# build output
+mongoose/build/
+mongoose/data/system/plugins/*.asi
+mongoose/data/system/plugins/*.pdb
+dist/
+work/
+original/
+__pycache__/
+*.pyc
+# game files are never committed
+*.u
+*.utx
+*.unr
+*.uax
+*.bik
