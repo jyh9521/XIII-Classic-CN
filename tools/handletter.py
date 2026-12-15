@@ -495,7 +495,7 @@ def fit_weights(text, size, style, ss=3):
         gap = _gap_radius(sk)
         w = want
         if gap is not None:
-            w = min(want, 2 * gap * style.get('gap_fill', 0.95) / S)
+            w = min(want, max(style.get('min_frac', 0.7) * want, 2 * gap * style.get('gap_fill', 0.95) / S))
         res[ch] = w
     if res:
         lo = min(res.values())

@@ -149,7 +149,13 @@ def inpaint(img, op, store, rng):
         img.paste(Image.fromarray(a0, 'RGBA'))
         return
     if op.get('clean'):
+        before = np.asarray(img).copy()
         _plate(img, op, rng)
+        if op.get('keep'):
+            a = np.asarray(img).copy()
+            for b in op['keep']:
+                a[b[1]:b[3], b[0]:b[2]] = before[b[1]:b[3], b[0]:b[2]]
+            img.paste(Image.fromarray(a, img.mode))
         return
     if 'mask_box' in op:
         m = np.zeros((y1 - y0, x1 - x0), bool)
@@ -553,6 +559,8 @@ def ctext(img, op, fonts, store, rng):
         full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
     if op.get('quad'):
         full = _warp(full, op['box'], op['quad'])
+    if op.get('arc'):
+        full = _arcwarp(full, op['box'], op['arc'])
     if op.get('blend') == 'multiply':
         base = np.asarray(img).astype(np.float32)
         la = np.asarray(full).astype(np.float32)
@@ -562,6 +570,34 @@ def ctext(img, op, fonts, store, rng):
         img.paste(Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGBA'))
     else:
         img.alpha_composite(full)
+
+
+def _arcwarp(full, box, arc):
+    """Bend the straight text in box along a circle: arc = {cx, cy, r, a0, a1}
+    (degrees, 0 = up, clockwise); the box's vertical middle lands on radius r,
+    its top toward the outside."""
+    x0, y0, x1, y1 = box
+    src = np.asarray(full).astype(np.float32)
+    H, W = src.shape[:2]
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    dx, dy = xx - arc['cx'], yy - arc['cy']
+    rad = np.sqrt(dx * dx + dy * dy)
+    ang = np.degrees(np.arctan2(dx, -dy))
+    a0, a1 = arc['a0'], arc['a1']
+    if a1 < a0:
+        ang = np.where(ang > a0 + 180, ang - 360, ang)
+    else:
+        ang = np.where(ang < a0 - 180, ang + 360, ang)
+    sx = x0 + (ang - a0) / (a1 - a0) * (x1 - x0)
+    sy = (y0 + y1) / 2 - (rad - arc['r'])
+    ok = (sx >= x0) & (sx < x1 - 1) & (sy >= y0) & (sy < y1 - 1)
+    sx = np.clip(sx, 0, W - 2); sy = np.clip(sy, 0, H - 2)
+    ix, iy = sx.astype(int), sy.astype(int)
+    fx, fy = (sx - ix)[..., None], (sy - iy)[..., None]
+    out = (src[iy, ix] * (1 - fx) * (1 - fy) + src[iy, ix + 1] * fx * (1 - fy)
+           + src[iy + 1, ix] * (1 - fx) * fy + src[iy + 1, ix + 1] * fx * fy)
+    out[~ok] = 0
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), 'RGBA')
 
 
 def _warp(layer, box, quad):
