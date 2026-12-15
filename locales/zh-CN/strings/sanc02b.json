@@ -1,0 +1,110 @@
+{
+ "sanc02b.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02b.int:Sanc02b0:MessageGameOver#0/.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "sanc02b.int:Sanc02b0:MessageGameOver#0/.2": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ }
+}

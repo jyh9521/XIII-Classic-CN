@@ -1,0 +1,65 @@
+{
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cb4b3e68eec48e0ab5476159abc6c36b6df87151e2d4bca1dddee491326c88e1",
+  "target": "谁有钱住这种豪宅？",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.3": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.4": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.7": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:Sanc02a0:MessageGameOver#0/.0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ }
+}

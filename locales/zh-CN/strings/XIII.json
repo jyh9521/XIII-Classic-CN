@@ -1,0 +1,56 @@
+{
+ "XIII.int:DTFell:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ },
+ "XIII.int:DTFell:FemaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ },
+ "XIII.int:DTFell:MaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ },
+ "XIII.int:DTSuicided:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "57e37c92d778b5ca3d5dc718b76c9480d8d11fcee494a90cdec4d35169ee58b1",
+  "target": "%o 突发心脏病",
+  "text_role": "other"
+ },
+ "XIII.int:XIIIDecoPickup:PickupMessage#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "XIII.int:XIIIMultiMessage:GlobalNameChange#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c238f4524d600b7f19748b9d94c17f3f98c312c433885440abfb2daa66cc078",
+  "target": "改名为",
+  "text_role": "other"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "xidinterf.int:XIIILiveWindow:networkcableDisconnectedString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
+  "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[37]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "58eb9032e3bb83f0e39d644ebc87ca254117b95bf458483bec7379bea0b419d0",
+  "target": "左",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuInputPC:LocalizedKeyName[39]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "883361d5d682a1574410961ce51450b6e036a779c9f098dec71e28aec832bfa6",
+  "target": "右",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuLiveLadderWindow:connectingString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d403c686f6a1048014bdd230f59963271b0123ea48245754fc9f264b962a2182",
+  "target": "正在连接",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuLiveQuickmatchWindow:connectingString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d403c686f6a1048014bdd230f59963271b0123ea48245754fc9f264b962a2182",
+  "target": "正在连接",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuMultiGSConnection:ConnectingMainText#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f04ae9ed6a865bb382c66ef4bd4e57df4ce19d4142b8c87ac40d65ae54d278f",
+  "target": "正在连接……",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuMultiLANHost:networkcableDisconnectedString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
+  "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuMultiLANJoin:networkcableDisconnectedString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
+  "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuMultiplayer:networkcableDisconnectedString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
+  "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuPlayersSetupClient:PlayerText#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "64aee8c6cbd026d9ea9221661f7632351d9a741198cd01ca017450b56f78a206",
+  "target": "玩家",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory2:Doc2LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory2:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory3:Doc2LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory3:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory3:Doc8LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory4:Doc2LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory4:Doc4LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory4:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory5:Doc1LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory5:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory5:Doc8LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory6:Doc2LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory7:Doc4LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory7:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory8:Doc1LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory8:Doc3LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory8:Doc4LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory8:Doc5LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory8:Doc7LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory:Doc2LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory:Doc6LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "xidinterf.int:XIIIMenuStory:Doc8LabText#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ }
+}

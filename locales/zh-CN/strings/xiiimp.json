@@ -1,0 +1,20 @@
+{
+ "xiiimp.int:XIIIMPGameInfo:PreGameEndMessageWinner#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "64aee8c6cbd026d9ea9221661f7632351d9a741198cd01ca017450b56f78a206",
+  "target": "玩家",
+  "text_role": "other"
+ },
+ "xiiimp.int:XIIIMPScoreBoard:PlayerString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "64aee8c6cbd026d9ea9221661f7632351d9a741198cd01ca017450b56f78a206",
+  "target": "玩家",
+  "text_role": "other"
+ }
+}

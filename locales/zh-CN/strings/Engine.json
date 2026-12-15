@@ -1,0 +1,1316 @@
+{
+ "Engine.int:AccessControl:IPBanned#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dec7b35642154a375b11af6a686ec4b5560fafd53019acda2ae686c16d6615a1",
+  "target": "你的 IP 地址已被此服务器封禁",
+  "text_role": "other"
+ },
+ "Engine.int:AccessControl:NeedPassword#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "11d08b69f77f4b7ad08b2ecfef1edcc07831e7d64981080e856d9fd5071bb1a9",
+  "target": "加入此游戏需要输入密码",
+  "text_role": "other"
+ },
+ "Engine.int:AccessControl:WrongPassword#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "acaf79af71160b76cb510820c22ca34cae12639c98481b99715b7942f27ad2af",
+  "target": "输入的密码不正确",
+  "text_role": "other"
+ },
+ "Engine.int:Ammo:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "55a4e94be7c8ca15aaddbca4612f212ae9266954a90e9a147f2a1ee0fe52d785",
+  "target": "你捡到了一些弹药",
+  "text_role": "other"
+ },
+ "Engine.int:Console:ClassCaption#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b25a6b8ac0c69e6f57b016df2878c94bbb704c63d86dc7b393658b9172a2b794",
+  "target": "标准虚幻控制台",
+  "text_role": "other"
+ },
+ "Engine.int:Console:ConnectingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0e1a519f04a9b3e9837233d253b10ae7e4bcfcafa43be280d0b4573b76db333",
+  "target": "连接中",
+  "text_role": "other"
+ },
+ "Engine.int:Console:LoadingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ba0eebf379567c645b1edd9382142898e897046ba001ecc8c343ad19f338650f",
+  "target": "载入中",
+  "text_role": "other"
+ },
+ "Engine.int:Console:PausedMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5b5f8d4f6743c1f4215bcd899b25dae31631fb4d68e0d78043f8aa84902546b5",
+  "target": "已暂停",
+  "text_role": "other"
+ },
+ "Engine.int:Console:PrecachingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d3878e0a7fc69ebba7802266bed8a8eacb0f9224ca376f79c7764b4b2ccef043",
+  "target": "预载中",
+  "text_role": "other"
+ },
+ "Engine.int:Console:SavingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "882bee6ebb64f00a226de0e323097523a81dfa0a6364eed0eea9f57713fce1c5",
+  "target": "保存中",
+  "text_role": "other"
+ },
+ "Engine.int:Counter:CompleteMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e0f2849d1a75a8851dd7b8b4c6d2fd7ea73e15923619d5f684dfdc08a4138b3c",
+  "target": "完成！",
+  "text_role": "other"
+ },
+ "Engine.int:Counter:CountMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2e4bc1e6653ee168646f4d887a30a3629173e3dc0458814d2e5603b025598fbd",
+  "target": "还剩 %i 个……",
+  "text_role": "other"
+ },
+ "Engine.int:Crushed:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9c79934543b039a6366b870efa7e7c1d10b497e74c2f22caa61423142b70aa34",
+  "target": "%o 被 %k 压扁了",
+  "text_role": "other"
+ },
+ "Engine.int:Crushed:FemaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d7de12c49f52a1f8876884110a439945680e2c2703acfae2de79a1a925640939",
+  "target": "%o 被压扁了",
+  "text_role": "other"
+ },
+ "Engine.int:Crushed:MaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d7de12c49f52a1f8876884110a439945680e2c2703acfae2de79a1a925640939",
+  "target": "%o 被压扁了",
+  "text_role": "other"
+ },
+ "Engine.int:DamageType:AltName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5405925e3082bc1479a5cec3ce6e984cfc4a0caaf7216755eb8c7b2bca2d96d",
+  "target": "击杀",
+  "text_role": "other"
+ },
+ "Engine.int:DamageType:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "794d0e14286333943683f893b4b49cfc34b2adfe82cd54cba01af8a8594e67d5",
+  "target": "%o 被 %k 击杀",
+  "text_role": "other"
+ },
+ "Engine.int:DamageType:FemaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a661c9d5232fb556fd5ca9b4807da539bf10ef5a46a800b64a6ef7f62c39ba47",
+  "target": "%o 自杀了",
+  "text_role": "other"
+ },
+ "Engine.int:DamageType:MaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "06ee66310914dbaed9138db548b0c5bd1cf6cc5c6b4c637df25f3200616ad599",
+  "target": "%o 自杀了",
+  "text_role": "other"
+ },
+ "Engine.int:DamageType:Name#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5405925e3082bc1479a5cec3ce6e984cfc4a0caaf7216755eb8c7b2bca2d96d",
+  "target": "击杀",
+  "text_role": "other"
+ },
+ "Engine.int:EndMsgMap:CTF_Base#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e04c5fa52dc1fcff92c4ba81730e436ca942cbbe07c0e7ae8db03aa1ac6bf475",
+  "target": "别……别伤害我！……@我想他已经死了……@看起来是枪伤。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:CTF_Sanc#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cb4b3e68eec48e0ab5476159abc6c36b6df87151e2d4bca1dddee491326c88e1",
+  "target": "谁有钱住这种豪宅？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:CTF_Snow#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "80f84d6539c929453b392bbbce645cb3cbbc024a8ef7550aa50fd4af95dca2e9",
+  "target": "欢迎来到堪萨斯，桃乐丝！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:CTF_Toits#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ef6f4780e27152beb0b2da5a8412579cedacb10014e8dc6799e157150d2ca4b2",
+  "target": "荣誉？你在说什么？@小心！有狙击手！@牛仔已经不如从前了……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:CTF_temple#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "916b51ed274ac08cee8161aee07f4626ab9446962c77ac82ec0961d2847f221b",
+  "target": "盯紧他！@现在跟上他……@小心！你快跟丢目标了。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:ConnectMap#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e04c5fa52dc1fcff92c4ba81730e436ca942cbbe07c0e7ae8db03aa1ac6bf475",
+  "target": "别……别伤害我！……@我想他已经死了……@看起来是枪伤。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM-Warehouse#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc55171a442255157c26a07b3ae848d9084e146a86107df61971319dd91cba34",
+  "target": "阿尔法呼叫欧米伽！我们需要支援。@这边简直一团糟！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Amos#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "abe00713d839c6d8d556554bd7acd82067c50720ffac72b37a3ff82fda883fce",
+  "target": "他们知道自己在跟谁作对吗？@FBI！放下武器！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Banque#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0edc828fee9ccf6d6556266cdf1ab9a2347ae78d34cf069dc3f779f82470e738",
+  "target": "2 阿尔法 1-8，温斯洛银行传出枪声。@收到，5 号车，待命。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Base2#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b4f021d8d28186abcedade62e32aed9711e25bdebd6ff185b809950e46b2ea22",
+  "target": "所有待命人员到码头集合。@准备出发。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Hual04a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0bb587c128abd7e30bc15fb5ea738ac5b706eaffb80c3d0091ae10d9e72dc17",
+  "target": "不！别开枪！@求你了，我马上就要退休了！@别杀我，求你了！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Hual1#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "85f5724b81888526472a857a1dd243434b911b12760591ed867d3002d82d506f",
+  "target": "里面好像打起来了！@又干掉一个！@天哪！救救我！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Pal#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f327b17cdd890f50252bb4a2637603f4c170f90c3b1ebddabca885cc53600b54",
+  "target": "你不用柔顺剂吗？@你疯了吗？@那东西会把衣服泡烂的！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Prock01a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "30f29de410d93aeba0c54dc8bbabea5e9d0c7854283207927e7a8ee029cd7d8c",
+  "target": "别闹了，行吗？@这样应该能保持无线电静默。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Sm01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e04c5fa52dc1fcff92c4ba81730e436ca942cbbe07c0e7ae8db03aa1ac6bf475",
+  "target": "别……别伤害我！……@我想他已经死了……@看起来是枪伤。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_Spads_xbox#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "24508d9c371e99faade658241a6c0827254cfd7076e7ca01e43e303264817b6c",
+  "target": "这帮菜鸟还以为自己是该死的兰博呢！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_USA01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e04c5fa52dc1fcff92c4ba81730e436ca942cbbe07c0e7ae8db03aa1ac6bf475",
+  "target": "别……别伤害我！……@我想他已经死了……@看起来是枪伤。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:DM_base_xbox#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "88804df058f1c37d743ddcc3037a86dc349428b587252eb2e5c889cbf47624be",
+  "target": "嗯……看来镇上来了个新面孔……@交给我！@完事了再归你！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:MapMenu#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4125a78d66d5e602760273422f1e5aecaa3a1ec84450420c40f38861a451d4f3",
+  "target": "好，我回总部去。@就是这个，大鱼在这儿！@我们要把他们全部定罪！从二十号到一号！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SB_Hual1a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b3b6cd8f50b5c386d3f93c6064b78e81281ddf8e9f8ea05d49801fc97a7b6731",
+  "target": "先生们，都过来……@你在干什么？@你疯了！不——！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SB_Prock#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "58c262f6b10800c7b70338dfad6b663ca8c42811bb7cded618da019d50725b75",
+  "target": "快点！@该上你的解剖课了。@这边！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SB_USA02#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e04c5fa52dc1fcff92c4ba81730e436ca942cbbe07c0e7ae8db03aa1ac6bf475",
+  "target": "别……别伤害我！……@我想他已经死了……@看起来是枪伤。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SB_camp#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3d3a0acfdfdaaf4c7830fc7e4a2652b3a34f3c28dd9ff28e6c84677059b1a414",
+  "target": "我有种预感，事情没我们想的那么简单！@你是新来的，对吧？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:GameInfo:DefaultPlayerName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "64aee8c6cbd026d9ea9221661f7632351d9a741198cd01ca017450b56f78a206",
+  "target": "玩家",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:EnteredMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d70b3c9a67969f68d6305671e8ffa30252dc0f977651ee9dfa3c96058c0fda48",
+  "target": " 加入了游戏",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:FailedPlaceMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b573bac3bffb4f54eb05a073a95caac752d79cf156a22eb4d71c2bdfec150d9b",
+  "target": "找不到出生点（关卡可能缺少 PlayerStart）",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:FailedSpawnMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7c82b247106d54a580de019cea5c7a4027ed939f47d2e468088d194816743a3a",
+  "target": "无法生成玩家角色",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:FailedTeamMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "32681e287dc863019c91fb4f0ad84e63d4e5cd787eb35fbcabaf8eef8d0e4ef6",
+  "target": "找不到玩家所属队伍",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:GameName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5c412a262086b9701cda06302f6667f9265b1807d0368fcec6cc03bf64fc250b",
+  "target": "游戏",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:LeftMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5a762e81a65751d0103df3ab311e9278d7fab9e3b0cb719b007dc3af2bc2b1ed",
+  "target": " 离开了游戏",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:MaxedOutMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "297a25f5c28a9057c846007f7d0a2bab614f62740c8fc9dea1b093d1a6e51090",
+  "target": "服务器已满",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:NameChangedMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "98985fce0e75a7417bfb68cf99898805c30a3a523ac11d132e3de5061171f096",
+  "target": "名字已改为",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:NeedPassword#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "11d08b69f77f4b7ad08b2ecfef1edcc07831e7d64981080e856d9fd5071bb1a9",
+  "target": "加入此游戏需要输入密码",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:SwitchLevelMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d7f51bba63c136b0953a19dbba4c3c5a8545c4bf08a47e3adac1322a8b385372",
+  "target": "正在切换关卡",
+  "text_role": "other"
+ },
+ "Engine.int:GameInfo:WrongPassword#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "acaf79af71160b76cb510820c22ca34cae12639c98481b99715b7942f27ad2af",
+  "target": "输入的密码不正确",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:EnteredMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d70b3c9a67969f68d6305671e8ffa30252dc0f977651ee9dfa3c96058c0fda48",
+  "target": " 加入了游戏",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:FailedPlaceMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1328569b15a6d44e14af23601aa25ea3c6594a455932927e0a262de7fb603dde",
+  "target": "找不到出生点",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:FailedSpawnMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "215ec10392a5931dbc20debd34ddcab4ae7030ec5c155670815e274b98de024f",
+  "target": "无法生成玩家",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:FailedTeamMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "32681e287dc863019c91fb4f0ad84e63d4e5cd787eb35fbcabaf8eef8d0e4ef6",
+  "target": "找不到玩家所属队伍",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:GlobalNameChange#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c238f4524d600b7f19748b9d94c17f3f98c312c433885440abfb2daa66cc078",
+  "target": "改名为",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:LeftMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5a762e81a65751d0103df3ab311e9278d7fab9e3b0cb719b007dc3af2bc2b1ed",
+  "target": " 离开了游戏",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:MaxedOutMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "297a25f5c28a9057c846007f7d0a2bab614f62740c8fc9dea1b093d1a6e51090",
+  "target": "服务器已满",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:NewTeamMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b7239230065f036b93a99948824dfc5304357afe7826b2e311649343e0e3b01f",
+  "target": "现在加入了",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:NoNameChange#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "713e8e3e13bc772f1c2d4ba33206df8d6b4c64af5d298ad030eacedd08061293",
+  "target": "该名字已被使用",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:OvertimeMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f2a778a9687133e92c3a910f134ca378833e4d67a0f9a9dff537ba15fcc80b47",
+  "target": "常规时间结束时比分持平，进入突然死亡加时赛！！！",
+  "text_role": "other"
+ },
+ "Engine.int:GameMessage:SwitchLevelMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d7f51bba63c136b0953a19dbba4c3c5a8545c4bf08a47e3adac1322a8b385372",
+  "target": "正在切换关卡",
+  "text_role": "other"
+ },
+ "Engine.int:General:Upgrade#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b3f20e923d1056905ad481fc838ed6c787e615c61d767eeb0715674f50a90bbc",
+  "target": "进入此服务器需要最新的免费更新，可在 Epic 网站下载：",
+  "text_role": "other"
+ },
+ "Engine.int:General:UpgradeQuestion#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0247525ea07b6161c0278ca7d3d53c9704eb66a2caa17e7f3eca74f65b9a07c",
+  "target": "要现在打开浏览器前往更新页面吗？",
+  "text_role": "other"
+ },
+ "Engine.int:General:UpgradeURL#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c3ff4394fae195176e017061e85c45d8bf5e0e5689fd9fb751e416e856ef1752",
+  "target": "http://www.unreal.com/upgrade",
+  "text_role": "other"
+ },
+ "Engine.int:General:Version#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b8ce25a8b03574329932ebdf4e57da625cb1b6398a2174a810365b885ef8bd24",
+  "target": "版本 %i",
+  "text_role": "other"
+ },
+ "Engine.int:Gibbed:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ff73602bd7d652aae232d611c365d6377430daae40ed58afd5e6e11bcd6993b4",
+  "target": "%o 被炸得粉身碎骨",
+  "text_role": "other"
+ },
+ "Engine.int:Gibbed:FemaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ff73602bd7d652aae232d611c365d6377430daae40ed58afd5e6e11bcd6993b4",
+  "target": "%o 被炸得粉身碎骨",
+  "text_role": "other"
+ },
+ "Engine.int:Gibbed:MaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ff73602bd7d652aae232d611c365d6377430daae40ed58afd5e6e11bcd6993b4",
+  "target": "%o 被炸得粉身碎骨",
+  "text_role": "other"
+ },
+ "Engine.int:HUD:ConnectingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0e1a519f04a9b3e9837233d253b10ae7e4bcfcafa43be280d0b4573b76db333",
+  "target": "连接中",
+  "text_role": "other"
+ },
+ "Engine.int:HUD:LoadingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ba0eebf379567c645b1edd9382142898e897046ba001ecc8c343ad19f338650f",
+  "target": "载入中",
+  "text_role": "other"
+ },
+ "Engine.int:HUD:PausedMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5b5f8d4f6743c1f4215bcd899b25dae31631fb4d68e0d78043f8aa84902546b5",
+  "target": "已暂停",
+  "text_role": "other"
+ },
+ "Engine.int:HUD:SavingMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "882bee6ebb64f00a226de0e323097523a81dfa0a6364eed0eea9f57713fce1c5",
+  "target": "保存中",
+  "text_role": "other"
+ },
+ "Engine.int:Inventory:ItemArticle#0": {
+  "disposition": "intentional_empty",
+  "reason": "no Chinese equivalent (article)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Inventory:M_Activated#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e29a3c46c122001876a4b5945167aa3a89d5006180f05a739acfebaa274195d0",
+  "target": " 已启用",
+  "text_role": "other"
+ },
+ "Engine.int:Inventory:M_Deactivated#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7714637bbd8fe3b8be36b83964a700769ffa76c5f41b569b8e2ee2b06ac5cd51",
+  "target": " 已停用",
+  "text_role": "other"
+ },
+ "Engine.int:Inventory:M_Selected#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "97a2e8815acd21f3ff60c356733522e012489993eccef9e12ff3e8dc05776055",
+  "target": " 已选择",
+  "text_role": "other"
+ },
+ "Engine.int:Inventory:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8e83e6dc2541f0524c0fb9fca19068e057d4508ecb96bd0e9f47ea5e8bf86f6e",
+  "target": "拿到了一件物品",
+  "text_role": "other"
+ },
+ "Engine.int:LevelInfo:Title#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f59ab8d1331b7b16952fbd388258f856b9e09ce2d7b904f500bdfe4905640774",
+  "target": "未命名",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:CenterString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d946067427e930a14aed20312fbd850cff72428d4d602ed04a2ed164ba7d63f4",
+  "target": "中",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:DisabledString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d",
+  "target": "已禁用",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:EnabledString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "92c1cdfdf4cb9cf6fcca962f206de36fd5d60db1178bc9461052f8de703a0e06",
+  "target": "已启用",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:HelpMessage#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:HelpMessage[1]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "24f3d4492deb454f6037aab1f97d7f5cbcba9456950ba6843a3b0f1253a552b8",
+  "target": "此菜单尚未实现",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:LeftString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "58eb9032e3bb83f0e39d644ebc87ca254117b95bf458483bec7379bea0b419d0",
+  "target": "左",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:MenuList#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:NoString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+  "target": "否",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:RightString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "883361d5d682a1574410961ce51450b6e036a779c9f098dec71e28aec832bfa6",
+  "target": "右",
+  "text_role": "other"
+ },
+ "Engine.int:Menu:YesString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d",
+  "target": "是",
+  "text_role": "other"
+ },
+ "Engine.int:Pawn:NameArticle#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cbf7f30004f3667cb093b3c7b55169a90e3f0044f6ea3ff93d3f75427a72e377",
+  "target": " ",
+  "text_role": "other"
+ },
+ "Engine.int:Pickup:ExpireMessage#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Pickup:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "26128bf6d8f10b5cd9ef4e672a289f96f2f2867eb593dfab3866e6f84b35db2f",
+  "target": "拿到了一件物品",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerController:NoPauseMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9e03264194acf92c5e0147e49345eed26a20f2b4d50a1992f1d409ff54d25f79",
+  "target": "游戏无法暂停",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerController:QuickSaveString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "452a3b67c150eb1704481a9137c6093fd67898f3d2a56d7c5cf050e35f12650c",
+  "target": "正在保存至上一个检查点",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerController:ViewingFrom#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "42cd6f53d2f5ba1b967c67c080c158e9ec8e90bb9edf49145badc7f5738c30e9",
+  "target": "当前视角：",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:CantChangeNameMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a44b3b38ba93edccd4a734935db5c151c78f146157cd3cd79d20825e6376626d",
+  "target": "在线计分游戏中无法更改名字",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:FailedView#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c8aefeb739006855d3006c1a7aff79b997e3261b4f783f2d4f5e687ebcdcd804",
+  "target": "无法切换视角",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:NoPauseMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9e03264194acf92c5e0147e49345eed26a20f2b4d50a1992f1d409ff54d25f79",
+  "target": "游戏无法暂停",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:OwnCamera#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4b656f2cfb00c628716b6d9f230b9bfccce854dfc98d8d02080128bdc34c5da5",
+  "target": "自身视角",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:QuickSaveString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "452a3b67c150eb1704481a9137c6093fd67898f3d2a56d7c5cf050e35f12650c",
+  "target": "正在保存至上一个检查点",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerPawn:ViewingFrom#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "42cd6f53d2f5ba1b967c67c080c158e9ec8e90bb9edf49145badc7f5738c30e9",
+  "target": "当前视角：",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:CancelledConnect#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1eea2322e858552428a9a2ae260074ab385b065997b656ec3cfcde765b7e3b8c",
+  "target": "已取消连接",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:Connecting#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f04ae9ed6a865bb382c66ef4bd4e57df4ce19d4142b8c87ac40d65ae54d278f",
+  "target": "正在连接……",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:ConnectingText#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f04ae9ed6a865bb382c66ef4bd4e57df4ce19d4142b8c87ac40d65ae54d278f",
+  "target": "正在连接……",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:ConnectingURL#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b8666e20da80829b1b8ed0337f98b6359eb6933abadcc8f92f18fd3fa9604309",
+  "target": "xiii://%s/%s",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:Listening#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "869ab9eb05b78f5f68f017ca728c0d9b8fa45985b2d7f2b4174cb11d14fa42c4",
+  "target": "正在等待客户端……",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:Loading#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dc380888c4e2c7762212480ff86eb39150ec70b45009c33bc6adcbd0041384b1",
+  "target": "正在载入",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:NetReceiveOk#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d677197472879af55838fc0f906ed72abb7fe4103261894dda418038ef27d6ac",
+  "target": "已成功接收“%s”",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:NetReceiving#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5ac683aa7ab3b9ef9fd010dbf308c8c3dcb455cab19ac6205c0d64b8bd6e0e2b",
+  "target": "正在接收“%s”：%i/%i",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:NetSend#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea2f08271acae00608d671ad451c90d4065325a7f4894a2a3e74e285406c39ab",
+  "target": "正在发送“%s”",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:NetSending#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d0057e4f421a7eab260d599f93d09232ee3ce78081e3e7c3ac405ec582199c1d",
+  "target": "正在发送“%s”：%i/%i",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:Paused#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "37ba0c7d5a4dc5700af2d14643a79ece1a75477a7a595c13bfb5bd81a695500f",
+  "target": "%s 暂停了游戏",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:ReceiveFile#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1842b0d794fff65c612c39c9526ba2028d8452c61e769a478e590207755a9a45",
+  "target": "正在接收“%s”（按 F10 取消）",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:ReceiveOptionalFile#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e325ba5f7728ec86476528ab6fb066c97a5ff020e40cce22a1b20f49766f8582",
+  "target": "正在接收可选文件“%s”（按 F10 跳过）",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:ReceiveSize#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af94e44e2b740e33c722a0c888bc13822f116149dc1b5ddb53ad3a7c02838e59",
+  "target": "大小 %iK，已完成 %3.1f%%",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:RunningNet#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "597a84bdae584296531b99857191d877e730187a93825c4923a80864251d5a51",
+  "target": "%s：%s（%i 名玩家）",
+  "text_role": "other"
+ },
+ "Engine.int:Progress:Saving#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "096b73624b092bdc6c7377ec5e6e989e2ce826b9f294de8368fb8f3ec1341f30",
+  "target": "正在保存",
+  "text_role": "other"
+ },
+ "Engine.int:SpecialEvent:DamageString#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Spectator:MenuName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5ccda7f08fd1a2d1ad1d2d2a06c1954b850f1ecfdfb1f44a3812595e8f4f1814",
+  "target": "观战者",
+  "text_role": "other"
+ },
+ "Engine.int:Suicided:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "57e37c92d778b5ca3d5dc718b76c9480d8d11fcee494a90cdec4d35169ee58b1",
+  "target": "%o 突发心脏病",
+  "text_role": "other"
+ },
+ "Engine.int:WarpZoneInfo:OtherSideURL#0": {
+  "disposition": "keep_source",
+  "reason": "empty in the source",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "target": "",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:DeathMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbd23f09bbbbbec86706d0db6f3006e4473622825f2914743ae05315d8f5710a",
+  "target": "%o 被 %k 的%w打死了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:DeathMessage[0]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbd23f09bbbbbec86706d0db6f3006e4473622825f2914743ae05315d8f5710a",
+  "target": "%o 被 %k 的%w打死了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:DeathMessage[1]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbd23f09bbbbbec86706d0db6f3006e4473622825f2914743ae05315d8f5710a",
+  "target": "%o 被 %k 的%w打死了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:DeathMessage[2]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbd23f09bbbbbec86706d0db6f3006e4473622825f2914743ae05315d8f5710a",
+  "target": "%o 被 %k 的%w打死了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:DeathMessage[3]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbd23f09bbbbbec86706d0db6f3006e4473622825f2914743ae05315d8f5710a",
+  "target": "%o 被 %k 的%w打死了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:ItemName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1710782c5d15b9135ea757fbcc88f5d7d9a69c3a99f904a9b4396bcae9320be6",
+  "target": "武器",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:MessageNoAmmo#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "289edc4290e609c624a7a6e875a40dfbd739c08b061fcc0fe85aedc3cf3b3979",
+  "target": " 没有弹药了",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cf19020d737f35ef59b70c24f99aa6153606491c6c33f490c21fef5e3964c6a4",
+  "target": "你获得了一件武器",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:sWeaponModeAuto#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0286249762f7c94349cdc0ba3bb2255baf9a80036e2193ead1d77696f888582f",
+  "target": "全自动",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:sWeaponModeBurst#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a428ef884fef890152ff2d92cdf967e73f5198522e9e6aa1a7bc25c1c55857d7",
+  "target": "点射",
+  "text_role": "other"
+ },
+ "Engine.int:Weapon:sWeaponModeSemiAuto#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8888a029aaf60b70574640efd1655343d1c46c692918c113c16f44f606477253",
+  "target": "单发",
+  "text_role": "other"
+ },
+ "Engine.int:WeaponPickup:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cf19020d737f35ef59b70c24f99aa6153606491c6c33f490c21fef5e3964c6a4",
+  "target": "你获得了一件武器",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:Connecting#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d403c686f6a1048014bdd230f59963271b0123ea48245754fc9f264b962a2182",
+  "target": "正在连接",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:Loading#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dc380888c4e2c7762212480ff86eb39150ec70b45009c33bc6adcbd0041384b1",
+  "target": "正在载入",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:PressA#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8a72d713ed6d82a27e464f4cc870aeb9a91a9e6cadde568e28922973abdc5c23",
+  "target": "按 A 继续",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:PressATrouble#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "32a1843a155a2702daaa02ae5b86ff94cfa14c37f2bb5b7f1189d8fbeae8598d",
+  "target": "按 A 启动故障排除",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:PressB#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6caeba8d513bfd9761059b877c77f8f16207bd8d773824e7495ddc1d30bd5e1b",
+  "target": "按 B 取消",
+  "text_role": "other"
+ },
+ "Engine.int:XIIIMessage:networkcableDisconnectedString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
+  "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "Engine.int:fell:DeathString#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ },
+ "Engine.int:fell:FemaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ },
+ "Engine.int:fell:MaleSuicide#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47857a81a2146f120bcfd137998f4ba536c13386cec39bec090e44b056a1c060",
+  "target": "%o 在地上砸出了一个小坑",
+  "text_role": "other"
+ }
+}

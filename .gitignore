@@ -4,6 +4,7 @@ mongoose/data/system/plugins/*.asi
 mongoose/data/system/plugins/*.pdb
 dist/
 work/
+work/
 original/
 __pycache__/
 *.pyc

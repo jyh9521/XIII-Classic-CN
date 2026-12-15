@@ -1,0 +1,40 @@
+# Mongoose Fix settings page: English label<TAB>Chinese
+Mongoose Fix Settings	Mongoose Fix 设置
+Display	显示
+Graphics	图形
+Gameplay	游戏
+Field of View	视野
+Controller	手柄
+General	常规
+Display Mode	显示模式
+Render Resolution	渲染分辨率
+Scaling Filter	缩放滤镜
+V-Sync	垂直同步
+Max Frame Rate	最高帧率
+DirectX Version	DirectX 版本
+Anisotropic Filtering	各向异性过滤
+MSAA	多重采样抗锯齿
+CRT Gamma	CRT 伽马
+Mouse Look Sensitivity	鼠标视角灵敏度
+Mouse Smoothing	鼠标平滑
+Controller Look Sensitivity	手柄视角灵敏度
+Vibration	振动
+Controller Layout	手柄布局
+Skip Intro	跳过片头
+Allow Cheats	允许作弊
+Windowed	窗口
+Borderless	无边框
+Fullscreen	全屏
+Point	点采样
+Bilinear	双线性
+Unlocked	不限制
+Monitor	跟随显示器
+Off	关
+On	开
+Classic Halo	经典 Halo
+Goofy Halo	反手 Halo
+Classic XIII	经典 XIII
+Goofy XIII	反手 XIII
+Up and Down scroll, Left and Right change, Enter applies, Escape closes	上下键切换，左右键调整，回车键应用，Esc 键关闭
+This setting requires a restart	此设置需要重启游戏后生效
+Press any key	按任意键
