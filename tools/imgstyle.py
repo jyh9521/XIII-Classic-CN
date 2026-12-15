@@ -79,6 +79,9 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
         m = reg.mean(2) < ref.mean() - tol
     elif by == 'light':
         m = reg.min(2) > tol
+    elif by == 'lum':
+        # darker than an absolute level (lettering on a patterned plate)
+        m = reg.mean(2) < tol
     else:
         m = np.sqrt(((reg - ref) ** 2).sum(2)) > tol
     if dilate:
@@ -163,6 +166,12 @@ def inpaint(img, op, store, rng):
             m[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
     else:
         m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'))
+    if op.get('ring'):
+        # only inside an annulus (lettering along a circle)
+        rg = op['ring']
+        yy, xx = np.mgrid[y0:y1, x0:x1]
+        rr = np.sqrt((xx - rg['cx']) ** 2 + (yy - rg['cy']) ** 2)
+        m &= (rr >= rg['r0']) & (rr <= rg['r1'])
     for b in op.get('keep', []):
         # parts of the picture that overlap the lettering and must stay
         m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
@@ -584,12 +593,10 @@ def _arcwarp(full, box, arc):
     rad = np.sqrt(dx * dx + dy * dy)
     ang = np.degrees(np.arctan2(dx, -dy))
     a0, a1 = arc['a0'], arc['a1']
-    if a1 < a0:
-        ang = np.where(ang > a0 + 180, ang - 360, ang)
-    else:
-        ang = np.where(ang < a0 - 180, ang + 360, ang)
+    amid = (a0 + a1) / 2
+    ang = (ang - amid + 180) % 360 - 180 + amid
     sx = x0 + (ang - a0) / (a1 - a0) * (x1 - x0)
-    sy = (y0 + y1) / 2 - (rad - arc['r'])
+    sy = (y0 + y1) / 2 + (rad - arc['r']) * (1 if arc.get('inner') else -1)
     ok = (sx >= x0) & (sx < x1 - 1) & (sy >= y0) & (sy < y1 - 1)
     sx = np.clip(sx, 0, W - 2); sy = np.clip(sy, 0, H - 2)
     ix, iy = sx.astype(int), sy.astype(int)
@@ -615,6 +622,9 @@ def _warp(layer, box, quad):
 
 def run(img, op, fonts, store, rng):
     kind = op['op']
+    if kind in ('capture', 'inpaint') and 'box' in op:
+        b = op['box']
+        op = dict(op, box=[max(0, b[0]), max(0, b[1]), min(img.width, b[2]), min(img.height, b[3])])
     if kind == 'capture':
         capture(img, op, store)
     elif kind == 'inpaint':
