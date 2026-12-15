@@ -68,12 +68,17 @@ def _bg_colour(a, box, spec):
     return edge[k == vals[counts.argmax()]].mean(0).astype(np.float32)
 
 
-def ink_mask(img, box, bg=None, tol=40, dilate=0):
+def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
     a = np.asarray(img).astype(np.float32)
     x0, y0, x1, y1 = box
     ref = _bg_colour(a, box, bg)
     reg = a[y0:y1, x0:x1, :3]
-    m = np.sqrt(((reg - ref) ** 2).sum(2)) > tol
+    if by == 'sat':
+        m = (reg.max(2) - reg.min(2)) > tol
+    elif by == 'dark':
+        m = reg.mean(2) < ref.mean() - tol
+    else:
+        m = np.sqrt(((reg - ref) ** 2).sum(2)) > tol
     if dilate:
         mi = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * dilate + 1))
         m = np.asarray(mi) > 127
@@ -81,7 +86,7 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0):
 
 
 def capture(img, op, store):
-    m, ref = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40))
+    m, ref = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), 0, op.get('by'))
     x0, y0, x1, y1 = op['box']
     if op.get('alpha'):
         m = np.asarray(img)[y0:y1, x0:x1, 3] > 128
@@ -149,7 +154,7 @@ def inpaint(img, op, store, rng):
         for b in op['mask_box']:
             m[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
     else:
-        m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1))
+        m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'))
     a = np.asarray(img).astype(np.float32).copy()
     reg = a[y0:y1, x0:x1, :3]
     keep = (~m).astype(np.float32)
@@ -236,10 +241,12 @@ def _glyph_mask(op, fonts, box, rng):
     x0, y0, x1, y1 = box
     bw, bh = (x1 - x0) * SS, (y1 - y0) * SS
     N = 96 * SS
+    lines = op['text'].split('\n')
+    if op.get('hand'):
+        return _hand_mask(op, box, rng, lines)
     font = ImageFont.truetype(fonts[op.get('font', 'marker')], N)
     if op.get('weight'):
         font.set_variation_by_name(op['weight'])
-    lines = op['text'].split('\n')
     tr = op.get('tracking', 0.06) * N
     gap = op.get('line_gap', 0.18) * N
     jit = op.get('jitter')
@@ -288,6 +295,16 @@ def _glyph_mask(op, fonts, box, rng):
         yo = int(i * (lh + gap) + (lh - im.height) / 2)
         M.paste(im, (xo, yo))
         D.paste(dn, (xo, yo))
+    if op.get('shear'):
+        k = op['shear']
+        extra = int(abs(k) * H)
+        M2 = Image.new('L', (lw + extra, H), 0)
+        D2 = Image.new('L', (lw + extra, H), 255)
+        M2.paste(M, (0, 0)); D2.paste(D, (0, 0))
+        off = extra if k > 0 else 0
+        M = M2.transform(M2.size, Image.AFFINE, (1, k, -off, 0, 1, 0), Image.BICUBIC)
+        D = D2.transform(D2.size, Image.AFFINE, (1, k, -off, 0, 1, 0), Image.BICUBIC, fillcolor=255)
+        lw += extra
     pad = op.get('pad', 1)
     px, py = (pad, pad) if not isinstance(pad, list) else pad
     aw, ah = bw - 2 * px * SS, bh - 2 * py * SS
@@ -320,6 +337,55 @@ def _glyph_mask(op, fonts, box, rng):
     if op.get('distress'):
         m = _distress(m, op['distress'], op.get('distress_scale', 2.0), rng)
     return m, np.asarray(dens).astype(np.float32) / 255
+
+
+def _hand_mask(op, box, rng, lines):
+    """Lines drawn stroke by stroke (handletter.py), fitted into the box."""
+    import handletter
+    x0, y0, x1, y1 = box
+    bw, bh = (x1 - x0) * SS, (y1 - y0) * SS
+    style = dict(op['hand'])
+    style.setdefault('tracking', op.get('tracking', 0.06))
+    gap_f = op.get('line_gap', 0.25)
+    pad = op.get('pad', 1)
+    px, py = (pad, pad) if not isinstance(pad, list) else pad
+    aw, ah = bw - 2 * px * SS, bh - 2 * py * SS
+    # draw at about the final size so the pen keeps its proportions
+    n = len(lines)
+    ch_h = max(8, int(ah / SS / (n + gap_f * (n - 1))))
+    if op.get('size'):
+        ch_h = min(ch_h, int(op['size']))
+    imgs = [handletter.render_line(l, ch_h, style, rng, SS)[0] for l in lines]
+    lh = max(i.height for i in imgs)
+    gap = int(gap_f * ch_h * SS)
+    lw = max(i.width for i in imgs)
+    H = lh * n + gap * (n - 1)
+    M = Image.new('L', (lw, H), 0)
+    al = op.get('align', 'center')
+    for k, im in enumerate(imgs):
+        xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
+        M.paste(im, (xo, k * (lh + gap) + (lh - im.height) // 2))
+    s = min(1.0, ah / H, aw / lw) if op.get('fit', True) else 1.0
+    if aw / lw < ah / H and op.get('squeeze', True):
+        # too wide: narrow it (as a letterer would condense), not shrink it
+        sx = max(op.get('min_scale_x', 0.7), aw / lw)
+        M = M.resize((max(1, int(lw * sx)), H), Image.LANCZOS)
+        lw = M.width
+        s = min(1.0, ah / H, aw / lw)
+    if s < 1:
+        M = M.resize((max(1, int(M.width * s)), max(1, int(M.height * s))), Image.LANCZOS)
+    tw, th = M.size
+    va = op.get('valign', 'middle')
+    ox = px * SS + (0 if al == 'left' else (aw - tw if al == 'right' else (aw - tw) // 2))
+    oy = py * SS + (0 if va == 'top' else (ah - th if va == 'bottom' else (ah - th) // 2))
+    mask = Image.new('L', (bw, bh), 0)
+    mask.paste(M, (int(ox), int(oy)))
+    m = np.asarray(mask).astype(np.float32) / 255
+    if op.get('stencil'):
+        m = _stencil(m, op['stencil'] * SS, op.get('stencil_every', 0.5), rng)
+    if op.get('distress'):
+        m = _distress(m, op['distress'], op.get('distress_scale', 2.0), rng)
+    return m, np.ones_like(m)
 
 
 def _stencil(m, gap, every, rng):
