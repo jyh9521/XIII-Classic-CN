@@ -25,21 +25,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 片头\n到 海滩",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从片头\n到海滩",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -62,21 +71,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 海滩\n到 银行",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从海滩\n到银行",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -99,21 +117,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 阿莫斯\n到 屋顶",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从阿莫斯\n到屋顶",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -136,21 +163,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 屋顶\n到 直升机",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从屋顶\n到直升机",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -173,21 +209,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 直升机\n到 瓦尔帕 01A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从直升机\n到瓦尔帕 01A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -210,21 +255,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 瓦尔帕 01A\n到 瓦尔帕 01B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从瓦尔帕 01A\n到瓦尔帕 01B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -247,21 +301,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 瓦尔帕 01\n到 瓦尔帕 2",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从瓦尔帕 01\n到瓦尔帕 2",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -284,21 +347,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 瓦尔帕 2\n到 瓦尔帕 04A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从瓦尔帕 2\n到瓦尔帕 04A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -321,21 +393,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 瓦尔帕 04A\n到 瓦尔帕 04C",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从瓦尔帕 04A\n到瓦尔帕 04C",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -358,21 +439,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 瓦尔帕 04C\n到 凯洛尼 01A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从瓦尔帕 04C\n到凯洛尼 01A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -395,21 +485,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 凯洛尼 01A\n到 凯洛尼 01B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从凯洛尼 01A\n到凯洛尼 01B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -432,21 +531,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 凯洛尼 01B\n到 平岩 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从凯洛尼 01B\n到平岩 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -469,21 +577,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 平岩 01\n到 平岩 03",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从平岩 01\n到平岩 03",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -506,21 +623,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 平岩 03\n到 平岩 04A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从平岩 03\n到平岩 04A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -543,21 +669,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 平岩 04A\n到 平岩 04B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从平岩 04A\n到平岩 04B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -580,21 +715,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 平岩 04B\n到 SPADS 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从平岩 04B\n到SPADS 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -617,21 +761,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SPADS 01\n到 SPADS 02A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SPADS 01\n到SPADS 02A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -654,21 +807,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SPADS 02A\n到 SPADS 02B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SPADS 02A\n到SPADS 02B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -691,21 +853,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SPADS 02B\n到 SPADS 03",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SPADS 02B\n到SPADS 03",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -728,21 +899,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SPADS 03\n到 基地 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SPADS 03\n到基地 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -765,21 +945,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 基地 01\n到 潜艇 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从基地 01\n到潜艇 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -802,21 +991,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 潜艇 01\n到 潜艇 02",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从潜艇 01\n到潜艇 02",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -839,21 +1037,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 潜艇 02\n到 USA 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从潜艇 02\n到USA 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -876,21 +1083,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 USA 01\n到 USA 02",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从USA 01\n到USA 02",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -913,21 +1129,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 USA 02\n到 酒店 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从USA 02\n到酒店 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -950,21 +1175,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 酒店 01\n到 圣所 01",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从酒店 01\n到圣所 01",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -987,21 +1221,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 圣所 01\n到 圣所 02A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从圣所 01\n到圣所 02A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1024,21 +1267,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 圣所 02A\n到 圣所 02B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从圣所 02A\n到圣所 02B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1061,21 +1313,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 圣所 02B\n到 圣所 03",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从圣所 02B\n到圣所 03",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1098,21 +1359,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 圣所 03\n到 SSH1 01A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从圣所 03\n到SSH1 01A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1135,21 +1405,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SSH1 01A\n到 SSH1 01B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SSH1 01A\n到SSH1 01B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1172,21 +1451,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SSH1 01B\n到 SSH1 01C",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SSH1 01B\n到SSH1 01C",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1209,21 +1497,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SSH1 01C\n到 SSH1 02A",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SSH1 01C\n到SSH1 02A",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1246,21 +1543,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SSH1 02A\n到 SSH1 02B",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SSH1 02A\n到SSH1 02B",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1283,21 +1589,30 @@
      "color": "#000000"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       60,
       248,
       196
      ],
-     "text": "载入中\n从 SSH1 02B\n到 游艇",
-     "font": "marker",
-     "size": 27,
-     "color": "#ffffff",
-     "stroke": 1,
-     "stroke_color": "#ffffff",
+     "text": "载入中\n从SSH1 02B\n到游艇",
+     "size": 24.3,
      "wrap": false,
-     "spacing": 6
+     "line_gap": 0.22,
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.19,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.4
+     }
     }
    ]
   },
@@ -1320,7 +1635,7 @@
      "color": "sample"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       14,
       116,
@@ -1328,13 +1643,14 @@
       162
      ],
      "text": "暂停……",
-     "font": "serif",
-     "weight": "Black",
-     "size": 30,
-     "color": "#000000",
-     "stroke": 1,
-     "stroke_color": "#000000",
-     "wrap": false
+     "wrap": false,
+     "fill": "#000000",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.4,
+      "weight": 0.16
+     }
     }
    ]
   },
@@ -1357,7 +1673,7 @@
      "color": "sample"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       14,
       116,
@@ -1365,13 +1681,14 @@
       162
      ],
      "text": "暂停……",
-     "font": "serif",
-     "weight": "Black",
-     "size": 30,
-     "color": "#000000",
-     "stroke": 1,
-     "stroke_color": "#000000",
-     "wrap": false
+     "wrap": false,
+     "fill": "#000000",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.4,
+      "weight": 0.16
+     }
     }
    ]
   },
@@ -1404,17 +1721,41 @@
      "color": "pixel:2,2"
     },
     {
-     "op": "fill",
+     "op": "inpaint",
      "box": [
-      40,
-      84,
+      30,
+      66,
+      128,
+      96
+     ],
+     "bg": "pixel:2,2",
+     "tol": 170,
+     "dilate": 2,
+     "keep": [],
+     "by": "light"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      30,
+      72,
       128,
       95
      ],
-     "color": "pixel:2,2"
+     "bg": "pixel:2,2",
+     "tol": 70,
+     "dilate": 1,
+     "keep": [
+      [
+       84,
+       60,
+       108,
+       84
+      ]
+     ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       74,
@@ -1422,13 +1763,26 @@
       128
      ],
      "text": "警报！",
-     "font": "marker",
-     "size": 40,
-     "color": "#ffffff",
-     "stroke": 3,
-     "stroke_color": "#000000",
+     "angle": 3,
+     "size": 36.0,
      "wrap": false,
-     "angle": 3
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.27,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.7
+     },
+     "outline": {
+      "width": 3,
+      "color": "#000000"
+     }
     }
    ]
   },
@@ -1461,17 +1815,41 @@
      "color": "pixel:2,2"
     },
     {
-     "op": "fill",
+     "op": "inpaint",
      "box": [
-      40,
-      84,
+      30,
+      66,
+      128,
+      96
+     ],
+     "bg": "pixel:2,2",
+     "tol": 170,
+     "dilate": 2,
+     "keep": [],
+     "by": "light"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      30,
+      72,
       128,
       95
      ],
-     "color": "pixel:2,2"
+     "bg": "pixel:2,2",
+     "tol": 70,
+     "dilate": 1,
+     "keep": [
+      [
+       56,
+       60,
+       84,
+       86
+      ]
+     ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       74,
@@ -1479,13 +1857,26 @@
       128
      ],
      "text": "警报！",
-     "font": "marker",
-     "size": 40,
-     "color": "#ffffff",
-     "stroke": 3,
-     "stroke_color": "#000000",
+     "angle": 3,
+     "size": 36.0,
      "wrap": false,
-     "angle": 3
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.27,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.7
+     },
+     "outline": {
+      "width": 3,
+      "color": "#000000"
+     }
     }
    ]
   },
@@ -1518,17 +1909,41 @@
      "color": "pixel:2,2"
     },
     {
-     "op": "fill",
+     "op": "inpaint",
      "box": [
-      40,
-      84,
+      30,
+      66,
+      128,
+      96
+     ],
+     "bg": "pixel:2,2",
+     "tol": 170,
+     "dilate": 2,
+     "keep": [],
+     "by": "light"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      30,
+      72,
       128,
       95
      ],
-     "color": "pixel:2,2"
+     "bg": "pixel:2,2",
+     "tol": 70,
+     "dilate": 1,
+     "keep": [
+      [
+       84,
+       60,
+       108,
+       84
+      ]
+     ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       74,
@@ -1536,13 +1951,26 @@
       128
      ],
      "text": "警报！",
-     "font": "marker",
-     "size": 40,
-     "color": "#ffffff",
-     "stroke": 3,
-     "stroke_color": "#000000",
+     "angle": 3,
+     "size": 36.0,
      "wrap": false,
-     "angle": 3
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.27,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.7
+     },
+     "outline": {
+      "width": 3,
+      "color": "#000000"
+     }
     }
    ]
   },
@@ -1585,7 +2013,7 @@
      "color": "pixel:127,60"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       -2,
@@ -1593,13 +2021,26 @@
       48
      ],
      "text": "警报！",
-     "font": "marker",
-     "size": 40,
-     "color": "#ffffff",
-     "stroke": 3,
-     "stroke_color": "#000000",
+     "angle": -4,
+     "size": 36.0,
      "wrap": false,
-     "angle": -4
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.27,
+      "wobble": 0.018,
+      "jitter": [
+       0,
+       0.035,
+       3.5
+      ],
+      "gap_fill": 1.7
+     },
+     "outline": {
+      "width": 3,
+      "color": "#000000"
+     }
     }
    ]
   },
@@ -1622,7 +2063,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       60,
@@ -1630,14 +2071,21 @@
       76
      ],
      "text": "斯坦德威尔将军：",
-     "font": "mono",
-     "size": 14,
-     "color": "#1e1e1e",
      "align": "center",
-     "valign": "top"
+     "valign": "top",
+     "size": 14.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       82,
@@ -1645,15 +2093,22 @@
       222
      ],
      "text": "　　特勤局在搜查 B. 卡林顿的公寓时发现了一些文件，正式证实他就是负责调查威廉·B·谢里丹遇刺案反调查的人。他的行为阻碍了阿莫斯上校领导的 FBI 反恐小组的调查。阿莫斯上校已向五角大楼提出申诉，迫使政府在调查期间对参谋长本杰明·卡林顿实施单独监禁。",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 12.0,
+     "wrap": true,
+     "line_gap": 0.25,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       120,
       226,
@@ -1661,14 +2116,21 @@
       241
      ],
      "text": "卡尔文·瓦克斯",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       120,
       242,
@@ -1676,11 +2138,19 @@
       255
      ],
      "text": "国防部长",
-     "font": "kai",
-     "size": 11,
-     "color": "#555555",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#555555",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -1731,7 +2201,7 @@
      "sat": 20
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       2,
       22,
@@ -1739,14 +2209,21 @@
       34
      ],
      "text": "日期未注明",
-     "font": "mono",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 10.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       2,
       35,
@@ -1754,14 +2231,21 @@
       47
      ],
      "text": "地址未注明 —　　传真号 #555 44 532 80344",
-     "font": "mono",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 10.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       82,
@@ -1769,14 +2253,21 @@
       98
      ],
      "text": "十一号：",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       106,
@@ -1784,15 +2275,22 @@
       152
      ],
      "text": "十七号仍在逃，她从猫鼬的手下逃脱了。保持警惕！",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 4
+     "size": 13.0,
+     "wrap": true,
+     "line_gap": 0.31,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       162,
@@ -1800,14 +2298,21 @@
       178
      ],
      "text": "三号",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       60,
       160,
@@ -1815,14 +2320,21 @@
       250
      ],
      "text": "紧急",
-     "font": "serif",
-     "size": 56,
-     "color": "#d84a4ad0",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 25,
-     "wrap": false
+     "size": 56.0,
+     "wrap": false,
+     "fill": "#d84a4a",
+     "opacity": 0.82,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     }
    ]
   },
@@ -1845,7 +2357,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       6,
@@ -1853,15 +2365,21 @@
       32
      ],
      "text": "全美进入模拟战争状态",
-     "font": "serif",
-     "size": 21,
-     "color": "#111111",
      "align": "center",
      "valign": "top",
-     "weight": "Black"
+     "size": 21.0,
+     "wrap": true,
+     "fill": "#111111",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.13
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       34,
@@ -1869,14 +2387,22 @@
       46
      ],
      "text": "本报华盛顿特派记者报道",
-     "font": "kai",
-     "size": 10,
-     "color": "#333333",
      "align": "center",
-     "valign": "top"
+     "valign": "top",
+     "size": 10.0,
+     "wrap": true,
+     "fill": "#333333",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       14,
       52,
@@ -1884,12 +2410,19 @@
       256
      ],
      "text": "十五个州将参与“全红”行动，这是一场大规模模拟演习，五角大楼将在演习中视自身处于真正的战争状态。军事演习将按照斯坦德威尔将军所说的“常规”流程进行，只是规模要大得多。头盔涂成红色的海军陆战队各师将扮演“入侵者”，从空中和海上对多个严格保密的地点发起攻击，目标是夺取只有他们的部队才知道的各个战略中心。显然，常规部队的任务就是阻止他们达成目标。作为武装部队最高统帅，现任美国总统约瑟夫·加尔布雷恩负责宣布开战。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -1912,7 +2445,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       12,
       6,
@@ -1920,14 +2453,21 @@
       22
      ],
      "text": "二十号：",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       12,
       50,
@@ -1935,15 +2475,22 @@
       130
      ],
      "text": "谢谢你的消息。我指望你继续观察那个年轻士兵，观察多久由你决定。他对“全红”行动知道得太多了。",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 4
+     "size": 13.0,
+     "wrap": true,
+     "line_gap": 0.31,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       110,
       162,
@@ -1951,11 +2498,18 @@
       178
      ],
      "text": "十一号",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "center",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -1978,7 +2532,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       10,
       10,
@@ -1986,17 +2540,24 @@
       104
      ],
      "text": "绝密",
-     "font": "serif",
-     "size": 62,
-     "color": "#e6403c78",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 18,
-     "wrap": false
+     "size": 62.0,
+     "wrap": false,
+     "fill": "#e6403c",
+     "opacity": 0.47,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       3,
@@ -2004,14 +2565,21 @@
       17
      ],
      "text": "亲爱的，亲爱的三号：",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       20,
@@ -2019,15 +2587,22 @@
       94
      ],
      "text": "我再也不用和别人分享我的玩具了……十三号正中靶心，随后自己也倒下了，被猫鼬永远封住了嘴。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       94,
@@ -2035,14 +2610,22 @@
       112
      ],
      "text": "又及：务必让他的人把尸体收走。",
-     "font": "kai",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       113,
@@ -2050,11 +2633,18 @@
       128
      ],
      "text": "二号",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2077,7 +2667,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       40,
       40,
@@ -2085,17 +2675,24 @@
       128
      ],
      "text": "绝密",
-     "font": "serif",
-     "size": 62,
-     "color": "#e6403c78",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 22,
-     "wrap": false
+     "size": 62.0,
+     "wrap": false,
+     "fill": "#e6403c",
+     "opacity": 0.47,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       20,
       8,
@@ -2103,14 +2700,21 @@
       24
      ],
      "text": "二号：",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       34,
@@ -2118,15 +2722,22 @@
       100
      ],
      "text": "加尔布雷恩正在掌权。没有你的意见，他什么决定都做不了，对吧？好好利用这一点，但别滥用，我的朋友。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       98,
@@ -2134,11 +2745,18 @@
       114
      ],
      "text": "一号",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2161,7 +2779,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       0,
@@ -2169,17 +2787,24 @@
       128
      ],
      "text": "绝密",
-     "font": "serif",
-     "size": 62,
-     "color": "#e6403c78",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 28,
-     "wrap": false
+     "size": 62.0,
+     "wrap": false,
+     "fill": "#e6403c",
+     "opacity": 0.47,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       4,
@@ -2187,14 +2812,21 @@
       18
      ],
      "text": "二号：",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       2,
       22,
@@ -2202,15 +2834,22 @@
       50
      ],
      "text": "正式确定了。斯坦德威尔将军接替卡林顿出任参谋长。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       2,
       52,
@@ -2218,15 +2857,23 @@
       104
      ],
      "text": "又及：找个借口，在“全红”行动期间、军队借大规模演习之名占领全国主要战略中心的那一刻，宣布进入紧急状态。",
-     "font": "kai",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 2
+     "size": 10.0,
+     "wrap": true,
+     "line_gap": 0.2,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       106,
@@ -2234,11 +2881,18 @@
       122
      ],
      "text": "一号",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2261,7 +2915,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       20,
       0,
@@ -2269,17 +2923,24 @@
       60
      ],
      "text": "绝密",
-     "font": "serif",
-     "size": 62,
-     "color": "#e6403c78",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 12,
-     "wrap": false
+     "size": 62.0,
+     "wrap": false,
+     "fill": "#e6403c",
+     "opacity": 0.47,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       40,
       4,
@@ -2287,14 +2948,21 @@
       20
      ],
      "text": "三号：",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       4,
       30,
@@ -2302,15 +2970,22 @@
       102
      ],
      "text": "随信附上十三号仍然活着的证据。猫鼬声称前天晚上已在游艇上杀了他，但今天早上他又在温斯洛银行露面了。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       104,
@@ -2318,11 +2993,18 @@
       120
      ],
      "text": "一号",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2345,7 +3027,7 @@
      "delta": 30
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       50,
       20,
@@ -2353,17 +3035,24 @@
       104
      ],
      "text": "绝密",
-     "font": "serif",
-     "size": 62,
-     "color": "#e6403c78",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 22,
-     "wrap": false
+     "size": 62.0,
+     "wrap": false,
+     "fill": "#e6403c",
+     "opacity": 0.47,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       2,
@@ -2371,14 +3060,21 @@
       16
      ],
      "text": "七号：",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       16,
@@ -2386,15 +3082,23 @@
       112
      ],
      "text": "前往卡拉韦里塔斯岛上的 SPADS 营地，你将在那里接管爱国者号潜艇。货物正等着你。你到达后，十一号会把后续指示发给你。务必小心，卡林顿在翡翠基地从我们手里逃掉了。",
-     "font": "kai",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 1
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.09,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       112,
@@ -2402,11 +3106,18 @@
       127
      ],
      "text": "三号",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2429,7 +3140,7 @@
      "delta": 25
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       12,
       18,
@@ -2437,14 +3148,21 @@
       34
      ],
      "text": "金：",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       12,
       56,
@@ -2452,12 +3170,19 @@
       114
      ],
      "text": "行动很顺利。我已经把我们的人送到小木屋了，到那儿和我会合。",
-     "font": "mono",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 6
+     "size": 13.0,
+     "wrap": true,
+     "line_gap": 0.46,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2482,7 +3207,7 @@
      "dilate": 2
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       6,
@@ -2490,14 +3215,19 @@
       252
      ],
      "text": "金，赶快离开公寓！\n我杀了谢里丹……\n他们背叛了我……\n我受伤了——\n到“印第安人去的地方”找我\n如果你去晚了，\n原谅我——\n　　　我爱你\n　　史蒂夫",
-     "font": "kai",
-     "size": 17,
-     "color": "#151515",
      "align": "left",
      "valign": "top",
+     "angle": -2,
+     "size": 17.0,
      "wrap": false,
-     "spacing": 6,
-     "angle": -2
+     "line_gap": 0.35,
+     "fill": "#151515",
+     "hand": {
+      "cap": "wedge",
+      "weight": 0.09,
+      "wobble": 0.006,
+      "contrast": 0.8
+     }
     }
    ]
   },
@@ -2520,7 +3250,7 @@
      "delta": 40
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       82,
@@ -2528,15 +3258,22 @@
       100
      ],
      "text": "华特·谢里丹先生",
-     "font": "serif",
-     "size": 16,
-     "color": "#23307a",
      "align": "center",
      "valign": "top",
-     "weight": "Bold"
+     "size": 16.0,
+     "wrap": true,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       102,
@@ -2544,15 +3281,22 @@
       114
      ],
      "text": "美利坚合众国总统",
-     "font": "serif",
-     "size": 10,
-     "color": "#23307a",
      "align": "center",
      "valign": "top",
-     "weight": "SemiBold"
+     "size": 10.0,
+     "wrap": true,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       116,
@@ -2560,35 +3304,47 @@
       160
      ],
      "text": "诚邀您出席 2003 年 12 月 20 日\n举行的鸡尾酒会\n以庆祝其当选总统",
-     "font": "serif",
-     "size": 11,
-     "color": "#23307a",
      "align": "center",
      "valign": "top",
-     "weight": "SemiBold",
+     "size": 11.0,
      "wrap": false,
-     "spacing": 3
+     "line_gap": 0.27,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       0,
       180,
       256,
       210
      ],
-     "text": "15 号码头\n“蜂女士”号游艇",
-     "font": "serif",
-     "size": 11,
-     "color": "#23307a",
+     "text": "15 号码头\n蜜蜂夫人号游艇",
      "align": "center",
      "valign": "top",
-     "weight": "SemiBold",
+     "size": 11.0,
      "wrap": false,
-     "spacing": 3
+     "line_gap": 0.27,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       10,
       228,
@@ -2596,15 +3352,22 @@
       242
      ],
      "text": "回复请致电 (555) 995-3210",
-     "font": "serif",
-     "size": 9,
-     "color": "#23307a",
      "align": "left",
      "valign": "top",
-     "weight": "SemiBold"
+     "size": 9.0,
+     "wrap": true,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       180,
       228,
@@ -2612,12 +3375,19 @@
       242
      ],
      "text": "晚上 6:00",
-     "font": "serif",
-     "size": 10,
-     "color": "#23307a",
      "align": "right",
      "valign": "top",
-     "weight": "SemiBold"
+     "size": 10.0,
+     "wrap": true,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     }
    ]
   },
@@ -2662,7 +3432,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       120,
@@ -2670,16 +3440,23 @@
       156
      ],
      "text": "地址未注明 -\n日期未注明 -",
-     "font": "kai",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
+     "size": 13.0,
      "wrap": false,
-     "spacing": 3
+     "line_gap": 0.23,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       228,
@@ -2687,15 +3464,21 @@
       248
      ],
      "text": "二十号：",
-     "font": "serif",
-     "size": 14,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "weight": "Bold"
+     "size": 14.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       264,
@@ -2703,16 +3486,22 @@
       302
      ],
      "text": "会议将于周一晚上\n在圣所举行。",
-     "font": "serif",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
+     "size": 13.0,
      "wrap": false,
-     "spacing": 4
+     "line_gap": 0.31,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       316,
@@ -2720,14 +3509,21 @@
       334
      ],
      "text": "此致，",
-     "font": "serif",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       350,
@@ -2735,15 +3531,21 @@
       368
      ],
      "text": "五号",
-     "font": "serif",
-     "size": 14,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "weight": "Bold"
+     "size": 14.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       66,
       388,
@@ -2751,14 +3553,22 @@
       406
      ],
      "text": "又及：",
-     "font": "kai",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 13.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       120,
       388,
@@ -2766,12 +3576,20 @@
       452
      ],
      "text": "亲爱的朋友，如果你能再带一剂那种神奇的血清来，我将不胜感激，它对我的腰痛实在太有效了。",
-     "font": "kai",
-     "size": 13,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 4
+     "size": 13.0,
+     "wrap": true,
+     "line_gap": 0.31,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1,
+      "slant": 0.22
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -2843,7 +3661,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       91.0,
@@ -2851,15 +3669,21 @@
       104.0
      ],
      "text": "名 = 史蒂夫",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       103.5,
@@ -2867,15 +3691,21 @@
       116.5
      ],
      "text": "姓 = 罗兰",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       116.0,
@@ -2883,15 +3713,21 @@
       129.0
      ],
      "text": "日期 = 10/21/03",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       128.5,
@@ -2899,15 +3735,21 @@
       141.5
      ],
      "text": "时间 = 下午 04:00",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       141.0,
@@ -2915,15 +3757,21 @@
       154.0
      ],
      "text": "种族 = 白人",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       153.5,
@@ -2931,15 +3779,21 @@
       166.5
      ],
      "text": "性别 = 男",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       166.0,
@@ -2947,15 +3801,21 @@
       179.0
      ],
      "text": "年龄 = 36",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       178.5,
@@ -2963,15 +3823,21 @@
       191.5
      ],
      "text": "出生日期 = 04/26/67",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       191.0,
@@ -2979,15 +3845,21 @@
       204.0
      ],
      "text": "住址 = 马里兰州伊斯顿第 17 街 612 号",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       203.5,
@@ -2995,15 +3867,21 @@
       216.5
      ],
      "text": "逮捕地点 = 温斯洛银行",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       216.0,
@@ -3011,15 +3889,21 @@
       229.0
      ],
      "text": "罪名 = 谋杀",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       228.5,
@@ -3027,15 +3911,21 @@
       241.5
      ],
      "text": "犯罪地点 = 华盛顿，公园大道南",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       150,
       28,
@@ -3043,16 +3933,22 @@
       58
      ],
      "text": "纽约警察局\n犯罪报告",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "center",
      "valign": "top",
+     "size": 12.0,
      "wrap": false,
-     "spacing": 2
+     "line_gap": 0.17,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       450,
       58,
@@ -3060,14 +3956,21 @@
       72
      ],
      "text": "第 1 页",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "right",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       258,
@@ -3075,14 +3978,21 @@
       272
      ],
      "text": "其他逮捕细节",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       276,
@@ -3090,15 +4000,22 @@
       388
      ],
      "text": "此人在试图从温斯洛银行附近的一条小街逃跑时被捕。银行保安在听到银行保险库发生爆炸后拉响了警报。这起袭击似乎与华特·谢里丹遇刺案并无明显关联。嫌疑人被捕时持有一把枪。被告声称不记得自己被指控的罪行。他的护照及照片显示他是美国陆军上尉史蒂夫·罗兰。",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
-     "spacing": 3
+     "size": 11.0,
+     "wrap": true,
+     "line_gap": 0.27,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       18,
       400,
@@ -3106,13 +4023,19 @@
       460
      ],
      "text": "逮捕警官 = J·麦克哈里斯\n逮捕警官 = M·A·英格汉姆\n其他警官 = F·A·安德鲁\n其他警官 = I·V·杰弗里",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
+     "size": 11.0,
      "wrap": false,
-     "spacing": 2
+     "line_gap": 0.18,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -3157,7 +4080,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       24,
       128,
@@ -3165,14 +4088,21 @@
       143
      ],
      "text": "支持者名单",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       410,
       128,
@@ -3180,14 +4110,21 @@
       143
      ],
      "text": "州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 11.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       171,
@@ -3195,15 +4132,21 @@
       185
      ],
      "text": "房地产",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       171,
@@ -3211,15 +4154,21 @@
       185
      ],
      "text": "- 加州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       185,
@@ -3227,15 +4176,21 @@
       199
      ],
      "text": "安防系统",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       185,
@@ -3243,15 +4198,21 @@
       199
      ],
      "text": "- 加州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       199,
@@ -3259,15 +4220,21 @@
       213
      ],
      "text": "制药业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       199,
@@ -3275,15 +4242,21 @@
       213
      ],
      "text": "- 得州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       213,
@@ -3291,15 +4264,21 @@
       227
      ],
      "text": "计算机与电子工业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       213,
@@ -3307,15 +4286,21 @@
       227
      ],
      "text": "- 加州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       227,
@@ -3323,15 +4308,21 @@
       241
      ],
      "text": "生物技术 - 研究",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       227,
@@ -3339,15 +4330,21 @@
       241
      ],
      "text": "- 亚拉巴马",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       241,
@@ -3355,15 +4352,21 @@
       255
      ],
      "text": "商业经纪",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       241,
@@ -3371,15 +4374,21 @@
       255
      ],
      "text": "- 马里兰",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       255,
@@ -3387,15 +4396,21 @@
       269
      ],
      "text": "保险",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       255,
@@ -3403,15 +4418,21 @@
       269
      ],
      "text": "- 纽约",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       269,
@@ -3419,15 +4440,21 @@
       283
      ],
      "text": "娱乐业 - 执行制片人",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       269,
@@ -3435,15 +4462,21 @@
       283
      ],
      "text": "- 加州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       283,
@@ -3451,15 +4484,21 @@
       297
      ],
      "text": "农业综合企业 - 化工",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       283,
@@ -3467,15 +4506,21 @@
       297
      ],
      "text": "- 得州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       297,
@@ -3483,15 +4528,21 @@
       311
      ],
      "text": "石油工业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       297,
@@ -3499,15 +4550,21 @@
       311
      ],
      "text": "- 佛州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       311,
@@ -3515,15 +4572,21 @@
       325
      ],
      "text": "银行业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       311,
@@ -3531,15 +4594,21 @@
       325
      ],
      "text": "- 马里兰",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       325,
@@ -3547,15 +4616,21 @@
       339
      ],
      "text": "娱乐业 - 歌手",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       325,
@@ -3563,15 +4638,21 @@
       339
      ],
      "text": "- 加州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       339,
@@ -3579,15 +4660,21 @@
       353
      ],
      "text": "建筑",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       339,
@@ -3595,15 +4682,21 @@
       353
      ],
      "text": "- 纽约",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       353,
@@ -3611,15 +4704,21 @@
       367
      ],
      "text": "重工业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       353,
@@ -3627,15 +4726,21 @@
       367
      ],
      "text": "- 堪萨斯",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       367,
@@ -3643,15 +4748,21 @@
       381
      ],
      "text": "律师",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       367,
@@ -3659,15 +4770,21 @@
       381
      ],
      "text": "- 宾州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       381,
@@ -3675,15 +4792,21 @@
       395
      ],
      "text": "银行业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       381,
@@ -3691,15 +4814,21 @@
       395
      ],
      "text": "- 纽约",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       395,
@@ -3707,15 +4836,21 @@
       409
      ],
      "text": "汽车工业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       395,
@@ -3723,15 +4858,21 @@
       409
      ],
      "text": "- 俄勒冈",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       176,
       409,
@@ -3739,15 +4880,21 @@
       423
      ],
      "text": "旅游业",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       414,
       409,
@@ -3755,12 +4902,18 @@
       423
      ],
      "text": "- 佛州",
-     "font": "mono",
-     "size": 11,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -3860,7 +5013,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       132,
       2,
@@ -3868,17 +5021,23 @@
       58
      ],
      "text": "“蓝丘”\n私人整形外科中心\n拉尔夫·小伯杰医学博士\n日内瓦弗隆特奈路 90c 号，1209",
-     "font": "serif",
-     "size": 10,
-     "color": "#23307a",
      "align": "left",
      "valign": "top",
-     "weight": "SemiBold",
+     "size": 10.0,
      "wrap": false,
-     "spacing": 1
+     "line_gap": 0.1,
+     "fill": "#23307a",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       32,
       93,
@@ -3886,14 +5045,21 @@
       108
      ],
      "text": "手术项目",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       123,
@@ -3901,15 +5067,21 @@
       139
      ],
      "text": "鼻整形及面部轮廓整形",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       141,
@@ -3917,15 +5089,21 @@
       157
      ],
      "text": "下巴填充",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       160,
@@ -3933,15 +5111,21 @@
       176
      ],
      "text": "鼻部塑形",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       179,
@@ -3949,15 +5133,21 @@
       195
      ],
      "text": "面部植入",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       197,
@@ -3965,15 +5155,21 @@
       213
      ],
      "text": "微色素着色",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "middle",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       293,
@@ -3981,14 +5177,21 @@
       308
      ],
      "text": "患者",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       34,
       312,
@@ -3996,11 +5199,18 @@
       326
      ],
      "text": "姓名 = 匿名",
-     "font": "mono",
-     "size": 12,
-     "color": "#1e1e1e",
      "align": "left",
-     "valign": "top"
+     "valign": "top",
+     "size": 12.0,
+     "wrap": true,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -4052,7 +5262,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       8,
       100,
@@ -4060,16 +5270,23 @@
       136
      ],
      "text": "任务中阵亡",
-     "font": "serif",
-     "size": 26,
-     "color": "#e03c3cb0",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
-     "wrap": false
+     "size": 26.0,
+     "wrap": false,
+     "fill": "#e03c3c",
+     "opacity": 0.69,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       116,
       172,
@@ -4077,15 +5294,21 @@
       184
      ],
      "text": "个人信息：",
-     "font": "mono",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "right",
      "valign": "middle",
-     "wrap": false
+     "size": 10.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       28,
       185,
@@ -4093,16 +5316,22 @@
       234
      ],
      "text": "杰里米和黛博拉·罗兰的独子，\n家住亚拉巴马州索斯伯格。\n妻子金·罗兰，\n卡林顿将军之女。无子女。",
-     "font": "mono",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
+     "size": 10.0,
      "wrap": false,
-     "spacing": 2
+     "line_gap": 0.2,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       140,
       240,
@@ -4110,12 +5339,18 @@
       251
      ],
      "text": "背景：",
-     "font": "mono",
-     "size": 10,
-     "color": "#1e1e1e",
      "align": "right",
      "valign": "middle",
-     "wrap": false
+     "size": 10.0,
+     "wrap": false,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -4161,7 +5396,7 @@
      ]
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       40,
       10,
@@ -4169,17 +5404,24 @@
       125
      ],
      "text": "任务中阵亡",
-     "font": "serif",
-     "size": 22,
-     "color": "#e03c3cb0",
      "align": "center",
      "valign": "middle",
-     "weight": "Black",
      "angle": 50,
-     "wrap": false
+     "size": 22.0,
+     "wrap": false,
+     "fill": "#e03c3c",
+     "opacity": 0.69,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "gap_fill": 1.5
+     },
+     "distress": 0.3,
+     "ink_var": 0.4
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       76,
       119,
@@ -4187,13 +5429,19 @@
       160
      ],
      "text": "晋升为中尉\n自愿加入 SPADS\n出发参加沙漠盾牌行动\n沙漠风暴行动开始",
-     "font": "mono",
-     "size": 9,
-     "color": "#1e1e1e",
      "align": "left",
      "valign": "top",
+     "size": 9.0,
      "wrap": false,
-     "spacing": 0
+     "line_gap": 0.0,
+     "fill": "#1e1e1e",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
     }
    ]
   },
@@ -4226,7 +5474,7 @@
      "delta": 40
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       70,
       144,
@@ -4234,16 +5482,22 @@
       158
      ],
      "text": "请送至以下地址：",
-     "font": "serif",
-     "size": 11,
-     "color": "#2b3f8c",
      "align": "center",
      "valign": "middle",
-     "weight": "SemiBold",
-     "wrap": false
+     "size": 11.0,
+     "wrap": false,
+     "fill": "#2b3f8c",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       60,
       168,
@@ -4251,16 +5505,22 @@
       184
      ],
      "text": "克莱顿·威拉德先生",
-     "font": "serif",
-     "size": 12,
-     "color": "#1f2a5c",
      "align": "center",
      "valign": "middle",
-     "weight": "Bold",
-     "wrap": false
+     "size": 12.0,
+     "wrap": false,
+     "fill": "#1f2a5c",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     },
     {
-     "op": "text",
+     "op": "ctext",
      "box": [
       56,
       184,
@@ -4268,14 +5528,20 @@
       212
      ],
      "text": "圣格里高利骑士修道院\n新泽西州奈顿路",
-     "font": "serif",
-     "size": 10,
-     "color": "#1f2a5c",
      "align": "center",
      "valign": "top",
-     "weight": "SemiBold",
+     "size": 10.0,
      "wrap": false,
-     "spacing": 2
+     "line_gap": 0.2,
+     "fill": "#1f2a5c",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.11,
+      "slant": 0.18
+     },
+     "blend": "multiply"
     }
    ]
   }

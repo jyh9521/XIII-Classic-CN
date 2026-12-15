@@ -243,8 +243,13 @@ def render_line(text, height, style, rng, ss=4):
             continue
         if style.get('skeleton'):
             img, _ = draw_char_skel(ch, height, style, rng, ss)
-        else:
+        elif ch in _index():
             img, _ = draw_char(ch, height, style, rng, ss)
+        else:
+            # Latin letters, digits and signs: the sans skeleton with a round pen
+            # of the same weight, so they match the hand-drawn Chinese
+            fb = dict(style, skeleton='sans', pen='round')
+            img, _ = draw_char_skel(ch, height, fb, rng, ss)
         bb = img.getbbox()
         W = img.width
         # keep the em box vertically, crop horizontally to ink with a margin
@@ -289,14 +294,21 @@ def _punct(ch, H, style):
     img = Image.new('L', (int(H * 0.5), int(H)), 0)
     d = ImageDraw.Draw(img)
     r = style.get('weight', 0.1) * H * 0.65
-    if ch in '，、。':
-        d.ellipse([H * 0.1, H * 0.78 - r, H * 0.1 + 2 * r, H * 0.78 + r], fill=255)
+    if ch == '。':
+        w = max(1, int(r * 0.7))
+        d.ellipse([H * 0.08, H * 0.66, H * 0.08 + H * 0.26, H * 0.92], outline=255, width=w)
+    elif ch in '，、':
+        d.ellipse([H * 0.1, H * 0.74 - r, H * 0.1 + 2 * r, H * 0.74 + r], fill=255)
+        # the tail of a comma
+        d.line([(H * 0.1 + 1.6 * r, H * 0.74 + 0.4 * r), (H * 0.1 + 0.4 * r, H * 0.74 + 2.6 * r)], fill=255, width=max(1, int(r * 0.9)))
     elif ch == '！':
         d.rectangle([H * 0.25 - r * 0.7, H * 0.05, H * 0.25 + r * 0.7, H * 0.6], fill=255)
         d.ellipse([H * 0.25 - r, H * 0.82 - r, H * 0.25 + r, H * 0.82 + r], fill=255)
     elif ch in '：；':
-        for yy in (0.35, 0.78):
+        for yy in (0.35, 0.74):
             d.ellipse([H * 0.25 - r, H * yy - r, H * 0.25 + r, H * yy + r], fill=255)
+        if ch == '；':
+            d.line([(H * 0.25 + 0.6 * r, H * 0.74 + 0.4 * r), (H * 0.25 - 0.6 * r, H * 0.74 + 2.6 * r)], fill=255, width=max(1, int(r * 0.9)))
     elif ch == '？':
         d.arc([H * 0.02, H * 0.05, H * 0.48, H * 0.45], 180, 90, fill=255, width=int(r * 1.4))
         d.rectangle([H * 0.25 - r * 0.6, H * 0.42, H * 0.25 + r * 0.6, H * 0.6], fill=255)

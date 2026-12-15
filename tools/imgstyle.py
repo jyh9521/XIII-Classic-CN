@@ -77,6 +77,8 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
         m = (reg.max(2) - reg.min(2)) > tol
     elif by == 'dark':
         m = reg.mean(2) < ref.mean() - tol
+    elif by == 'light':
+        m = reg.min(2) > tol
     else:
         m = np.sqrt(((reg - ref) ** 2).sum(2)) > tol
     if dilate:
@@ -155,6 +157,9 @@ def inpaint(img, op, store, rng):
             m[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
     else:
         m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'))
+    for b in op.get('keep', []):
+        # parts of the picture that overlap the lettering and must stay
+        m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
     a = np.asarray(img).astype(np.float32).copy()
     reg = a[y0:y1, x0:x1, :3]
     keep = (~m).astype(np.float32)
@@ -339,39 +344,74 @@ def _glyph_mask(op, fonts, box, rng):
     return m, np.asarray(dens).astype(np.float32) / 255
 
 
+def _advance(ch, h, style):
+    """Rough advance width of a character drawn at height h."""
+    cond = style.get('condense', 1.0)
+    tr = style.get('tracking', 0.06) * h
+    if ord(ch) < 0x2E80:
+        if ch == ' ':
+            return 0.4 * h + tr
+        return (0.62 if ch.isalnum() else 0.4) * h * cond + tr
+    return h * cond + tr
+
+
+def _wrap_hand(text, width, h, style):
+    out = []
+    for para in text.split('\n'):
+        line, w = '', 0.0
+        for ch in para:
+            a = _advance(ch, h, style)
+            if line and w + a > width and ch not in '，。、；：？！）」』》”’…':
+                out.append(line)
+                line, w = '', 0.0
+                if ch in ' 　':
+                    continue
+            line += ch
+            w += a
+        out.append(line)
+    return out
+
+
 def _hand_mask(op, box, rng, lines):
-    """Lines drawn stroke by stroke (handletter.py), fitted into the box."""
+    """Text drawn stroke by stroke (handletter.py), fitted into the box."""
     import handletter
     x0, y0, x1, y1 = box
-    bw, bh = (x1 - x0) * SS, (y1 - y0) * SS
+    bw, bh = int(round((x1 - x0) * SS)), int(round((y1 - y0) * SS))
     style = dict(op['hand'])
     style.setdefault('tracking', op.get('tracking', 0.06))
     gap_f = op.get('line_gap', 0.25)
     pad = op.get('pad', 1)
     px, py = (pad, pad) if not isinstance(pad, list) else pad
-    aw, ah = bw - 2 * px * SS, bh - 2 * py * SS
-    # draw at about the final size so the pen keeps its proportions
+    aw, ah = int(bw - 2 * px * SS), int(bh - 2 * py * SS)
     n = len(lines)
-    ch_h = max(8, int(ah / SS / (n + gap_f * (n - 1))))
     if op.get('size'):
-        ch_h = min(ch_h, int(op['size']))
-    imgs = [handletter.render_line(l, ch_h, style, rng, SS)[0] for l in lines]
-    lh = max(i.height for i in imgs)
+        ch_h = float(op['size'])
+    else:
+        ch_h = max(6.0, ah / SS / (n + gap_f * (n - 1)))
+    while True:
+        ls = _wrap_hand(op['text'], aw / SS, ch_h, style) if op.get('wrap') else lines
+        need = ch_h * (len(ls) + gap_f * (len(ls) - 1))
+        if not op.get('fit', True) or need <= ah / SS + 0.5 or ch_h <= 6:
+            break
+        ch_h *= 0.93
+    style['_w'] = handletter.fit_weights(''.join(ls), max(6, int(round(ch_h))), style)
+    imgs = [handletter.render_line(l, max(6, int(round(ch_h))), style, rng, SS)[0] if l.strip() else None for l in ls]
+    lh = int(ch_h * SS)
     gap = int(gap_f * ch_h * SS)
-    lw = max(i.width for i in imgs)
-    H = lh * n + gap * (n - 1)
-    M = Image.new('L', (lw, H), 0)
+    lw = max([i.width for i in imgs if i is not None] or [1])
+    H = lh * len(ls) + gap * (len(ls) - 1)
+    M = Image.new('L', (max(lw, 1), max(H, 1)), 0)
     al = op.get('align', 'center')
     for k, im in enumerate(imgs):
+        if im is None:
+            continue
         xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
         M.paste(im, (xo, k * (lh + gap) + (lh - im.height) // 2))
-    s = min(1.0, ah / H, aw / lw) if op.get('fit', True) else 1.0
-    if aw / lw < ah / H and op.get('squeeze', True):
-        # too wide: narrow it (as a letterer would condense), not shrink it
-        sx = max(op.get('min_scale_x', 0.7), aw / lw)
-        M = M.resize((max(1, int(lw * sx)), H), Image.LANCZOS)
-        lw = M.width
-        s = min(1.0, ah / H, aw / lw)
+    if M.width > aw and op.get('squeeze', True):
+        # too wide: narrow it, as a letterer would condense, before shrinking
+        sx = max(op.get('min_scale_x', 0.7), aw / M.width)
+        M = M.resize((max(1, int(M.width * sx)), M.height), Image.LANCZOS)
+    s = min(1.0, ah / M.height, aw / M.width) if op.get('fit', True) else 1.0
     if s < 1:
         M = M.resize((max(1, int(M.width * s)), max(1, int(M.height * s))), Image.LANCZOS)
     tw, th = M.size
@@ -385,7 +425,11 @@ def _hand_mask(op, box, rng, lines):
         m = _stencil(m, op['stencil'] * SS, op.get('stencil_every', 0.5), rng)
     if op.get('distress'):
         m = _distress(m, op['distress'], op.get('distress_scale', 2.0), rng)
-    return m, np.ones_like(m)
+    dens = np.ones_like(m)
+    if op.get('ink_var'):
+        # typewriter or stamp: uneven ink
+        dens = np.clip(1 - op['ink_var'] * _noise(m.shape, 3 * SS, rng), 0.35, 1)
+    return m, dens
 
 
 def _stencil(m, gap, every, rng):
@@ -504,7 +548,7 @@ def ctext(img, op, fonts, store, rng):
     out_a *= op.get('opacity', 1.0)
     layer = Image.fromarray(np.dstack([np.clip(out_rgb, 0, 255), np.clip(out_a * 255, 0, 255)]).astype(np.uint8), 'RGBA')
     full = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    full.paste(layer, (x0, y0))
+    full.paste(layer, (int(x0), int(y0)))
     if op.get('angle'):
         full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
     if op.get('quad'):
