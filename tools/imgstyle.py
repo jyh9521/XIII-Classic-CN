@@ -37,6 +37,7 @@ Ops (all boxes in picture coordinates, x0 y0 x1 y1):
         opacity       0-1
         seed          random seed for noise, jitter and distress
 """
+import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -652,6 +653,44 @@ def run(img, op, fonts, store, rng):
         inpaint(img, op, store, rng)
     elif kind == 'ctext':
         ctext(img, op, fonts, store, np.random.default_rng(op.get('seed', 13)))
+    elif kind == 'frame':
+        frame(img, op, store, np.random.default_rng(op.get('seed', 17)))
     else:
         return False
     return True
+
+
+def frame(img, op, store, rng):
+    """Rubber-stamp border: a rounded rectangle outline of size op['size'] centred
+    on op['center'], turned by op['angle'] degrees, with worn ink (distress)."""
+    ss = 4
+    cx, cy = op['center']
+    w, h = op['size']
+    lw = op.get('width', 2)
+    D = int(math.hypot(w, h) + 4 * lw) + 4
+    lay = Image.new('L', (D * ss, D * ss), 0)
+    d = ImageDraw.Draw(lay)
+    x0, y0 = (D - w) / 2 * ss, (D - h) / 2 * ss
+    d.rounded_rectangle([x0, y0, x0 + w * ss, y0 + h * ss], radius=op.get('radius', 3) * ss,
+                        outline=255, width=max(1, int(lw * ss)))
+    lay = lay.rotate(op.get('angle', 0), resample=Image.BICUBIC)
+    lay = lay.resize((D, D), Image.LANCZOS)
+    m = np.asarray(lay).astype(np.float32) / 255
+    if op.get('distress'):
+        m = m * (rng.random(m.shape) > op['distress'])
+    spec = op.get('color', '#c02020')
+    col = store[spec[4:]]['top'] if spec.startswith('ink:') else _col(spec)
+    a = np.asarray(img).astype(np.float32).copy()
+    X0, Y0 = int(round(cx - D / 2)), int(round(cy - D / 2))
+    for yy in range(D):
+        Y = Y0 + yy
+        if not 0 <= Y < a.shape[0]:
+            continue
+        xs = slice(max(0, X0), min(a.shape[1], X0 + D))
+        mm = m[yy, xs.start - X0:xs.stop - X0][:, None] * op.get('opacity', 0.9)
+        if op.get('blend') == 'multiply':
+            tgt = a[Y, xs, :3] * (np.array(col[:3]) / 255)
+        else:
+            tgt = np.array(col[:3], np.float32)
+        a[Y, xs, :3] = a[Y, xs, :3] * (1 - mm) + tgt * mm
+    img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), img.mode))

@@ -24078,6 +24078,1892 @@
      "blend": "multiply"
     }
    ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Doc.ficheCoroner1",
+     "Doc.ficheCoroner2"
+    ],
+    [
+     "Doc.ficheCoroner3",
+     "Doc.ficheCoroner4"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "ink",
+     "box": [
+      96,
+      83,
+      154,
+      91
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      2,
+      42,
+      12
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      415,
+      2,
+      503,
+      13
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      153,
+      22,
+      285,
+      31
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      171,
+      29,
+      265,
+      37
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      95,
+      82,
+      155,
+      92
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      347,
+      83,
+      377,
+      93
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      205,
+      382,
+      264,
+      391
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      167,
+      469,
+      205,
+      480
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      230,
+      469,
+      280,
+      480
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      167,
+      480,
+      223,
+      491
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      183,
+      492,
+      209,
+      503
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      230,
+      492,
+      303,
+      503
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      398,
+      502,
+      482,
+      512
+     ],
+     "by": "dark",
+     "tol": 25,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      162,
+      401,
+      177,
+      410
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      162,
+      413,
+      184,
+      422
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      162,
+      427,
+      184,
+      436
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      162,
+      439,
+      184,
+      448
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      162,
+      451,
+      177,
+      460
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      213,
+      401,
+      244,
+      410
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      213,
+      413,
+      244,
+      422
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      213,
+      427,
+      227,
+      436
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      213,
+      439,
+      244,
+      448
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      213,
+      451,
+      244,
+      460
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      270,
+      401,
+      302,
+      410
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      270,
+      413,
+      302,
+      422
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      270,
+      427,
+      284,
+      436
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      270,
+      439,
+      297,
+      448
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      316,
+      62,
+      446,
+      87
+     ],
+     "by": "dark",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.5,
+     "margin": 3
+    },
+    {
+     "op": "fill",
+     "box": [
+      318,
+      84,
+      370,
+      85
+     ],
+     "color": "#4a3826"
+    },
+    {
+     "op": "fill",
+     "box": [
+      378,
+      84,
+      442,
+      85
+     ],
+     "color": "#4a3826"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      3,
+      26,
+      11
+     ],
+     "text": "县别",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      416,
+      3,
+      502,
+      12
+     ],
+     "text": "验尸官部门",
+     "fill": "ink:ink",
+     "align": "right",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      154,
+      23,
+      284,
+      30
+     ],
+     "text": "首席法医暨验尸官办公室",
+     "fill": "ink:ink",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      172,
+      30,
+      264,
+      36
+     ],
+     "text": "全身正面图",
+     "fill": "ink:ink",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      96,
+      83,
+      154,
+      91
+     ],
+     "text": "案件编号",
+     "fill": "ink:ink",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      348,
+      84,
+      376,
+      92
+     ],
+     "text": "姓名",
+     "fill": "ink:ink",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      206,
+      383,
+      257,
+      390
+     ],
+     "text": "送检材料：",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      168,
+      470,
+      204,
+      479
+     ],
+     "text": "检测项目：",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      231,
+      470,
+      279,
+      479
+     ],
+     "text": "巴比妥类",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      168,
+      481,
+      222,
+      490
+     ],
+     "text": "化验结果：",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      184,
+      493,
+      208,
+      502
+     ],
+     "text": "血液：",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      231,
+      493,
+      302,
+      502
+     ],
+     "text": "未检出巴比妥类",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      406,
+      503,
+      476,
+      511
+     ],
+     "text": "副法医",
+     "fill": "#3a2a1c",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      163,
+      402,
+      177,
+      409
+     ],
+     "text": "血液",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      163,
+      414,
+      171,
+      421
+     ],
+     "text": "脑",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      163,
+      428,
+      177,
+      435
+     ],
+     "text": "股骨",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      163,
+      440,
+      171,
+      447
+     ],
+     "text": "肾",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      163,
+      452,
+      177,
+      459
+     ],
+     "text": "药物",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      402,
+      222,
+      409
+     ],
+     "text": "肝",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      414,
+      222,
+      421
+     ],
+     "text": "肺",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      428,
+      222,
+      435
+     ],
+     "text": "脾",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      440,
+      222,
+      447
+     ],
+     "text": "胃",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      214,
+      452,
+      234,
+      459
+     ],
+     "text": "化学品",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      271,
+      402,
+      279,
+      409
+     ],
+     "text": "胃",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      271,
+      414,
+      291,
+      421
+     ],
+     "text": "灌洗液",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      271,
+      428,
+      279,
+      435
+     ],
+     "text": "尿",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      271,
+      440,
+      285,
+      447
+     ],
+     "text": "胆囊",
+     "fill": "ink:ink",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.12
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      324,
+      62,
+      440,
+      80
+     ],
+     "text": "威廉　谢里丹",
+     "fill": "#3a2a1c",
+     "hand": {
+      "weight": 0.08,
+      "wobble": 0.04,
+      "slant": 0.12,
+      "pressure": 0.3,
+      "jitter": [
+       0.02,
+       0.05,
+       3
+      ],
+      "cap": "round"
+     },
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "storyline.storyline5image8"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "r",
+     "box": [
+      100,
+      20,
+      200,
+      80
+     ],
+     "by": "sat",
+     "tol": 80
+    },
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      0,
+      30,
+      60,
+      45
+     ],
+     "by": "dark",
+     "tol": 80,
+     "bg": "#f4f4f4"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ],
+     "by": "sat",
+     "tol": 45,
+     "dilate": 1,
+     "grain": 0.3,
+     "margin": 0
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      0,
+      0,
+      256,
+      128
+     ],
+     "by": "dark",
+     "bg": "#f2f2f2",
+     "tol": 45,
+     "dilate": 0,
+     "grain": 0.2
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      3,
+      256,
+      4
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      14,
+      256,
+      15
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      26,
+      256,
+      27
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      38,
+      256,
+      39
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      49,
+      256,
+      50
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      60,
+      256,
+      61
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      72,
+      256,
+      73
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      84,
+      256,
+      85
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      95,
+      256,
+      96
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      106,
+      256,
+      107
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "fill",
+     "box": [
+      0,
+      118,
+      256,
+      119
+     ],
+     "color": "#8e8e8e"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      5,
+      250,
+      14
+     ],
+     "text": "晋升中尉，志愿加入 SPADS",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      16,
+      250,
+      25
+     ],
+     "text": "参加“沙漠盾牌”“沙漠风暴”行动",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      28,
+      250,
+      37
+     ],
+     "text": "行动中舍命救下杰弗里·哈里斯中尉",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      40,
+      250,
+      49
+     ],
+     "text": "因作战英勇获美国荣誉勋章",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      51,
+      250,
+      60
+     ],
+     "text": "通过上尉晋升技术考核，晋升上尉",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      62,
+      250,
+      71
+     ],
+     "text": "履历评价：为国效力，堪称楷模",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      74,
+      250,
+      83
+     ],
+     "text": "加入秘密项目，获 30 天特别休假",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      86,
+      250,
+      95
+     ],
+     "text": "出发执行海外行动",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      97,
+      250,
+      106
+     ],
+     "text": "执行任务时殉职，葬于阿灵顿公墓",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      108,
+      250,
+      117
+     ],
+     "text": "获军人荣誉，档案封存",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.1
+     },
+     "ink_var": 0.25,
+     "blend": "multiply",
+     "min_scale_x": 0.6
+    },
+    {
+     "op": "frame",
+     "center": [
+      132,
+      58
+     ],
+     "size": [
+      236,
+      34
+     ],
+     "angle": 35,
+     "width": 2.2,
+     "radius": 5,
+     "color": "#d42828",
+     "distress": 0.25,
+     "opacity": 0.85,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      30,
+      46,
+      234,
+      72
+     ],
+     "text": "执行任务时阵亡",
+     "fill": "#d42828",
+     "angle": 35,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "distress": 0.25,
+     "opacity": 0.85,
+     "blend": "multiply",
+     "tracking": 0.15
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "Skill.Info"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      4,
+      4,
+      148,
+      11
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "#f4f4f4"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      3,
+      149,
+      12
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      36,
+      69,
+      45
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      105,
+      36,
+      133,
+      45
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      175,
+      36,
+      249,
+      45
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      66,
+      199,
+      76
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      11,
+      97,
+      93,
+      112
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      105,
+      97,
+      181,
+      106
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      195,
+      97,
+      249,
+      106
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      110,
+      62,
+      124
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      99,
+      110,
+      158,
+      124
+     ],
+     "by": "dark",
+     "bg": "#f4f4f4",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      3,
+      148,
+      12
+     ],
+     "text": "姓－名－中间名缩写",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      36,
+      68,
+      45
+     ],
+     "text": "军籍号",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      106,
+      36,
+      132,
+      45
+     ],
+     "text": "军衔",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      176,
+      36,
+      248,
+      45
+     ],
+     "text": "社会保障号",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      66,
+      198,
+      76
+     ],
+     "text": "永久通信地址（街道、城市、国家、州）",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      97,
+      92,
+      106
+     ],
+     "text": "入伍日期",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      106,
+      97,
+      180,
+      106
+     ],
+     "text": "退役日期",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      196,
+      97,
+      248,
+      106
+     ],
+     "text": "出生日期",
+     "fill": "#141414",
+     "align": "left",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      111,
+      90,
+      123
+     ],
+     "text": "95 年 4 月 7 日",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      100,
+      111,
+      184,
+      123
+     ],
+     "text": "99 年 10 月 2 日",
+     "fill": "ink:k",
+     "align": "left",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "ink_var": 0.25,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenuStart",
+   "tiles": [
+    [
+     "storyline.storyline6image8"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "k",
+     "box": [
+      68,
+      78,
+      246,
+      88
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "#e8e8ee"
+    },
+    {
+     "op": "capture",
+     "name": "b",
+     "box": [
+      57,
+      55,
+      250,
+      63
+     ],
+     "by": "sat",
+     "tol": 30
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      54,
+      53,
+      253,
+      63
+     ],
+     "by": "sat",
+     "tol": 22,
+     "dilate": 1,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      65,
+      76,
+      249,
+      90
+     ],
+     "by": "dark",
+     "bg": "#e8e8ee",
+     "tol": 30,
+     "dilate": 2,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      25,
+      90,
+      256,
+      103
+     ],
+     "by": "dark",
+     "bg": "#e8e8ee",
+     "tol": 30,
+     "dilate": 2,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      61,
+      102,
+      253,
+      115
+     ],
+     "by": "dark",
+     "bg": "#e8e8ee",
+     "tol": 30,
+     "dilate": 2,
+     "grain": 0.2,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      55,
+      52,
+      252,
+      64
+     ],
+     "text": "请投递至以下地址",
+     "fill": "#4c6a92",
+     "align": "center",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.13
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      66,
+      77,
+      248,
+      89
+     ],
+     "text": "克莱顿·威拉德 先生",
+     "fill": "ink:k",
+     "align": "center",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.17
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      26,
+      91,
+      256,
+      102
+     ],
+     "text": "圣格雷瓜尔骑士修道院",
+     "fill": "ink:k",
+     "align": "center",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.13
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      62,
+      103,
+      252,
+      114
+     ],
+     "text": "新泽西州奈顿路",
+     "fill": "ink:k",
+     "align": "center",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.13
+     }
+    }
+   ]
   }
  ]
 }
