@@ -38,6 +38,8 @@
 | XIIIMenuStart（文件） | 若干 | `Doc.dossier*` 档案编号、`Doc.Acount3_*` 转账单、`Doc.passport*`、`Skill.Info`、`Skill.spadslogo` 环形字、`Doc.ficheCoroner*` 验尸单、`Continue.dossier*` 印章 |
 | 其余关卡包 | 约 40 | 银行、管理局、船舱、宫殿平面图、监狱、医院、教堂、港口、缆车等 |
 
+13 像素以下的小字（表格、标签、门牌小字）改用逐像素点阵字形，来自开源的 [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)（OFL-1.1，8、10、12 像素三档），按原字的粗细加粗或倾斜。笔画重绘在这个尺寸下会糊成一团，点阵字形能保证每一笔都在。
+
 ## 拟声词（漫画字重画）
 
 36 张透明底漫画字，按原图配色、黑描边、倾斜和大小渐变重画成中文拟声词：

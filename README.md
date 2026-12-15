@@ -69,7 +69,7 @@ python tools\check_style.py "<汉化基准目录>"
 ## 许可与致谢
 
 - `mongoose/` 是 XIII: Mongoose Fix 的源码加上中文模块，沿用 MIT 许可（[mongoose/LICENSE](mongoose/LICENSE)）
-- 字体：霞鹜漫黑、霞鹜文楷（LXGW），Noto Serif SC，均为 SIL OFL 1.1
+- 字体：霞鹜漫黑、霞鹜文楷（LXGW），Noto Serif SC，Noto Sans SC（笔画骨架），Fusion Pixel Font（小字点阵），均为 SIL OFL 1.1
 - 游戏文本和贴图归原权利人所有，仓库里不包含游戏文件，补丁文件在本机由原文件生成
 
 详见 [LICENSING](LICENSING.md)。

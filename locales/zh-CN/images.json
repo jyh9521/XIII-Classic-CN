@@ -8739,33 +8739,6 @@
      ]
     },
     {
-     "op": "ctext",
-     "box": [
-      134,
-      3,
-      248,
-      30
-     ],
-     "text": "牛仔竞技",
-     "fill": "#cc5a28",
-     "outline": {
-      "width": 1.2,
-      "color": "#e6dc8c"
-     },
-     "shadow": {
-      "dx": 1,
-      "dy": 1,
-      "color": "#3a2a10"
-     },
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.5,
-      "weight": 0.2
-     },
-     "tracking": 0.05
-    },
-    {
      "op": "inpaint",
      "box": [
       216,
@@ -8793,6 +8766,33 @@
       "pen": "square",
       "weight": 0.15
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      134,
+      3,
+      248,
+      30
+     ],
+     "text": "牛仔竞技",
+     "fill": "#cc5a28",
+     "outline": {
+      "width": 1.2,
+      "color": "#e6dc8c"
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#3a2a10"
+     },
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.2
+     },
+     "tracking": 0.05
     }
    ]
   },
@@ -9578,23 +9578,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      3,
-      3,
-      122,
-      14
-     ],
-     "text": "限制区域",
-     "fill": "ink:i1",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     },
-     "tracking": 0.3
-    },
-    {
      "op": "capture",
      "name": "i2",
      "box": [
@@ -9618,23 +9601,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      3,
-      14,
-      124,
-      31
-     ],
-     "text": "仅限 Q 级安保人员\n越过此处",
-     "fill": "ink:i2",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.14
-     },
-     "line_gap": 0.15
-    },
-    {
      "op": "capture",
      "name": "i3",
      "box": [
@@ -9656,22 +9622,6 @@
      "tol": 45,
      "dilate": 1,
      "grain": 0.6
-    },
-    {
-     "op": "ctext",
-     "box": [
-      44,
-      32,
-      112,
-      44
-     ],
-     "text": "授权人员",
-     "fill": "ink:i3",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.17
-     }
     },
     {
      "op": "capture",
@@ -9859,23 +9809,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      183,
-      58,
-      254,
-      77
-     ],
-     "text": "禁　区",
-     "fill": "ink:i8",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22,
-      "condense": 0.85
-     }
-    },
-    {
      "op": "capture",
      "name": "i9",
      "box": [
@@ -9897,23 +9830,6 @@
      "tol": 45,
      "dilate": 1,
      "grain": 0.6
-    },
-    {
-     "op": "ctext",
-     "box": [
-      183,
-      79,
-      254,
-      103
-     ],
-     "text": "非海军站\n编制人员",
-     "fill": "ink:i9",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.15
-     },
-     "line_gap": 0.1
     },
     {
      "op": "capture",
@@ -9954,6 +9870,90 @@
       "weight": 0.2,
       "condense": 0.85
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      3,
+      122,
+      14
+     ],
+     "text": "限制区域",
+     "fill": "ink:i1",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      14,
+      124,
+      31
+     ],
+     "text": "仅限 Q 级安保人员\n越过此处",
+     "fill": "ink:i2",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     },
+     "line_gap": 0.15
+    },
+    {
+     "op": "ctext",
+     "box": [
+      44,
+      32,
+      112,
+      44
+     ],
+     "text": "授权人员",
+     "fill": "ink:i3",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      183,
+      58,
+      254,
+      77
+     ],
+     "text": "禁　区",
+     "fill": "ink:i8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22,
+      "condense": 0.85
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      183,
+      79,
+      254,
+      103
+     ],
+     "text": "非海军站\n编制人员",
+     "fill": "ink:i9",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15
+     },
+     "line_gap": 0.1
     }
    ]
   },
@@ -10027,23 +10027,6 @@
      "tol": 45,
      "dilate": 1,
      "grain": 0.6
-    },
-    {
-     "op": "ctext",
-     "box": [
-      131,
-      32,
-      251,
-      46
-     ],
-     "text": "禁止擅入",
-     "fill": "ink:i12",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     },
-     "tracking": 0.3
     },
     {
      "op": "capture",
@@ -10184,23 +10167,6 @@
      "tol": 45,
      "dilate": 1,
      "grain": 0.6
-    },
-    {
-     "op": "ctext",
-     "box": [
-      16,
-      103,
-      119,
-      123
-     ],
-     "text": "禁止入内",
-     "fill": "ink:i16",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     },
-     "tracking": 0.2
     },
     {
      "op": "capture",
@@ -10503,25 +10469,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      173,
-      207,
-      254,
-      223
-     ],
-     "text": "注意：",
-     "fill": "ink:i24",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18,
-      "condense": 0.9
-     },
-     "stencil": 0.6,
-     "tracking": 0.2
-    },
-    {
      "op": "capture",
      "name": "i25",
      "box": [
@@ -10562,6 +10509,59 @@
      },
      "stencil": 0.6,
      "tracking": 0.1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      131,
+      32,
+      251,
+      46
+     ],
+     "text": "禁止擅入",
+     "fill": "ink:i12",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      16,
+      103,
+      119,
+      123
+     ],
+     "text": "禁止入内",
+     "fill": "ink:i16",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      173,
+      207,
+      254,
+      223
+     ],
+     "text": "注意：",
+     "fill": "ink:i24",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18,
+      "condense": 0.9
+     },
+     "stencil": 0.6,
+     "tracking": 0.2
     }
    ]
   },
@@ -11120,23 +11120,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      131,
-      146,
-      251,
-      159
-     ],
-     "text": "禁止擅入",
-     "fill": "ink:i8",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     },
-     "tracking": 0.4
-    },
-    {
      "op": "capture",
      "name": "i9",
      "box": [
@@ -11252,6 +11235,23 @@
       "pen": "square",
       "weight": 0.15
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      131,
+      146,
+      251,
+      159
+     ],
+     "text": "禁止擅入",
+     "fill": "ink:i8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "tracking": 0.4
     }
    ]
   },
@@ -11610,23 +11610,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      131,
-      146,
-      251,
-      159
-     ],
-     "text": "禁止擅入",
-     "fill": "ink:i20",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     },
-     "tracking": 0.4
-    },
-    {
      "op": "capture",
      "name": "i21",
      "box": [
@@ -11742,6 +11725,23 @@
       "pen": "square",
       "weight": 0.15
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      131,
+      146,
+      251,
+      159
+     ],
+     "text": "禁止擅入",
+     "fill": "ink:i20",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "tracking": 0.4
     }
    ]
   },
@@ -11777,23 +11777,6 @@
      "grain": 0.6
     },
     {
-     "op": "ctext",
-     "box": [
-      1,
-      1,
-      110,
-      21
-     ],
-     "text": "注　意",
-     "fill": "ink:i28",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     },
-     "stencil": 0.5
-    },
-    {
      "op": "capture",
      "name": "i29",
      "box": [
@@ -11815,23 +11798,6 @@
      "tol": 25,
      "dilate": 1,
      "grain": 0.6
-    },
-    {
-     "op": "ctext",
-     "box": [
-      28,
-      22,
-      92,
-      41
-     ],
-     "text": "X 射线",
-     "fill": "ink:i29",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     },
-     "stencil": 0.5
     },
     {
      "op": "capture",
@@ -11870,6 +11836,40 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22
+     },
+     "stencil": 0.5
+    },
+    {
+     "op": "ctext",
+     "box": [
+      1,
+      1,
+      110,
+      21
+     ],
+     "text": "注　意",
+     "fill": "ink:i28",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     },
+     "stencil": 0.5
+    },
+    {
+     "op": "ctext",
+     "box": [
+      28,
+      22,
+      92,
+      41
+     ],
+     "text": "X 射线",
+     "fill": "ink:i29",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
      },
      "stencil": 0.5
     }
@@ -26208,104 +26208,20 @@
     {
      "op": "ctext",
      "box": [
-      8,
+      6,
       23,
-      63,
-      29
-     ],
-     "text": "创可贴",
-     "fill": "ink:g",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     },
-     "align": "left"
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      30,
-      63,
-      36
-     ],
-     "text": "卷装纱布绷带",
-     "fill": "ink:g",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     },
-     "align": "left"
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      37,
-      63,
-      43
-     ],
-     "text": "酒精消毒液",
-     "fill": "ink:g",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     },
-     "align": "left"
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      44,
-      63,
-      50
-     ],
-     "text": "三联抗生素片",
-     "fill": "ink:g",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     },
-     "align": "left"
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      51,
-      63,
-      57
-     ],
-     "text": "剪刀、急救胶布",
-     "fill": "ink:g",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     },
-     "align": "left"
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      57,
       63,
       63
      ],
-     "text": "烧伤喷雾 3 盎司",
+     "text": "创可贴　纱布\n消毒酒精\n抗生素　剪刀\n胶布　烫伤药",
      "fill": "ink:g",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.16
      },
-     "align": "left"
+     "align": "left",
+     "line_gap": 0.12
     }
    ]
   },
@@ -29667,22 +29583,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      1,
-      9,
-      38,
-      20
-     ],
-     "text": "贝雷塔",
-     "fill": "ink:i1_9",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
-    },
-    {
      "op": "capture",
      "name": "i10_20",
      "box": [
@@ -29722,6 +29622,22 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.14
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      1,
+      9,
+      38,
+      20
+     ],
+     "text": "贝雷塔",
+     "fill": "ink:i1_9",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
      }
     }
    ]
@@ -29857,22 +29773,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      232,
-      32,
-      246,
-      118
-     ],
-     "text": "弹\n药",
-     "fill": "ink:i232_32",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     }
-    },
-    {
      "op": "capture",
      "name": "i218_36",
      "box": [
@@ -29912,6 +29812,22 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      232,
+      32,
+      246,
+      118
+     ],
+     "text": "弹\n药",
+     "fill": "ink:i232_32",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
      }
     }
    ]
@@ -30151,22 +30067,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      119,
-      82,
-      184,
-      91
-     ],
-     "text": "小心轻放",
-     "fill": "#a83424",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     }
-    },
-    {
      "op": "capture",
      "name": "i119_91",
      "box": [
@@ -30207,6 +30107,22 @@
       "pen": "square",
       "weight": 0.22
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      119,
+      82,
+      184,
+      91
+     ],
+     "text": "小心轻放",
+     "fill": "#a83424",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
     }
    ]
   },
@@ -30245,23 +30161,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      36,
-      73,
-      88,
-      82
-     ],
-     "text": "闪光弹",
-     "fill": "#b4b4b4",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.14
-     },
-     "tracking": 0.3
-    },
-    {
      "op": "capture",
      "name": "i45_82",
      "box": [
@@ -30286,22 +30185,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      45,
-      82,
-      78,
-      88
-     ],
-     "text": "手榴弹",
-     "fill": "#b4b4b4",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.14
-     }
     },
     {
      "op": "capture",
@@ -30343,6 +30226,39 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.12
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      73,
+      88,
+      82
+     ],
+     "text": "闪光弹",
+     "fill": "#b4b4b4",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
+     },
+     "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      45,
+      82,
+      78,
+      88
+     ],
+     "text": "手榴弹",
+     "fill": "#b4b4b4",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.14
      }
     }
    ]
@@ -30765,22 +30681,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      78,
-      27,
-      114,
-      34
-     ],
-     "text": "抱歉",
-     "fill": "ink:i78_27",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     }
-    },
-    {
      "op": "capture",
      "name": "i78_34",
      "box": [
@@ -30820,6 +30720,22 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      78,
+      27,
+      114,
+      34
+     ],
+     "text": "抱歉",
+     "fill": "ink:i78_27",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
      }
     }
    ]
@@ -30944,23 +30860,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      8,
-      37,
-      86,
-      44
-     ],
-     "text": "经典汉堡",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
-    },
-    {
      "op": "capture",
      "name": "i8_46",
      "box": [
@@ -30985,23 +30884,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      46,
-      86,
-      53
-     ],
-     "text": "蓝纹奶酪汉堡",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
     },
     {
      "op": "capture",
@@ -31030,23 +30912,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      8,
-      55,
-      86,
-      62
-     ],
-     "text": "火鸡汉堡",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
-    },
-    {
      "op": "capture",
      "name": "i8_64",
      "box": [
@@ -31073,23 +30938,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      8,
-      64,
-      86,
-      71
-     ],
-     "text": "法式蘸汁三明治",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
-    },
-    {
      "op": "capture",
      "name": "i8_73",
      "box": [
@@ -31114,23 +30962,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      73,
-      86,
-      80
-     ],
-     "text": "素辣豆酱",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
     },
     {
      "op": "capture",
@@ -31202,23 +31033,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      8,
-      100,
-      86,
-      107
-     ],
-     "text": "超级芝士蛋糕",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
-    },
-    {
      "op": "capture",
      "name": "i8_109",
      "box": [
@@ -31243,23 +31057,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      8,
-      109,
-      86,
-      116
-     ],
-     "text": "冰淇淋",
-     "fill": "#3a3028",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "round",
-      "weight": 0.2
-     },
-     "align": "left"
     },
     {
      "op": "capture",
@@ -31296,6 +31093,125 @@
       124
      ],
      "text": "汽水",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      37,
+      86,
+      44
+     ],
+     "text": "经典汉堡",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      46,
+      86,
+      53
+     ],
+     "text": "蓝纹奶酪汉堡",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      55,
+      86,
+      62
+     ],
+     "text": "火鸡汉堡",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      64,
+      86,
+      71
+     ],
+     "text": "法式蘸汁三明治",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      73,
+      86,
+      80
+     ],
+     "text": "素辣豆酱",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      100,
+      86,
+      107
+     ],
+     "text": "超级芝士蛋糕",
+     "fill": "#3a3028",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.2
+     },
+     "align": "left"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      109,
+      86,
+      116
+     ],
+     "text": "冰淇淋",
      "fill": "#3a3028",
      "hand": {
       "skeleton": "sans",
@@ -31341,24 +31257,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      58,
-      4,
-      126,
-      26
-     ],
-     "text": "欢迎光临",
-     "fill": "ink:i58_4",
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.2
-     },
-     "slant": 0.15
-    },
-    {
      "op": "capture",
      "name": "i60_27",
      "box": [
@@ -31383,24 +31281,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      60,
-      27,
-      126,
-      45
-     ],
-     "text": "码头",
-     "fill": "ink:i60_27",
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.17
-     },
-     "tracking": 0.4
     },
     {
      "op": "capture",
@@ -31534,6 +31414,42 @@
       "pen": "square",
       "weight": 0.16
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      58,
+      4,
+      126,
+      26
+     ],
+     "text": "欢迎光临",
+     "fill": "ink:i58_4",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "slant": 0.15
+    },
+    {
+     "op": "ctext",
+     "box": [
+      60,
+      27,
+      126,
+      45
+     ],
+     "text": "码头",
+     "fill": "ink:i60_27",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.17
+     },
+     "tracking": 0.4
     }
    ]
   },
@@ -31570,23 +31486,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      2,
-      1,
-      61,
-      16
-     ],
-     "text": "小心轻放",
-     "fill": "ink:i2_1",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.24
-     },
-     "tracking": 0.2
     },
     {
      "op": "capture",
@@ -31674,6 +31573,23 @@
       "pen": "square",
       "weight": 0.22
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      1,
+      61,
+      16
+     ],
+     "text": "小心轻放",
+     "fill": "ink:i2_1",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     },
+     "tracking": 0.2
     }
    ]
   },
@@ -31754,22 +31670,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      2,
-      97,
-      66,
-      123
-     ],
-     "text": "有鲨鱼!!!",
-     "fill": "ink:i2_97",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.16
-     }
-    },
-    {
      "op": "capture",
      "name": "i65_102",
      "box": [
@@ -31805,6 +31705,22 @@
      ],
      "text": "禁止游泳",
      "fill": "ink:i65_102",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      97,
+      66,
+      123
+     ],
+     "text": "有鲨鱼!!!",
+     "fill": "ink:i2_97",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -31954,10 +31870,10 @@
     {
      "op": "ctext",
      "box": [
-      10,
-      69,
-      111,
-      81
+      24,
+      66,
+      104,
+      83
      ],
      "text": "牙　膏",
      "fill": "ink:i10_69",
@@ -31965,7 +31881,7 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2,
-      "slant": 0.2
+      "slant": 0.1
      },
      "tracking": 0.3
     },
@@ -31998,10 +31914,10 @@
     {
      "op": "ctext",
      "box": [
-      6,
-      114,
-      38,
-      124
+      5,
+      112,
+      40,
+      127
      ],
      "text": "微笑",
      "fill": "ink:i6_114",
@@ -32040,10 +31956,10 @@
     {
      "op": "ctext",
      "box": [
-      57,
-      114,
-      127,
-      124
+      54,
+      112,
+      128,
+      127
      ],
      "text": "忘掉烦恼！",
      "fill": "ink:i57_114",
@@ -32176,23 +32092,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      7,
-      69,
-      61,
-      101
-     ],
-     "text": "大",
-     "fill": "#b03030",
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.26
-     }
-    },
-    {
      "op": "capture",
      "name": "i9_100",
      "box": [
@@ -32234,6 +32133,23 @@
       "weight": 0.2
      },
      "line_gap": 0.1
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      69,
+      61,
+      101
+     ],
+     "text": "大",
+     "fill": "#b03030",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.26
+     }
     }
    ]
   },
@@ -32729,23 +32645,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      6,
-      18,
-      72,
-      31
-     ],
-     "text": "任务",
-     "fill": "ink:i6_18",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2,
-      "slant": 0.25
-     }
-    },
-    {
      "op": "capture",
      "name": "i12_31",
      "box": [
@@ -32770,23 +32669,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      12,
-      31,
-      46,
-      43
-     ],
-     "text": "目标",
-     "fill": "ink:i12_31",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2,
-      "slant": 0.25
-     }
     },
     {
      "op": "capture",
@@ -32817,18 +32699,18 @@
     {
      "op": "ctext",
      "box": [
-      6,
-      43,
-      72,
-      57
+      4,
+      40,
+      74,
+      58
      ],
-     "text": "土星",
+     "text": "任　务",
      "fill": "ink:i6_43",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22,
-      "slant": 0.25
+      "slant": 0.15
      }
     },
     {
@@ -32873,6 +32755,23 @@
       "weight": 0.2
      },
      "line_gap": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      16,
+      74,
+      33
+     ],
+     "text": "土　星",
+     "fill": "ink:i6_18",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.15
+     }
     }
    ]
   },
@@ -33980,27 +33879,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      29,
-      77,
-      106,
-      95
-     ],
-     "text": "德州佬",
-     "fill": "ink:i29_77",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2,
-      "slant": 0.2
-     },
-     "outline": {
-      "width": 1,
-      "color": "#e8d8c8"
-     }
-    },
-    {
      "op": "capture",
      "name": "i27_96",
      "box": [
@@ -34043,6 +33921,27 @@
       "pen": "square",
       "weight": 0.22
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      29,
+      77,
+      106,
+      95
+     ],
+     "text": "德州佬",
+     "fill": "ink:i29_77",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.2
+     },
+     "outline": {
+      "width": 1,
+      "color": "#e8d8c8"
+     }
     }
    ]
   },
@@ -34081,22 +33980,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      5,
-      12,
-      62,
-      25
-     ],
-     "text": "插入钥匙",
-     "fill": "ink:i5_12",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
-    },
-    {
      "op": "capture",
      "name": "i20_25",
      "box": [
@@ -34121,22 +34004,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      20,
-      25,
-      44,
-      38
-     ],
-     "text": "然后",
-     "fill": "ink:i20_25",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
     },
     {
      "op": "capture",
@@ -34174,6 +34041,38 @@
      ],
      "text": "向左转",
      "fill": "ink:i8_38",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "text": "插入钥匙",
+     "fill": "ink:i5_12",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "text": "然后",
+     "fill": "ink:i20_25",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -34217,22 +34116,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      5,
-      12,
-      62,
-      25
-     ],
-     "text": "插入钥匙",
-     "fill": "ink:i5_12",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
-    },
-    {
      "op": "capture",
      "name": "i20_25",
      "box": [
@@ -34257,22 +34140,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      20,
-      25,
-      44,
-      38
-     ],
-     "text": "然后",
-     "fill": "ink:i20_25",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
     },
     {
      "op": "capture",
@@ -34310,6 +34177,38 @@
      ],
      "text": "向左转",
      "fill": "ink:i8_38",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "text": "插入钥匙",
+     "fill": "ink:i5_12",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "text": "然后",
+     "fill": "ink:i20_25",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -34753,23 +34652,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      42,
-      43,
-      85,
-      61
-     ],
-     "text": "放射性\n物质",
-     "fill": "ink:i42_43",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.18
-     },
-     "line_gap": 0.05
-    },
-    {
      "op": "capture",
      "name": "i86_41",
      "box": [
@@ -34837,22 +34719,6 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      22,
-      75,
-      81,
-      102
-     ],
-     "text": "高　压",
-     "fill": "ink:i22_75",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
-     }
     },
     {
      "op": "capture",
@@ -34932,6 +34798,39 @@
      ],
      "text": "焚化炉",
      "fill": "ink:i87_111",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      43,
+      85,
+      61
+     ],
+     "text": "放射性\n物质",
+     "fill": "ink:i42_43",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "line_gap": 0.05
+    },
+    {
+     "op": "ctext",
+     "box": [
+      22,
+      75,
+      81,
+      102
+     ],
+     "text": "高　压",
+     "fill": "ink:i22_75",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -35575,23 +35474,6 @@
      "bg": "#d8c8a0"
     },
     {
-     "op": "ctext",
-     "box": [
-      15,
-      3,
-      47,
-      13
-     ],
-     "text": "医生",
-     "fill": "ink:i15_3",
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.2
-     }
-    },
-    {
      "op": "capture",
      "name": "i2_12",
      "box": [
@@ -35636,6 +35518,23 @@
       "weight": 0.2
      },
      "tracking": 0.3
+    },
+    {
+     "op": "ctext",
+     "box": [
+      15,
+      3,
+      47,
+      13
+     ],
+     "text": "医生",
+     "fill": "ink:i15_3",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     }
     }
    ]
   },
@@ -36299,22 +36198,6 @@
      "bg": "#ffd2a4"
     },
     {
-     "op": "ctext",
-     "box": [
-      3,
-      99,
-      74,
-      123
-     ],
-     "text": "禁止入内",
-     "fill": "ink:i3_99",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
-    },
-    {
      "op": "capture",
      "name": "i3_124",
      "box": [
@@ -36790,6 +36673,22 @@
       "weight": 0.16
      },
      "line_gap": 0.0
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      99,
+      74,
+      123
+     ],
+     "text": "禁止入内",
+     "fill": "ink:i3_99",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
     }
    ]
   },
@@ -37140,23 +37039,6 @@
      "margin": 2
     },
     {
-     "op": "ctext",
-     "box": [
-      8,
-      58,
-      80,
-      84
-     ],
-     "text": "到海军去",
-     "fill": "ink:i8_58",
-     "hand": {
-      "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.2
-     }
-    },
-    {
      "op": "capture",
      "name": "i34_84",
      "box": [
@@ -37181,22 +37063,6 @@
      "dilate": 2,
      "grain": 0.4,
      "margin": 2
-    },
-    {
-     "op": "ctext",
-     "box": [
-      34,
-      84,
-      88,
-      99
-     ],
-     "text": "操炮",
-     "fill": "ink:i34_84",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.24
-     }
     },
     {
      "op": "capture",
@@ -37239,6 +37105,39 @@
       "pen": "hbar",
       "contrast": 0.45,
       "weight": 0.18
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      58,
+      80,
+      84
+     ],
+     "text": "到海军去",
+     "fill": "ink:i8_58",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      34,
+      84,
+      88,
+      99
+     ],
+     "text": "操炮",
+     "fill": "ink:i34_84",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
      }
     }
    ]
