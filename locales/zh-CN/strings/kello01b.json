@@ -26,6 +26,78 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "kello01b.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ebcd17422fa8d79142e7907b391c098dbce47d00b293cf15180e9b00d9cbb139",
+  "target": "听着，我查出了阴谋集团的三名成员。他们正前往 SPADS 营地参加一次秘密会议，你也得去那儿！我的任务已经完成了……现在轮到你了。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4d9e98741a5eaa90778ccdcdeb441c2999518152c323df9beb11368d48eb8306",
+  "target": "搞什么……！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d0335d68f7fdbfeec4d9dcec755fd2523d030f1bcd7ad48abd6439d03681ead9",
+  "target": "掩护我！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5bb0d7331c7b02c432bb3ee2a0539d7f2e1349eca0a283521cb270820db93e18",
+  "target": "我找到了！这边！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager10:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "699c1aaf8385774f7f57d811d567a65c667de189a691bd69b23a898e71ef35a0",
+  "target": "他完蛋了！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager10:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8aefba24a334116b14f85eabfa66b4b106b63433530d7944d189ed1fa234a523",
+  "target": "干掉他！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager11:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5fcb401e51ac8893d198375fdb55d21706440576a00cb4f5cb8fcdb0bbef33e7",
+  "target": "把火箭筒拿出来！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager11:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f53d5bd9596ace094144175434ce1c6eb0a8f85bb0fcbb2889e25a800673b0f0",
+  "target": "把小木屋炸掉！",
+  "text_role": "dialogue"
+ },
  "kello01b.int:DialogueManager1:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -35,6 +107,87 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "662db9bb8733c60e4cc93f8c27c2a6809acdb8cd31087cdaaaacb03c577733ac",
+  "target": "这张脸不是我的……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "808e2723d6469564f6c4d550864dc93080172ad708380d6833343e1e91445e62",
+  "target": "嘿！你听得到吗？",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "972685f4f233af7b8b90542eb48914eb7c29bad34a2e181ac586cf981dae1127",
+  "target": "他要醒了！加大舒芬太明的剂量。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "626a2a47ee53b428fdee04c4b69ae20aeb1bdf67393c42561daa957f762dfec4",
+  "target": "继续……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.13": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d49000fd32b6ad0a7706ee4749b2ce62d8536548e50e8aab785c3a731842989",
+  "target": "要开始文身了吗？",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.14": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "546e076d0a750f60e9525a5d294715e59379074293b2c3a740d6f2c8543b0445",
+  "target": "感觉怎么样，孩子？",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.15": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bcd7471abbef4a777329298c2aa18a05620093e5d782c84e45d920eed883e8c4",
+  "target": "这位是史蒂夫·罗兰的遗孀，你冒用的就是他的身份。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7589768134de0995756a8d76b7c71d7c185158e8f0aa5c01e6ab833013d70a73",
+  "target": "我要让他们全都付出代价，听到没有？包括一号。我还要找出是哪个混蛋下令刺杀我的朋友谢里丹……以及原因。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.17": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a704f2cbc8ec3a880f07c0297ec196c712114aa146e379f48093a53f9bb6a72e",
+  "target": "他们也可能会发现你背叛了他们，金。",
+  "text_role": "dialogue"
+ },
  "kello01b.int:DialogueManager1:Speakers#0/Sentences.2": {
   "disposition": "translated",
   "reason": "",
@@ -42,6 +195,141 @@
   "review_source_sha256": null,
   "source_sha256": "942009d6789b0fcf1276dd1a1d4a3dcf00350dfcd322d1f6fc1334e27f823a6e",
   "target": "我是谁？",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af824066e922c24a80355b0407b14e20d8b573426d26bf76f7892952e4fbf2fd",
+  "target": "外科医生的手艺很出色。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "03b841388ad03233aed13bb72d8c393ecc6b5ae8b9ffde0f7fa5c03ae31e0338",
+  "target": "来，看看……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "839ed03a7eb879d9901da5a67dfbee63604dd5ed8a155a6e7d9eaf96e84c93e6",
+  "target": "他要醒了……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "40cb30628a4de7c2cdef8ef2724ff039c8e36cd12c0d407389c4f361382c94ad",
+  "target": "史蒂夫是十三号，我是十七号。阴谋集团的首领们让猫鼬杀了我丈夫，但史蒂夫在临死前硬撑着回到了这里……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5b4bf86e8e13df23d4af9cd9e706da6750a400dad41101463a1e276a3e2d4743",
+  "target": "总有一天，我会知道是谁背叛了他……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d6b064a97c6ede56226aa91dc1987f90a1c2e1f88c4fa2fe4602826b8fedc245",
+  "target": "等他们看到史蒂夫的鬼魂，就会露出马脚。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bcfd79fe02016fa15e1007863f058f8561912229c61cce46799cef32cadd9ed8",
+  "target": "我在这里藏了一把武器，以防万一。",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "12f15c374d7d4eed717871a3b118f0a0db80fc0a50624e0499fbbeb9970fcbbc",
+  "target": "别动！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea1900fddd94c462a74ef2f89ca21dda6f09ff05bd1f805420ec07ea2f643c1c",
+  "target": "天哪！你还活着？",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e6446317f506329a8d38d2fc2ec53ef2be22a554877457c715f566b6b2ab821b",
+  "target": "金……照片上的那个女人……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ccda81405db3ab625ca485bf60e2d2a528416d975f8d11a5c08b984e5ce599ed",
+  "target": "带金从小木屋后面出去，我们会把直升机降落在附近！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "62b93d6dc4897fc390e4e22cdaab0ca30f4c6cb5db73aca765ec41654bb3929a",
+  "target": "金在那儿！我去接她出来。等等……她在干什么？该死，她跑了！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6d865cd5cdd44e845d5549d66617ed6670364e0a3ab659bfa5b4acec90cf27d0",
+  "target": "快！我们马上撤离！我就知道不该相信她……",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f4f6fb98bd395feefbfc4d59314ba3718e3adb3aa67b1f02a6f5c177422dac0a",
+  "target": "我们抓住他了！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "047a86eb83e3fb823b6996c92a2bbb5708485e5fb15bea2e1e96a09efd8c34a4",
+  "target": "我们得包围他！",
   "text_role": "dialogue"
  },
  "kello01b.int:DialogueManager7:Speakers#0/Sentences.0": {
@@ -61,5 +349,140 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager7:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1714284b4403f4c922b1c0c1545ed67486891c6f00d820335bd5b8711ff0efdd",
+  "target": "小心！雪崩！不！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager8:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8204e0441b09ffa87e9bc21f1c3640b548652d4009aec2a75341a2a9820ac9fd",
+  "target": "上啊，伙计们！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:DialogueManager9:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc61242c6f2a86983a7e2adde3915f30a9fefa3f14e6ba2dc7dd8d1bce5e4c65",
+  "target": "绝不留情！",
+  "text_role": "dialogue"
+ },
+ "kello01b.int:Kello0:MessageMissionSuccess#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "58008dcfb35869892827653b12f8e2a5103272d5fe507e9b4de35e3ca6989120",
+  "target": "你失去了知觉……",
+  "text_role": "other"
+ },
+ "kello01b.int:Kello0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9733cf01469494eaaad8de1bfc8fbe959a1e689ea7b7994f0744d2e5736dc49b",
+  "target": "掩护金撤离",
+  "text_role": "other"
+ },
+ "kello01b.int:Kello0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9115e63f145bdb744dd32dca247345a7ff28bb1b8bd3dcada9fe639dd53b39a8",
+  "target": "重新找到琼斯和卡林顿",
+  "text_role": "other"
+ },
+ "kello01b.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d8f9f948ec388b424acc7f2318135e7b3e22d02f19c12920de6b2530151a7e94",
+  "target": "kello01b",
+  "text_role": "other"
+ },
+ "kello01b.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d8f9f948ec388b424acc7f2318135e7b3e22d02f19c12920de6b2530151a7e94",
+  "target": "kello01b",
+  "text_role": "other"
+ },
+ "kello01b.int:MessageTrigger0:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f79d8c8dbfdcce793b65cdd60d6cb4dbc66443dec4e8d1bca60fbf2a25de762e",
+  "target": "END_wave1",
+  "text_role": "other"
+ },
+ "kello01b.int:MessageTrigger1:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2d048c8c12e56f0db24e45bd9f8280dd343ae088a6d5c148690416d06c9974e2",
+  "target": "END_2droite",
+  "text_role": "other"
+ },
+ "kello01b.int:MessageTrigger2:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ff387bdf31161595fa94d60b3138a0d75fd8f5115a29daddd2852cb54ce785b4",
+  "target": "END_fond",
+  "text_role": "other"
+ },
+ "kello01b.int:MessageTrigger3:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d6204d057ad95b53ac1a9b94bc3bd869bca2767a92e7dacd055b131ecd3cdb2",
+  "target": "END_helico",
+  "text_role": "other"
+ },
+ "kello01b.int:XIIIDocumentPick0:Information#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e96f918b9783d85ddd9efc576ac233ab379b6e81616c98260133ef93918e8e44",
+  "target": "关于十七号的一些情报",
+  "text_role": "other"
+ },
+ "kello01b.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3c48aa2bdf769fd342f85fb0367fc3d6a3c403b5e590c5893aa39ac93290e8bb",
+  "target": "开始",
+  "text_role": "other"
+ },
+ "kello01b.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "02e9c7d3025770b8af99831a288d3efc321433e982abe8da2e724bcad4ba46fe",
+  "target": "小木屋存档",
+  "text_role": "other"
  }
 }

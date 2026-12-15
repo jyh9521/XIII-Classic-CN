@@ -1,4 +1,76 @@
 {
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8741413eb896bb45dd9173df7c6e69a96a93ea24f2af16189f723ef07a4bfe9d",
+  "target": "先生们，过来集合。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4c8ec0035bdfcb4b95f1a83f21b139a1c81ce8a1f28b04654275e049b19f723f",
+  "target": "这里是十一号，听得到吗？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "680b6f90b2699920e4b3c07201b012eb18aef68819bab4427a5b0998f8f0771e",
+  "target": "很好！五号？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a6e8040c1da88620dad00c3bc1853490c8d251edd64fda26ed9cd3e5b01230a1",
+  "target": "十一号？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "381b0accd7da524f038276c162429e0b44a337aaa5217af9e8e4556098732dd2",
+  "target": "好极了……十三号呢？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.13": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "86ba04ff692c7a6c8b5474bb5dd13c0db6f7d1cf1e8a9df77a323c61bd9363eb",
+  "target": "很好。至于十七号，不用再找了。我这里有样东西，她一定会来拿的。会议结束，先生们！晚安！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.14": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d3c6bedf27d693c2ae52b3a8ea007c16ed2c1e1a9aa9fabe7f028b40534c03f",
+  "target": "明天我会拿到大业支持者的名单，九号会在广场酒店交给我。完毕。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.15": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "064337230bd6cb9634e5e9e9509624c868d218ebe4768b8b872877d0b92df5a5",
+  "target": "很荣幸见到您，麦考尔上校。",
+  "text_role": "dialogue"
+ },
  "Spads02a.int:DialogueManager0:Speakers#0/Sentences.16": {
   "disposition": "translated",
   "reason": "",
@@ -8,6 +80,60 @@
   "target": "哈！哈！哈！",
   "text_role": "dialogue"
  },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "431b6f5e78a4ae53cabadf0b117f879de2bdd89f9ad38c45b909526c3b90b5c4",
+  "target": "军火今晚运到。我的人渴望为大业效力。完毕。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3b451191b11421a96d999784acfa34aaa870c8f89f0599254b72bab3828a585b",
+  "target": "我手上有他的军方档案。为了阻挠 FBI 的调查，我把它从五角大楼拿走了。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b14c6cefc50d7147256abe489df24ef683a8b1602b303a61273e2ad86a5eab1",
+  "target": "我送您出去。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cc1ff2177f63fe93be1bf8f31429306ad27cf519fb840b386603f5e54a94c3bf",
+  "target": "您真有眼光，将军……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "419d66f09eb8cb629636abfc2a5e80ca8e8e51a3104f3246d7f1ec4c8de8c0be",
+  "target": "晚上好，一号。加尔布雷恩总统仍然以为这是一场模拟战争状态，刚刚授权 SPADS 在演习期间监管军队。完毕。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f9ce42a16acc723a16d3b6bbad5fd29c9002677203b6fdaaf7ece084ac531631",
+  "target": "他比他的手下还要心急。对吧，上校？",
+  "text_role": "dialogue"
+ },
  "Spads02a.int:DialogueManager0:Speakers#0/Sentences.8": {
   "disposition": "translated",
   "reason": "",
@@ -15,6 +141,150 @@
   "review_source_sha256": null,
   "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
   "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c01f22c15082937018f42291d484c65bedd073928ff61be6b550f5719b91373c",
+  "target": "确认！请讲，三号！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager10:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "de9d64c02096594a69c61df6d85cb4295fe0dd4bd182708111e76099006cd6ef",
+  "target": "闭嘴，道格！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager10:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7b87c23bf23d0f591c7e508dd16c3ce159fb213072b84914f38a0fb9bb31c598",
+  "target": "天哪……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7ac7f20041981015b1e45c7d410e1f37c5b040c7f532098122f37a4354becb74",
+  "target": "他的名字就在我嘴边！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07acc0cc4740e47caed9d2c3ce763eee2775b74e113f6d2e088f35e4464a2cab",
+  "target": "不，是他的对手！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "209ab216f34cff2dc39cd6b94c6663f146d1bf2dcb75577c95421d90a44e26a4",
+  "target": "该死！我会想起来的……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "55c78431d125775159860657bfe6f59ab26da98a298261c02110213327a2ee45",
+  "target": "我记得是卡林顿将军招他进来的，那是我最后听到的消息。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea304a67f5ace6e6df38d79005a8282dbd1db00284e9d223cef4788f2eb371b5",
+  "target": "想起来了。弗莱！他叫杰森·弗莱！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e9eba64ed7b996d57313cee640ef3960e880e0bf37ad0fed02e2158b505f712",
+  "target": "史蒂夫·罗兰？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "69f21cd5ccd0d4e0e4f12f41d44654e75f3b306f1c0561a1780fe4e4b7aeb827",
+  "target": "哦，我想起来了！他们俩总是在较劲。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a499bb8c50ea3d5d483e15e938e56f51e00be9bf361e14dbc04152fa3749a2f2",
+  "target": "他后来怎么样了？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "76f792da858b2328eb8c09cd358564d9a9ece24fd6cb279188ac9d0399ec3a0a",
+  "target": "嘿，弗莱！今晚我休假出去，别在我不在的时候让我丢脸。别以为你赢了昨天的演习，在这儿就成英雄了！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bd1cbc28d44000399e050a46ecb82225c736b0a1ca5056ca6224395e7df52533",
+  "target": "据说麦考尔用的还是他在“沙漠风暴”时那顶帐篷，这样你大概知道它长什么样了。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "054639cb6efee5b754ed5f6ab1c5aa1f383dd33950cd9f8545b7067e0a4def3c",
+  "target": "把窃听器放在对讲机后面！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager3:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0da23b795fa30ad8fc70a911ae755abf92625e2c8a5faad1b1a9b660e4dd52ff",
+  "target": "我全都录下来了。现在找到罗兰的档案，你就能把这事彻底揭穿！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0231023e788cbdb3a0250bd0227e1337fd150474221fd632ea81595c35169dc",
+  "target": "我不知道麦考尔打算把那批武器运到哪儿去，但我们要把它炸掉！",
   "text_role": "dialogue"
  },
  "Spads02a.int:DialogueManager4:Speakers#0/Sentences.0": {
@@ -42,6 +312,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7a9f373431085ee6550362ae3cd076c2ba452b8455bb3bfd9186384d9a49482b",
+  "target": "你是新来的吧？",
   "text_role": "dialogue"
  },
  "Spads02a.int:DialogueManager4:Speakers#0/Sentences.4": {
@@ -80,6 +359,168 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "Spads02a.int:DialogueManager4:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9d641f8042a71917fffd6b1adc784610bc5c01d338cc7687fe815329306e5884",
+  "target": "昨天刚到……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a568de8ae4bdcd0c96a1cc21e712fdfaecf05b32755f777d0cc4576001632a9f",
+  "target": "这儿没人看得见我们……来一根吗？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0202967f58a02354b1a9926dcf1fb32e86f656af1cbdb075921332cba1dab7cb",
+  "target": "给演习省着点肺？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4231f2f78ffb95af78757a0f0d755ef1d7a439da5459da67854bbc11a4344198",
+  "target": "只是模拟而已，你知道的…… ",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ddb19c6950a009c31789b41aa8583371e1792f15a9934c686d5ee4775eabd864",
+  "target": "不了，谢谢。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "59f4c170a31ea6579976c1f01dfa606d580d89cc2cc9a0f4f773ddc2342e0a25",
+  "target": "是啊，我等不及要开始行动了！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager5:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "05ee8d8afe60baae3de51588a4c4ab1671e476a332918dea30d5ae41723f3307",
+  "target": "我有种感觉，事情没我们想的那么简单！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "81604e3c9be90465402e82575c020502475f51ea2613c1f6217c6b62295367c4",
+  "target": "啦啦啦！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager7:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0803abdb4c24c703a8af7ee8de3812542fb227c8e71c3b8d971e9e5a31fc248a",
+  "target": "别在机库附近抽烟！你疯了吗？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager7:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "507ff7e377efb8b55b1a315ecd83a1cc887c39f6bfae2f7d79c2e1a589ae3489",
+  "target": "妈的，那是我最后一根了……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager8:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8b515630922c4d6e9f0ee99f8270535d72657353f5ecc1030735bf0df92af228",
+  "target": "呃……辣椒吃太多了！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager8:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "77b104aed0475f92fc9e16ca1c442a51f30e102e54dc9402f8f8bbfac98b6085",
+  "target": "你的。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager8:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d97c9fe357de447427d2d208f7926c542b1428a0c372cf77b9a9c106c7b9b31b",
+  "target": "你睡哪个帐篷来着？",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager8:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "850b2fd6aa81dddb31d9ef9d37050c06356db40f0a1bcc67fc1107347b6ff65a",
+  "target": "我要宰了那个厨子。",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager9:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "efc14e10e9f1235387a1a1c6f44220bcc8dec26c8713b95ad9308cd33c46def2",
+  "target": "史蒂夫·罗兰……那个被我冒用身份的人……",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "238402b85aee680f8c43dac5ceae6851e04ec6c4e10371b70c63c1125a669c6f",
+  "target": "spads02a",
+  "text_role": "other"
+ },
+ "Spads02a.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "238402b85aee680f8c43dac5ceae6851e04ec6c4e10371b70c63c1125a669c6f",
+  "target": "spads02a",
+  "text_role": "other"
+ },
+ "Spads02a.int:MessageTrigger0:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c3e021f4c05040e0c2dab5daa5723dd50a5921a87bc1993e37d1da311f99aebe",
+  "target": "记得把尸体藏起来",
+  "text_role": "other"
+ },
  "Spads02a.int:Spads02a0:MessageGameOver#0/.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -98,6 +539,69 @@
   "target": "",
   "text_role": "other"
  },
+ "Spads02a.int:Spads02a0:MessageGameOver#0/.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f85481b7d26a44c5ae16a1235cb670536af9f73cc628da76be7daa8a43bb705",
+  "target": "警报已拉响：秘密会议取消了",
+  "text_role": "other"
+ },
+ "Spads02a.int:Spads02a0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7d7c1a87ec0413b6f41b04ce9e0d2ae2b0c30ee14167b926c6b43682b63c2618",
+  "target": "把窃听麦克风藏进麦考尔上校的帐篷",
+  "text_role": "other"
+ },
+ "Spads02a.int:Spads02a0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "debc13b8a042ea50bef9a58b86cfdb12f4f39d92e1ea3d0da551487551ff1845",
+  "target": "找到史蒂夫·罗兰的军方档案，并炸掉弹药库",
+  "text_role": "other"
+ },
+ "Spads02a.int:Spads02a0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f77890b1b12b7be97ae2404413c7e024376edd0243fff3667e365003fbfcd9e",
+  "target": "悄悄解决米色帐篷周围的 SPADS",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIIDocumentPick0:Information#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "411b2a52349b7e547e276c1d137c68e9463f857ee35b96ba227b4dc698dfa7f4",
+  "target": "五角大楼档案",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIIDocumentPick0:InvItemName#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "411b2a52349b7e547e276c1d137c68e9463f857ee35b96ba227b4dc698dfa7f4",
+  "target": "五角大楼档案",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIIDocumentPick0:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "411b2a52349b7e547e276c1d137c68e9463f857ee35b96ba227b4dc698dfa7f4",
+  "target": "五角大楼档案",
+  "text_role": "other"
+ },
  "Spads02a.int:XIIISaveGameTrigger2:SaveDescription#0": {
   "disposition": "keep_source",
   "reason": "same in Chinese (name, number or code)",
@@ -114,6 +618,15 @@
   "review_source_sha256": null,
   "source_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
   "target": "2",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIISaveGameTrigger4:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f2512920bd19698e9ae2d3e1ce1908aeebc76d1f3c2d9d728dbc2981440336c5",
+  "target": "SPADS 营地 1",
   "text_role": "other"
  }
 }

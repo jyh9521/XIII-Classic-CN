@@ -1,4 +1,58 @@
 {
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ed6237248f68db5f15c6356991ece881c8f5f96c7f8259f0b32226a143d31bc",
+  "target": "守住机库入口！我去总部问问出了什么事……",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2d873b48728c5ef32fb541440b443c983f4f30e874599759207464ca1e9e81d",
+  "target": "不行，我联系不上营地。这里什么都不好使！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e4192feeeb545f8e2ad894939c090bb9c8d57df4a6299bd65799a9ef1a554f8a",
+  "target": "我想听你意见的时候自然会问你，中士。继续干活！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "50a146f3ee99fb07ee0f496901b280b32fc393868f2e5fbc913a6176d7d64b99",
+  "target": "还是没有麦考尔上校的消息吗？",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f6bde217fcbe1be2e7ac739eaa5ff48765318a9d072196500b902d7df836ba12",
+  "target": "也许是营地那边出了问题，上尉。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "781fa84596979582018761d38919bab1e30c0af2f904ced82b6a3ddbd6db14ff",
+  "target": "是，长官。",
+  "text_role": "dialogue"
+ },
  "usa02.int:DialogueManager1:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -35,6 +89,51 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "usa02.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bbfd7e49f87ef9b815bb9fb5ac51f731bc34cf3538ccbce69317b1a5fd66922e",
+  "target": "刚才那是什么鬼？",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "285ebffffef2705ac6c748206a6ba16c631ae6a1f8cbb34329459ba0e2256537",
+  "target": "这里的箱子到底是谁负责的？",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e69d80b12b61a6571861e4398140c65377ca3e6b728623a0f9c9b1f5e0531401",
+  "target": "我们得把这里清理干净。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d03a5c318f4bbd83b353e782aac40f15140b5fcb15c0c03ed76c917d7fb4dcc9",
+  "target": "我的老天！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager1:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "56642fba3372ed292747369ba4bbd876145a4efb6882b893647947ae997a5e9b",
+  "target": "我要吐了……",
+  "text_role": "dialogue"
+ },
  "usa02.int:DialogueManager2:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -60,6 +159,51 @@
   "review_source_sha256": null,
   "source_sha256": "8fd34584d0f946e9e43decfaf867a6352eedda7779fb94cec20b8cbd77929922",
   "target": "啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "38b5d2a4b350e7b0bd65ba114595c4a89b960c6e7cfe27b17a46e0cdb3818249",
+  "target": "阿尔法呼叫欧米伽！我们需要支援，这边一团糟！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3fbcd5ff641e991d77fd8cd00edb33507d8454f1388f2440baa6ed12de2e7601",
+  "target": "收到，阿尔法。支援正在路上。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d98003eb67deedd73e0b5095c6b9d61895be56f853e209cfdee81d1fc396630",
+  "target": "史蒂夫·罗兰！放下武器，举起双手慢慢走过来！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fe9a37eeba61ecefd85f85532f78eb1d3e5406f81004d96fa087987dd2dd7f44",
+  "target": "卡林顿将军说你有份礼物要给我。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8992e9e733d0cd36703a44bdac994c35c19a74d64bcb48db7bc434ca0dffdb92",
+  "target": "把罗兰的档案给他，孩子。",
   "text_role": "dialogue"
  },
  "usa02.int:DialogueManager5:Speakers#0/Sentences.0": {
@@ -98,6 +242,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "usa02.int:DialogueManager5:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dbffaae41ba9b3a4c8b65af1f1f4d209fdedbe6ef93ff0b0538179419a3c1941",
+  "target": "麦考尔已经 24 小时没发无线电了，我还听说出于安全考虑，营地要搬迁。",
+  "text_role": "dialogue"
+ },
  "usa02.int:DialogueManager5:Speakers#0/Sentences.4": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -125,6 +278,87 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "usa02.int:DialogueManager5:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea31172dbd53c97fad0e0dd8f9074ab78adff2bf48dbb21e72de5216f0ff68ad",
+  "target": "上尉为什么这么紧张？",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager5:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "302f92e32c3d850ca6dd7108e77b222b3b816f021a305a66994d4e4efdef3c00",
+  "target": "你自己才是！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager5:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c824533294cdc0a5738729d70decfc0cf1ac0eb23ec9b76e9a11e52aaefca020",
+  "target": "跟你的装备说再见吧。要是我们得搬迁，你就别想收拾东西了。我只希望我们还待在南方。可要是五角大楼慌了神？我们多半会被塞进某个地下基地！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cf819b6a8acc4e58b41b2342395cd774a28dcc6cfabdebf5af13534ac5b3005a",
+  "target": "这样应该能让他们保持无线电静默。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "730589a76c5bc10f3282ff81b0c62a4e766e6bf35d6e8b9dc54e4027f2ff6a55",
+  "target": "找掩护，伙计们！一架直升机要扫射 33 号码头。重复，找掩护！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager9:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d98003eb67deedd73e0b5095c6b9d61895be56f853e209cfdee81d1fc396630",
+  "target": "史蒂夫·罗兰！放下武器，举起双手慢慢走过来！",
+  "text_role": "dialogue"
+ },
+ "usa02.int:DialogueManager9:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fe9a37eeba61ecefd85f85532f78eb1d3e5406f81004d96fa087987dd2dd7f44",
+  "target": "卡林顿将军说你有份礼物要给我。",
+  "text_role": "dialogue"
+ },
+ "usa02.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2a80a472fe4394896ab2d50f997866b4750fc7f0a8f5bfbc222c6d2a9f710d0",
+  "target": "usa02",
+  "text_role": "other"
+ },
+ "usa02.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2a80a472fe4394896ab2d50f997866b4750fc7f0a8f5bfbc222c6d2a9f710d0",
+  "target": "usa02",
+  "text_role": "other"
+ },
  "usa02.int:UnLockerPick0:PickupMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -150,6 +384,33 @@
   "review_source_sha256": null,
   "source_sha256": "6c573ab6a8231579ba9652c2b6dac194cfdef8fab24970bfad8942ed58e1bed5",
   "target": "你杀死了无辜的人",
+  "text_role": "other"
+ },
+ "usa02.int:Usa0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea5df9874cbb93b58e497c7319148c08dd18e0fd4eac8bc0f12a7dce01f173f6",
+  "target": "在 33 号码头找到卡林顿",
+  "text_role": "other"
+ },
+ "usa02.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b124e30084366ed9c38295cb696bba5ecf100192efc30af46367826642b3cb50",
+  "target": "直升机",
+  "text_role": "other"
+ },
+ "usa02.int:XIIISaveGameTrigger4:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "19e17961fd4d0963c9baa42189b2b98122020f85736d6b7453846d1d7bd9e6f6",
+  "target": "地图开始",
   "text_role": "other"
  }
 }

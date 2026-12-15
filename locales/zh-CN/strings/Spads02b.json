@@ -1,4 +1,418 @@
 {
+ "Spads02b.int:CWndSFXTrigger15:OverLayMessage0#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7159935debdb9019fe4abf9fe8ab0240b0765dffb4146c958a44bf0ef957118a",
+  "target": "十一号",
+  "text_role": "other"
+ },
+ "Spads02b.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cdab227bc67fd5b50d28aba3c5c82a7ae4cd836031b0553b0085aef70dcb0137",
+  "target": "过来！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager10:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "40de08d1d1cdc9fc9b0262840772223659f47c69affb2921a7f1951970e6992c",
+  "target": "基地有人入侵！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager10:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1d53a39d32928d299f4544b404e3ac81b599ade7369391dcf56b0c37d9b8f849",
+  "target": "看，那是史蒂夫·罗兰！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager10:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5c923bbc7787739b676ddcc8bfa99b79960d97dc70029d0a9340a0859cc2f183",
+  "target": "快去告诉麦考尔！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager10:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7d74a9fbbcf1872ef3206b09f5db05166a801ca3995bf608be6f2580982148a9",
+  "target": "弹药库爆炸了！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6703dfd32f36b248b67d1de4944f4514f30ca747ca1b7162bebde1b61cbab214",
+  "target": "该死的混蛋，他要为此付出代价。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07b5d2440d9006a3b19c8999efaf1b271f3391ddf67396aed62b15be6da4b5aa",
+  "target": "我要毁了他……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5bf6d34e29f2fbc26b17c3d90ded1b41aec9e92b2d3344a5960a6ce679f205d",
+  "target": "哈哈哈！你以为呢？以为会很容易？",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af30d1da206b22f5b1e7b5d17d1c61bc6d6012d82d76d6ca4d41510dc33d2e1a",
+  "target": "放弃吧！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aa522d4ebf003c9d2037ab69fea49e1a0d2d475852f4b789c10338b1f154c9ca",
+  "target": "XIII！听得到吗？",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "17fb6ecc90657f0d69237973ee8a996e435d240b16e31a88ced0710b2452131a",
+  "target": "一号低估了你的本事，他想让你重新加入组织。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2867aa2606bc57265c2fd62a33bf79e811037896f6e3e1813ffae4de025a6750",
+  "target": "放下武器，伙计！我们谈谈。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f10ac0250b915c2572f15348131fc2e579a122646827720cf40e4a61ddd6614b",
+  "target": "我从没投票赞成处决你，听到没有？那是斯坦德威尔的主意！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4526f05650cf48da4250163233669e9d05adc27ba736a80e5d4e3527d8e113f2",
+  "target": "你会得到你那一份的，十三号……我保证。来吧，放下武器！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "093c8705d00dd6e989a89afc822f5c5dead92c461ac27404ba4d0afd660e0853",
+  "target": "罗兰！ ",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3147d4f3aafa06a1e8d4c5e2d57d7b88ebd77f27313c4cbfb222ce494eda91e8",
+  "target": "我的腿……你赢了！我投降……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager11:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d6a1f8f8bb14a08de16fa185255b14cf14e595a31b7762678d6d886f4ea83139",
+  "target": "啊啊！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager13:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4c4f9de611f637cb895e7f5c0783ddde48192f91b7af2f292ea6866ca011873c",
+  "target": "到底怎么回事？",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager13:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b42eac42869e5ff389bd232ce269d199bed7eabd029553d9628ac90f0ec6298",
+  "target": "我跟他说过别在机库附近抽烟……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager13:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0f224b851cf7d1fbbb278655b3c424e9479bde61ec00bbc9e92b20e964034518",
+  "target": "小心，可能还会再炸！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7f1fbaa15cf30f459218713167bab938b6be530456c59af922746b647d5196d6",
+  "target": "史蒂夫·罗兰早就死了，我也不信有鬼，鲍尔中士。继续干活！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ce2cdd1d5a85b4e66d1e1c1104e5fbbadca4688f38c2ed04c619e2d004900b04",
+  "target": "我发誓，上校。我发誓我看到他了！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1c5eba55efba759a997cf6b7cc905ce613e33332241fd1e33664d6a54e23d630",
+  "target": "是，长官，上校！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a9287f8d14929eff4caf38fea801cce91ddbfaa4b261fc2fb6e3c4eb8067c78f",
+  "target": "干得好。现在回船上去！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "96da16eb6d25282777e7bb2f5d774772018b4b5212805eaf68418764acb1b7cc",
+  "target": "坏消息，SPADS 发现了那条船，另找出路！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "00ec5145787b0290e3763c954482f42666cf34ac93bebb243b9615ab5819b427",
+  "target": "有艘潜艇准备出发了。找到基地入口，那是你唯一的出路！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8621e24ecdf5d166c4faaad3bd3b094a215eba6f1956c7ce720fc65f4fee1c60",
+  "target": "该死的混蛋，他要为此付出代价。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07b5d2440d9006a3b19c8999efaf1b271f3391ddf67396aed62b15be6da4b5aa",
+  "target": "我要毁了他……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5bf6d34e29f2fbc26b17c3d90ded1b41aec9e92b2d3344a5960a6ce679f205d",
+  "target": "哈哈哈！你以为呢？以为会很容易？",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af30d1da206b22f5b1e7b5d17d1c61bc6d6012d82d76d6ca4d41510dc33d2e1a",
+  "target": "放弃吧！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aa522d4ebf003c9d2037ab69fea49e1a0d2d475852f4b789c10338b1f154c9ca",
+  "target": "XIII！听得到吗？",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "17fb6ecc90657f0d69237973ee8a996e435d240b16e31a88ced0710b2452131a",
+  "target": "一号低估了你的本事，他想让你重新加入组织。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2867aa2606bc57265c2fd62a33bf79e811037896f6e3e1813ffae4de025a6750",
+  "target": "放下武器，伙计！我们谈谈。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f10ac0250b915c2572f15348131fc2e579a122646827720cf40e4a61ddd6614b",
+  "target": "我从没投票赞成处决你，听到没有？那是斯坦德威尔的主意！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4526f05650cf48da4250163233669e9d05adc27ba736a80e5d4e3527d8e113f2",
+  "target": "你会得到你那一份的，十三号……我保证。来吧，放下武器！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "093c8705d00dd6e989a89afc822f5c5dead92c461ac27404ba4d0afd660e0853",
+  "target": "罗兰！ ",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3147d4f3aafa06a1e8d4c5e2d57d7b88ebd77f27313c4cbfb222ce494eda91e8",
+  "target": "我的腿……你赢了！我投降……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager3:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d6a1f8f8bb14a08de16fa185255b14cf14e595a31b7762678d6d886f4ea83139",
+  "target": "啊啊！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6703dfd32f36b248b67d1de4944f4514f30ca747ca1b7162bebde1b61cbab214",
+  "target": "该死的混蛋，他要为此付出代价。",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07b5d2440d9006a3b19c8999efaf1b271f3391ddf67396aed62b15be6da4b5aa",
+  "target": "我要毁了他……",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a9287f8d14929eff4caf38fea801cce91ddbfaa4b261fc2fb6e3c4eb8067c78f",
+  "target": "干得好。现在回船上去！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "96da16eb6d25282777e7bb2f5d774772018b4b5212805eaf68418764acb1b7cc",
+  "target": "坏消息，SPADS 发现了那条船，另找出路！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "00ec5145787b0290e3763c954482f42666cf34ac93bebb243b9615ab5819b427",
+  "target": "有艘潜艇准备出发了。找到基地入口，那是你唯一的出路！",
+  "text_role": "dialogue"
+ },
+ "Spads02b.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8e47d27274e5dd288a9570e5e0fcc99b2be3d7d2ce35beece5b59b2ad48a2289",
+  "target": "spads02b",
+  "text_role": "other"
+ },
+ "Spads02b.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8e47d27274e5dd288a9570e5e0fcc99b2be3d7d2ce35beece5b59b2ad48a2289",
+  "target": "spads02b",
+  "text_role": "other"
+ },
  "Spads02b.int:Spads02b0:KeyKeeperKeyName#0": {
   "disposition": "translated",
   "reason": "",
@@ -6,6 +420,24 @@
   "review_source_sha256": null,
   "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
   "target": "钥匙",
+  "text_role": "other"
+ },
+ "Spads02b.int:Spads02b0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "46a8370c545cb7f33a38777e6ed07a4351599bc574bcd43607946b8ea4f84e92",
+  "target": "逃离营地！",
+  "text_role": "other"
+ },
+ "Spads02b.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "db317ecf43705d940a338f889413ffa13fcd6a8b6d9e158df1b634a00feb42d0",
+  "target": "麦考尔",
   "text_role": "other"
  }
 }

@@ -1,4 +1,13 @@
 {
+ "SSH102b.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "72311a34316e9a22409a9531952d000d6ac8fe7b7354043d991a24975ffc85a5",
+  "target": "自毁程序进入最后阶段。",
+  "text_role": "dialogue"
+ },
  "SSH102b.int:DialogueManager0:Speakers#0/Sentences.1": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +15,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7ba303e79e9772e721371632dcc0b4f014e69800efb224379bb23728ac01b4c4",
+  "target": "自毁程序已启动。",
   "text_role": "dialogue"
  },
  "SSH102b.int:DialogueManager0:Speakers#0/Sentences.3": {
@@ -26,6 +44,159 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "SSH102b.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f44700bdef9be4db554246b12c02d1cf216b4fe4677c5c631f213bf7149f6cb",
+  "target": "自毁程序已取消。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3326cf7222c5bb2a26a155b031250876109633942de75361194da24aab7ede07",
+  "target": "再这样吓我，我就亲手干掉你。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2d5fb57b6dcbfa844d680ebfb77661e2a88750d8f66d71e51dcd18e1b290f202",
+  "target": "你这个了不起的混小子！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0110786eea634e4d9639d441ab5f551a4748b347813424386ed4487af46056e",
+  "target": "你没事吧，沃利？",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6db0f02d177410f4380a83747c4da7066daee649304abbd797798a7835f92e70",
+  "target": "那还用说！哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f1bb7faa92fd8aeaa6798ca67b051c96c7bf1e41d01c765e748dd6cb3f0fed1c",
+  "target": "真的结束了吗？",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6595f9f4e7fde460ec8dd836bfe4e4b23051d6e2fdd02b6bb277decb29c8ad21",
+  "target": "你好啊，十三号……还是该叫你杰森·弗莱？在他们给你刻墓碑之前，你最好先把这事搞清楚！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "caafb0ba91f2f18480caf22d3638a32590af513d37c3cc0c2e81ea588e16a8ac",
+  "target": "怎么了？迷路了？",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4d2d8f5b580ee46df0afe366142c9fc698b045fa6dcfdcf5358b1ce96f290b26",
+  "target": "你……你到底是谁？告诉我。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c094a2321405d67f08b9a2d7a38f0d9b04616b9497e7a5ea1fb406be298c2dec",
+  "target": "我真会想念那个老混蛋的。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e2a94eff80eefe224668d66722bfb838bb058d4da3769818d3f76d5ea9cd3d56",
+  "target": "你要是那么聪明，就来找我啊。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0084141e343df695614d8bdafe3325c3233149ca7027c418e15943c463b23c8",
+  "target": "别再耍花招了！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e4a6b170711f78f4064a6ca3be16247dab345b3be979a5f34cbbda790f645e55",
+  "target": "出来，你这个懦夫！ ",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7ad2d7a4b0d4b06ff4dfc2dbf01db9adab8c99252d768a1ced282f9b46742320",
+  "target": "说到底你还是个懦夫。哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9cef5641ca460407e5ff070807ec3aa0e6372c325564898fe01ce74949598d10",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "46800b7f37f611c30bce659451d1247e0be36710b87546229176078c033cc61a",
+  "target": "来啊，弗莱！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7c2a8aa419e64121403bb19b48204843d39e4a80692e8d3be71e54eb5d8ddd87",
+  "target": "一号送你的礼物！",
+  "text_role": "dialogue"
+ },
  "SSH102b.int:DialogueManager2:Speakers#0/Sentences.9": {
   "disposition": "translated",
   "reason": "",
@@ -35,6 +206,87 @@
   "target": "哈！哈！哈！",
   "text_role": "dialogue"
  },
+ "SSH102b.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd498aaa3371ad3fd68d75cb5907617bc24ebd87cb37754342a52480c47555eb",
+  "target": "谢天谢地，你还活着！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2d5fb57b6dcbfa844d680ebfb77661e2a88750d8f66d71e51dcd18e1b290f202",
+  "target": "你这个了不起的混小子！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager3:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0110786eea634e4d9639d441ab5f551a4748b347813424386ed4487af46056e",
+  "target": "你没事吧，沃利？",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6db0f02d177410f4380a83747c4da7066daee649304abbd797798a7835f92e70",
+  "target": "那还用说！哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager3:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f1bb7faa92fd8aeaa6798ca67b051c96c7bf1e41d01c765e748dd6cb3f0fed1c",
+  "target": "真的结束了吗？",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b5efbdb502ec4dbcba27ac8e8dd6606220a8ac1ad1fcbc559a633db5d646ef89",
+  "target": "这可不妙。",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b821346dfc331a8b7324e1e344a423445524564a883d6fbb246cdc2257410f3c",
+  "target": "快！我们马上撤离！",
+  "text_role": "dialogue"
+ },
+ "SSH102b.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3326cf7222c5bb2a26a155b031250876109633942de75361194da24aab7ede07",
+  "target": "再这样吓我，我就亲手干掉你。",
+  "text_role": "dialogue"
+ },
  "SSH102b.int:Explosif1:LockedMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -42,6 +294,141 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "SSH102b.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3c6e67d6b1e063e04c98da08c9ad43e653c9a891eb6d13a1079a7650ee14a346",
+  "target": "ssh102b",
+  "text_role": "other"
+ },
+ "SSH102b.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3c6e67d6b1e063e04c98da08c9ad43e653c9a891eb6d13a1079a7650ee14a346",
+  "target": "ssh102b",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger0:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9f45d2e72a5b12273010caff552c35ef51a582d5b69e91fdee16327b92f7b14f",
+  "target": "cc_1",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger1:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "55d521cbbbe0404f7cbda37be1ba3a7f7d6302c2337f3043acdf787b2d852f53",
+  "target": "cc_2",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger2:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "76dfdc03623f2e16b3e38b504f1869db6a1862c524895ff3b6ba58b64af178ff",
+  "target": "cc_3",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger3:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aac809b4a3afdf10a8aef66c278b92a5e2e69e8b8fdd5ea0f41a2dfd9577b178",
+  "target": "jones_fight",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger4:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "28e0ac047387bc4741b3329de64a0d3c92f1df8309d2bd68183adaab4096a694",
+  "target": "jones_fight3",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger5:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "de241ea98ff57c82a72d906936489218cc71ad29ac1fcb01debca68deba7d51c",
+  "target": "jones_fight4",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger6:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2a5712e5ac70f1f81a61405249be17433da0b16c612b64ca5769669b2bb47d0b",
+  "target": "jones_fight5",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger7:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "760fba0dd47fd02bfb34d4101ec445657a6970bf7e2f0f99f526655de167cb5a",
+  "target": "cc_30",
+  "text_role": "other"
+ },
+ "SSH102b.int:MessageTrigger8:TriggeredMsg#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e5e9b57845712976997e7c20b4fafb02a46e38b02396f020ee02ae8dd33f0031",
+  "target": "manette_pouet",
+  "text_role": "other"
+ },
+ "SSH102b.int:SSH102b0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2add04a9ba2bcbe13f3f7c19a4ed6292e13a07639407a963a5331f295986b192",
+  "target": "取消基地的自毁程序",
+  "text_role": "other"
+ },
+ "SSH102b.int:SSH102b0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c9451dd05de7014d30d04f0684e36e46ebda7800fc15841c091450a76e4aa672",
+  "target": "回到出口",
+  "text_role": "other"
+ },
+ "SSH102b.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c5e5402c5a6156aa53a9ac1bb930b0c0e211367be275de909d30cafdc3fb6076",
+  "target": "SSH102b - 程序已取消",
+  "text_role": "other"
+ },
+ "SSH102b.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47bdff5c599e5829fde2395be6a38c890ab8b3b29951eb6b1bf60e45526b1c4d",
+  "target": "SSH102b - 倒计时",
   "text_role": "other"
  },
  "SSH102b.int:explosif0:LockedMessage#0": {

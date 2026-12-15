@@ -108,20 +108,21 @@ def main():
                  'disposition': 'untranslated', 'review': 'draft', 'review_source_sha256': None, 'reason': ''}
             if not sp.text.strip():
                 e.update(target=sp.text, disposition='keep_source', reason='empty in the source')
-            elif sp.id in tracked and tracked[sp.id]['source_sha256'] == e['source_sha256']:
-                t = tracked[sp.id]
-                e.update({k: t[k] for k in ('target', 'disposition', 'review', 'review_source_sha256', 'reason', 'text_role')})
             elif sp.text in tm:
+                # The local translation memory is the working copy and wins.
                 tgt = tm[sp.text]
                 if tgt == sp.text:
                     e.update(target=tgt, disposition='keep_source', reason='same in Chinese (name, number or code)')
-                elif tgt == '':
+                elif not tgt.strip():
                     e.update(target='', disposition='intentional_empty', reason='no Chinese equivalent (article)')
                 else:
                     e.update(target=tgt, disposition='translated')
+            elif sp.id in tracked and tracked[sp.id]['source_sha256'] == e['source_sha256']:
+                t = tracked[sp.id]
+                e.update({k: t[k] for k in ('target', 'disposition', 'review', 'review_source_sha256', 'reason', 'text_role')})
             if e['target'] is None:
                 missing += 1
-            else:
+            elif e['disposition'] != 'intentional_empty':
                 quoted = '/' in sp.id or f.lines[sp.line][sp.start - 1:sp.start] == '"'
                 for pr in check(e, quoted):
                     problems.append(f'{sp.id}: {pr}')

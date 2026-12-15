@@ -17,6 +17,96 @@
   "target": "谁有钱住这种豪宅？",
   "text_role": "dialogue"
  },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a2c8bacf6d26c99878f2b24cdee3e13a8c27881797c652159f959c18f03b4f9b",
+  "target": "真荒唐……参议员到底能挣多少钱？",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b790388a57474f8a81b1a1a67ec87ded9626456b3aadb18d4632771d4a4678f7",
+  "target": "你觉得客人们会给我们剩点吗？",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8fa70f85a48550f4997f8823a76ec074d157b66724efd52395099cdc6a41fb0e",
+  "target": "威拉德参议员。",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "beea73b1ab4f3e065443bfdb3dedfab8fa6b8f719e5d104b46de852ec72a0f64",
+  "target": "你知道吗？他买下了欧洲一座修道院的废墟，一块石头一块石头地拆下来，再在这座悬崖上重新拼起来！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6ce642ae4bb65032d1d4061b94953b4bb1a8d05a1c5c78983ef5444ad13a1439",
+  "target": "付给我们的钱刚够让我们看看他的画，再吃点宴会的残羹剩饭！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "495f9b1ccdac3186efe72077e27eef74f52184b226f1bd2d00f7331a0db312e2",
+  "target": "听说来的客人比预计的少。相信我，要是他们把我在厨房看到的东西全吃了，今晚可有罪受了！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c8f858c119db9abf646c0713ae48068fb7c8e4f965cbaffcaf7a923dec11635a",
+  "target": "是，长官。",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "83c90983f40a5cccf63a80ed0497166657e2a265a0c937f53f03a4092d85d86b",
+  "target": "是！……当然，食物已经检查过了……没有，没什么异常。",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "53cbe054ee3386e3e3e4f842ea9e3d99edc9f184787da7c9d07f46e43b9b6b73",
+  "target": "费希尔！你在吗？",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd7685af5d5299fdeaee7e698474233da3f74bfc498b3100a8f0a7250fc96c78",
+  "target": "刘易斯，我是巴恩斯……这里没看到费希尔！我在这儿再待一会儿。通话结束。",
+  "text_role": "dialogue"
+ },
  "sanc02a.int:DialogueManager6:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -24,6 +114,42 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ddccda7872312843e780719d8e6f938c9ede0f70edec13bf53d52675add1ef35",
+  "target": "糟了！我忘带那该死的门卡了！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f5fd4bfed195ec4dd2fc51743cf4f92ec0d9308c38fa18a5d5b62beff3e45dce",
+  "target": "一号的安全不成问题，将军。只有我知道他的身份，匿名比一大队保镖都管用！指示很明确，行动继续进行！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c8a9bac3a7343ca4282d6d5f61949534d7719d9512deefbcda03c21d818042b6",
+  "target": "守在这个房间里！",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ae302fc0b5b2843f2b4d17f780718f593f2ce4123a79d7f4f79b0e8d06aec54d",
+  "target": "既然如此，我们最好去安抚一下客人们……嗯……别忘了你的长袍……",
   "text_role": "dialogue"
  },
  "sanc02a.int:DialogueManager7:Speakers#0/Sentences.3": {
@@ -44,6 +170,24 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ca897ed10983467a86785b5e9a38abe95150d945e20d6da5047e298ae428b4ba",
+  "target": "没错。五号想让我们提前尝尝等着我们的奢华生活……",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3eab2d25be039dc6a70271ef96b8a92cbd11cb936b407deb37b0cb8ad2db4d7e",
+  "target": "我还不知道。缺席的不止他一个！",
+  "text_role": "dialogue"
+ },
  "sanc02a.int:DialogueManager7:Speakers#0/Sentences.7": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -53,6 +197,60 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e580b71e50c452a216768512eb414ce42e3c6102ac8533246ba224860714375",
+  "target": "哼！好一场宴会。",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:DialogueManager7:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "572e539b403932080310d2ab991a24603fbc6b278e413581b143bf66b3e63c59",
+  "target": "我们怎么向客人们解释他的缺席？",
+  "text_role": "dialogue"
+ },
+ "sanc02a.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8830c9f6f02ecdb1652ff58e7dfa9f1d90961dbc1f62df94e3ecbd32b15dea26",
+  "target": "sanc02a",
+  "text_role": "other"
+ },
+ "sanc02a.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8830c9f6f02ecdb1652ff58e7dfa9f1d90961dbc1f62df94e3ecbd32b15dea26",
+  "target": "sanc02a",
+  "text_role": "other"
+ },
+ "sanc02a.int:MessageTrigger1:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "545ddea46453c2865d25d7676b2108348c8976ed2c5a74c983e35d31cb77531e",
+  "target": "这里可以放一件物品！",
+  "text_role": "other"
+ },
+ "sanc02a.int:MessageTrigger2:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "33c81dddf7c0181b6061bcbd2b050e2796e5de4368741606bd45b349d224b709",
+  "target": "成功了，你听到身后传来一声闷响！",
+  "text_role": "other"
+ },
  "sanc02a.int:Sanc02a0:MessageGameOver#0/.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -60,6 +258,51 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "sanc02a.int:Sanc02a0:MessageGameOver#0/.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b8c0c0a7ca4c3ce1adcdc0646610edca0d187d5276fe4a846d73480e68266c90",
+  "target": "一名守卫通知了一号，会议取消了",
+  "text_role": "other"
+ },
+ "sanc02a.int:Sanc02a0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a10492e46bd6257bc266c077e840a45d727fed6141f0536507ea234c74169aa5",
+  "target": "找到二十人集团的聚会地点",
+  "text_role": "other"
+ },
+ "sanc02a.int:Sanc02a0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3310bf7661648bc1cf81dc0bef00539455e36f9de0f875da8f15a0034126eb74",
+  "target": "不要引起集团成员的注意",
+  "text_role": "other"
+ },
+ "sanc02a.int:Sanc02a0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a71c4af94c858d51b1c552b21e956319994b27d36f323eeef5d1fe8a7dd82202",
+  "target": "入口现已锁上",
+  "text_role": "other"
+ },
+ "sanc02a.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b489fed9c12e234c2a66d7e472c062165fae77dcedc3f1ff21f34b1566db4ae",
+  "target": "圣所 02a",
   "text_role": "other"
  }
 }

@@ -1,4 +1,238 @@
 {
+ "Toits01.int:CineTrigger12:Message#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d57d7c0a5f7bf5384d376faabaeb8cbada2ce805c9c0519a7e4cd6ba264e9af8",
+  "target": "zeuuub",
+  "text_role": "other"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d64e840768a55be9248725264dedf239ac7c6706a0ab8e823eb2fd2c62820b56",
+  "target": "嘿！这边！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd00dd835a510108815b60ca707e487c872baa52ee694815843bb6ea5f7de203",
+  "target": "再见到我，你一点感觉都没有，是吧？",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c9125e1a151903c3a141ad8d029c1e005c28a7b6aa5ed83430c611d50e19a78b",
+  "target": "该你了！ ",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e989797e44443051387be3b695ca0a7b5ea2a7ef8f94718f7e709f52ed7886a3",
+  "target": "我在等一个线人的电话，他知道卡林顿被关在哪儿。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "877c7030c25ef5eeb18ba40cf8171c2b74047ddd60497063343eca364f24d3b2",
+  "target": "他们在射程之外！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.13": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "770481065ca08bff16d2f034a773abda49f21d33b1f902c997c0e048d175d578",
+  "target": "用瞄准镜。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.14": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "13ee84eeb64b2dad6ae86f2014e3906a0869c89b30f032ddeb001e28e57bc9dc",
+  "target": "从另一边下去，我掩护你！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.15": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "de8ae77616620ebdee77c2f25759fd43414cacf8460021ba10da0118ac52d90d",
+  "target": "安全了！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "28f89db9024efff14a75c7626470f7f23afdda48f49f7020980a0da9f3c3c687",
+  "target": "助跑一下！ ",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.17": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a771faa3b008954a8e53a61837c5ecf14eabd21be15d295b3084a85d6d1ba9",
+  "target": "现在的牛仔真是大不如前了……",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.18": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3173b5e1c9523b8645f60a1346c87153b124637b89034be6cd0eb0d6130a2537",
+  "target": "来！拿着这个！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.19": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b55fc3c35c5edd3108c29b8f1e09e081bbc8b5032db3568b32368ab2afacaf3f",
+  "target": "收到……你那边有什么消息？",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "368427558279e731baf886a1c31ea09c7512b836724e1be2a82f309907acba73",
+  "target": "真不敢相信，你真的失忆了。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.20": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2c12a2b4124ee10f134bcac35c4aaa9653be9bdfd47b7273e356f47e3c062b6",
+  "target": "那边，直升机！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.21": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aa555c73ccd7471b54949a3dafb7297e38b9d1910a05a5d0d1fbc39f822e8d47",
+  "target": "我们会用得上它",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.22": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f8c33c735449c25d1d2e8e3a0c58b8db7002d0e46ac10e514466915a7cf5a51f",
+  "target": "关掉安全系统，我没法靠近停机坪！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.23": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "80495816f7f221579a472ca05647122a046f90846f2531202061c7eb7e7a8c8c",
+  "target": "你是谁？",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.24": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6ebbce2f109c888f2cf0fa1938d056b38cf2eed9e14ba2b54200354bbae72b94",
+  "target": "别告诉我她要丢下我自己起飞！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cc55945cd33bb31975b04ae06779b2b5f81ed62f2e49e6a4ae203e19fd5670a6",
+  "target": "我是琼斯少校，卡林顿将军的副官。想起来了吗？",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b0fa47d0ab2cff1c810b3c99645b92f67bdc959299bf94e6818a462127bdc801",
+  "target": "卡林顿三天前失踪了，他当时正在对谢里丹总统遇刺案进行另一路调查。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "80397e5acfd02a491fc099339367517c221a98858216fe418570812fc416c128",
+  "target": "只有他能帮你摆脱这堆麻烦。 ",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "00f57aeea248496dad9f8c12d575f22d252604edd3cfbef030a2f56fde388e89",
+  "target": "这里不安全。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "954493935465834fe0d0d573fc611b45a31061cc0d906f7d3e285c6bffd7def2",
+  "target": "翻过墙去，走！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a14b17ebd4709ae3125b52bcd214375bf41142fd539116fb6e72e98e4ec2c34a",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager0:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e4013aeccb799bbd99649c61f9dd1214d4727462c41b7d626a54418dbe4751ed",
+  "target": "我先走！",
+  "text_role": "dialogue"
+ },
  "Toits01.int:DialogueManager10:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -53,6 +287,42 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "Toits01.int:DialogueManager10:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "48da3758f64b4c2b7c29be2cc767af08d680cdc7a3e2f799d41dc826bd617d69",
+  "target": "没空看风景了，快走！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "78311580057dfe2fdfd8648e5449251966a3bb0be76b7976f7ba771fc41aeac9",
+  "target": "在那边！和那个女人在一起。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3a8a2d3595493612b40583d2ba3c8cfeea99829793fd2a8f22520cf03b6ec654",
+  "target": "荣誉？你在说什么？这可不是西部片！再说了，旧西部的决斗全是扯淡。在酒馆外面拔枪对决赢下的架，还没有从背后放双管猎枪赢的多！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6198cdf832bb02ebfc335cbcde5a92d1628bbfcaa518b7460cc2f760813834f9",
+  "target": "那时候，多打几发子弹比靠一枪耍帅强多了！ ",
+  "text_role": "dialogue"
+ },
  "Toits01.int:DialogueManager2:Speakers#0/Sentences.2": {
   "disposition": "translated",
   "reason": "",
@@ -69,6 +339,15 @@
   "review_source_sha256": null,
   "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
   "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager2:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "17eeb07e96e13ee396ad57233162256fd64789a65d466dd6ce8f6e3872ba5036",
+  "target": "可不是嘛…… ",
   "text_role": "dialogue"
  },
  "Toits01.int:DialogueManager3:Speakers#0/Sentences.0": {
@@ -98,6 +377,42 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "Toits01.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e917c2a021deafbd7d8657daef8e828eedb62e136d6b55a2f5d181fb14ff384c",
+  "target": "天哪！在你后面！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "50bc133e05434024d244f91dc3ff09a510232dec0c06f22b73d599cace2e28b0",
+  "target": "干得好！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "45e68db8798db9cea9824efeaeb325098584deb6664f60f0e267917f8e13dd56",
+  "target": "小心！狙击手！ ",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
  "Toits01.int:DialogueManager4:Speakers#0/Sentences.3": {
   "disposition": "translated",
   "reason": "",
@@ -105,6 +420,24 @@
   "review_source_sha256": null,
   "source_sha256": "4907ee25d9f6991a18c21fdb1eeceb76f3ad3b480bda4eeaa647adffa5e1a3ae",
   "target": "快来！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea3d3ca22e3252427fee356c58c9854efe262572cd8ac72d6be454fdb72a214d",
+  "target": "现在！走！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager4:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ae816ce67ee29306f1fc0a0c55425af405c2028d153e6a3c0db402cc1ae24123",
+  "target": "该死！我早知道不该让你一个人上那条船。",
   "text_role": "dialogue"
  },
  "Toits01.int:DialogueManager5:Speakers#0/Sentences.0": {
@@ -116,6 +449,42 @@
   "target": "啊啊啊！",
   "text_role": "dialogue"
  },
+ "Toits01.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e5a33a5c35dc0d584682c7be997b909c39449bfa56f94c5681d81a1a9d0b92a0",
+  "target": "琼斯，听得到吗？我拿到情报了。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b2c8d011cc552eebb6566c965dad2f666a89618352963f221b3c74d68d92352",
+  "target": "卡林顿被斯坦德威尔将军逮捕了！他被关在翡翠基地，那是阿巴拉契亚山区一座偏僻的陆军基地。我还不知道斯坦德威尔为什么要让卡林顿远离五角大楼，而且……",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager7:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7360b8d9cacd05bdc6a0e28e6f4ae160453c0db5edd7345b8e17c603563571a3",
+  "target": "我跟你说，他们就在里面！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager7:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2ad9bd350ce5aaba16014defcfaf351bc1688e1b3585a099dce2d634cec9a117",
+  "target": "把火箭筒给我！",
+  "text_role": "dialogue"
+ },
  "Toits01.int:DialogueManager8:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -124,6 +493,87 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager8:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c17a57df7688da110c1e4503b57b64347cead13c97062258330ce0ca8a2d6315",
+  "target": "打下来！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager9:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0a6ed20ddabca56b5747b6de8dbb2a4b5e7479bede56eac1a05b18fdd43e029e",
+  "target": "我们中断节目，插播一条突发新闻。 ",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager9:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4c9ad6163371947d3f4ed10e82667114d283670d95bf1b31ad5041ae0180db3f",
+  "target": "突发新闻……",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager9:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "17372fc6a721b4fdf5d5d055a2cbd9903c39df9c6b313d6c5e42604fca104b54",
+  "target": "RT 新闻，布里奇特·柯蒂斯报道。下面回到排行榜，为您播放李布莱恩的最新单曲。",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:DialogueManager9:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0ef8a5460ee3690b4df06c97bdc276f087d9766ff11d72ca74ad76ec0f084052",
+  "target": "啦啦啦！",
+  "text_role": "dialogue"
+ },
+ "Toits01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8db59860bebd6ccc776d30d81c6254399391b37efc7cc729f5e0b11f2d454ce7",
+  "target": "toits01",
+  "text_role": "other"
+ },
+ "Toits01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8db59860bebd6ccc776d30d81c6254399391b37efc7cc729f5e0b11f2d454ce7",
+  "target": "toits01",
+  "text_role": "other"
+ },
+ "Toits01.int:MessageTrigger0:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "29d9432f9890be68ec4a1a607768f95963ed18c3713f00820ad0a0fab2917f87",
+  "target": "瞄准挂钩，按“动作”键发射并挂住。按住“射击”向上爬，按住“辅助射击”向下爬，松开“射击”停止，按“动作”键松开。",
+  "text_role": "other"
+ },
+ "Toits01.int:MessageTrigger1:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "05841258a4b13d5b65646461fa9f8233a2407d9fbda9cfb27e221efb0dbf2651",
+  "target": "用“辅助射击”缩放视野",
+  "text_role": "other"
  },
  "Toits01.int:Toits0:MessageGameOver#0/.0": {
   "disposition": "keep_source",
@@ -150,6 +600,87 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "Toits01.int:Toits0:MessageGameOver#0/.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "606a15d48434a50250d06f3bf52400a2d87851033bc5f5268bbeb7a7b1401d21",
+  "target": "你失去了保护对象",
+  "text_role": "other"
+ },
+ "Toits01.int:Toits0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "55f319db94a21dbfdc0afd8a1c5dc742a7489cb7890ac2988da5e676ad974268",
+  "target": "跟着琼斯少校",
+  "text_role": "other"
+ },
+ "Toits01.int:Toits0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3cf2de849ab37d36ce3bf910aef9586334ffa34add2216ebe02b560923f664c1",
+  "target": "关掉停机坪的安全系统",
+  "text_role": "other"
+ },
+ "Toits01.int:Toits0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5e624ffa82a79443c951053ce255714160f8e1ff2c0cc1619873c32de976d9c8",
+  "target": "登上直升机",
+  "text_role": "other"
+ },
+ "Toits01.int:Toits0:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e6345c55a7902e10e51310a710b8f4435658bd120540a0ceb07dd7b54b52e471",
+  "target": "琼斯不能死",
+  "text_role": "other"
+ },
+ "Toits01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e1640837b9fe413dcd6f6dc7a0e9ce5efcb223d445d896e6140bcef6aba86f2c",
+  "target": "屋顶 检查点 1",
+  "text_role": "other"
+ },
+ "Toits01.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f37f308831e391d4dd4daca075ede801247c254c32db53feee73241786e458e9",
+  "target": "屋顶 检查点 2",
+  "text_role": "other"
+ },
+ "Toits01.int:XIIISaveGameTrigger2:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "794503ddbbfbe11910105c07d7f14147b434e403a5d7e6f22e37735e2923c83f",
+  "target": "屋顶 开始",
+  "text_role": "other"
+ },
+ "Toits01.int:XIIISaveGameTrigger3:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b69d8a6c61485cd7f4794ce3f9b92bf2634976b422151c04ce5454522d2a7e70",
+  "target": "屋顶 开始",
   "text_role": "other"
  }
 }

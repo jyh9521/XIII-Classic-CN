@@ -1,4 +1,94 @@
 {
+ "SMarin02.int:CWndSFXTrigger0:OverLayMessage0#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e21ec5eae0b9c3ce9777975a3d4999347552f1f4dab4f9fe3dba682104a68858",
+  "target": "七号",
+  "text_role": "other"
+ },
+ "SMarin02.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4359ca4e5c8fc8160100a963e42297447821e5705c01512c103947955187270b",
+  "target": "谁在那儿？",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a2e15b96dc918894a4a2aaf61c582cfd8ddd2350adfda4c4b89cdaf2bcacc76",
+  "target": "战斗部署！全体人员，各就各位！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3cbb1df4a1603839495374d5de7e46bcf54df0c8d744c25bb269221279428fc0",
+  "target": "紧急上浮。是。",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4c1efb7e66e41e2ae4a167d9e984b8ec793b4801c0bba5e0bda28b60d3694d51",
+  "target": "下潜至 28 英尺。",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "49c62ab82433ed0364dd21226c82b1fbccaeff7e17afe10e1b9dde11bb4ad902",
+  "target": "上浮！上浮！上浮！ ",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0dc4c9393335fea2afb5c3047d6a0c9d4b178a1a3e652816a247f2e34dac28c8",
+  "target": "值班军官到潜望镜。",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e33d095b0a247c8a6d6cf4a03dd692862a6c489d7745aceaf0555435328844b1",
+  "target": "爱国者号正在接近坚毅号 AFDM-10。",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e363b25c71f1123191d73f52f411cad47a45ac812bb7df2f9d82d327eea12064",
+  "target": "关闭所有舱门，护送我去鱼雷舱！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "41374c2f4894614c832fccfd70b47a31e6a5d3bf9f950c14f1f36006e7960382",
+  "target": "你！解决入侵者！",
+  "text_role": "dialogue"
+ },
  "SMarin02.int:DialogueManager2:Speakers#0/Sentences.10": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -15,6 +105,42 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2ecef76803002bec5b6d6648c1e3b6e07693bb44b352e47161c36920b57c7c83",
+  "target": "你别想活着出去，罗兰！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f10af32c844785b7b099821ddf1c1c6ee89ebb21d648ca622686e54ba7e151a3",
+  "target": "我们就和导弹一起炸上天吧！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6376d5001ecbc188f822eb97810b83e1b9d460b4235d1da0b7b5eef0216c2471",
+  "target": "我宁愿死在这里，也不愿告诉一号我们失败了！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager2:Speakers#0/Sentences.5": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a171c3cc791dd555b52ac4265109475a9b77c5407a33d3b6e9b4224474347788",
+  "target": "Onomatopée",
   "text_role": "dialogue"
  },
  "SMarin02.int:DialogueManager2:Speakers#0/Sentences.6": {
@@ -53,6 +179,33 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "SMarin02.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f916ace6da3f9b128dba220678f444bf1d226656b9d2daaa0738fd4061494b3f",
+  "target": "启动所有主压载水舱的低压鼓风机。是。",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e363b25c71f1123191d73f52f411cad47a45ac812bb7df2f9d82d327eea12064",
+  "target": "关闭所有舱门，护送我去鱼雷舱！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "41374c2f4894614c832fccfd70b47a31e6a5d3bf9f950c14f1f36006e7960382",
+  "target": "你！解决入侵者！",
+  "text_role": "dialogue"
+ },
  "SMarin02.int:DialogueManager4:Speakers#0/Sentences.10": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -69,6 +222,42 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2ecef76803002bec5b6d6648c1e3b6e07693bb44b352e47161c36920b57c7c83",
+  "target": "你别想活着出去，罗兰！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f10af32c844785b7b099821ddf1c1c6ee89ebb21d648ca622686e54ba7e151a3",
+  "target": "我们就和导弹一起炸上天吧！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6376d5001ecbc188f822eb97810b83e1b9d460b4235d1da0b7b5eef0216c2471",
+  "target": "我宁愿死在这里，也不愿告诉一号我们失败了！",
+  "text_role": "dialogue"
+ },
+ "SMarin02.int:DialogueManager4:Speakers#0/Sentences.5": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a171c3cc791dd555b52ac4265109475a9b77c5407a33d3b6e9b4224474347788",
+  "target": "Onomatopée",
   "text_role": "dialogue"
  },
  "SMarin02.int:DialogueManager4:Speakers#0/Sentences.6": {
@@ -107,6 +296,24 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "SMarin02.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7416ec2886ee33c39e07ccd8267a78c7efda815704946d889d1c1068d66f4ef2",
+  "target": "SM02",
+  "text_role": "other"
+ },
+ "SMarin02.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7416ec2886ee33c39e07ccd8267a78c7efda815704946d889d1c1068d66f4ef2",
+  "target": "SM02",
+  "text_role": "other"
+ },
  "SMarin02.int:Porte16:LockedMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -123,6 +330,33 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "SMarin02.int:SMarin0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "065a2350b20bd0bba2a3c196b1c4d62f8dc8246c141d67fa307ff7e518268fa5",
+  "target": "你被发现了！从鱼雷发射舱逃出去",
+  "text_role": "other"
+ },
+ "SMarin02.int:SMarin0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e299c4d180d9678fa029fb9e8dc409ff2ce3a53c35843931b1d52bb577612621",
+  "target": "找到鱼雷锁钥匙",
+  "text_role": "other"
+ },
+ "SMarin02.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8fb404214ee96ab9d35111b68566a03a6f1e0a383b5cd47d41096502264b5b76",
+  "target": "潜艇 开始",
   "text_role": "other"
  }
 }

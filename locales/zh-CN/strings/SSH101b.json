@@ -1,4 +1,139 @@
 {
+ "SSH101b.int:CWndSFXTrigger10:OverLayMessage0#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "eaf44a47d326731e66abd02faf3d705c0b40d69bb2c27ddf73cd569fd6929794",
+  "target": "三号",
+  "text_role": "other"
+ },
+ "SSH101b.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6f1244bdad9482a4f9e4942865eda896be3e8e6fc00b64cac17beef6985fddfc",
+  "target": "把总统带到安全的地方，然后找到谢里丹。我和他失去联系了！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fbf0b1bbe2a3f5cd4d6eb41df8e7a4abfa06aa9a22f63550e0e44d1564b7f4c3",
+  "target": "我都听到了，我会通知阿莫斯上校。",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c3b0a9a447b982e34d99f4e71b7328be8ce622d912a1d9824454252a20bcb754",
+  "target": "瓦克斯就是一号，我们逮到他了！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2ee79d0da08997e9a9f55c76c935a143dff1bf6fbf7c06ee986e6f67f9263b77",
+  "target": "我是库珀。我本该护送加尔布雷恩总统去控制站，但一直没收到消息。你能查查出了什么事吗？……好！完毕。",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fe026b52861322837bc838c526e24b2d721ec745bf8ff514cf1a745b87fb2577",
+  "target": "这扇门为什么锁着？",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3e2ee520675966510866cb6f0e0fe55fc5bbfe9ad92ea289ce7d590a0e21c960",
+  "target": "十三号！你又回来了？",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bd4a0a07ca90f4e89209a15b57579b6052ca462c43e948cc6ef169cb78b69f39",
+  "target": "大业永远不缺士兵！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd9b8e680471bd873fca8a5fd8a325b3ebfcded47a80558c236b0e935d074c68",
+  "target": "救命！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d8e4c2657828db2c423900fdc0cc469c37f9c3a3c4ee1c8e1d14da33abfbdc9d",
+  "target": "带我离开这里！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "12365baa4f353b7245106f2f86708db1c5659c258bdeacc26161140a5a5cd744",
+  "target": "天哪！趁还来得及，取消所有行动。",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4771bc9296480523c3ba99f7784cdedb9afbbe8b0ef86762b0278aea25e5a339",
+  "target": "呼……呼……呼 ",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager4:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7e938fe3edfbf899c42dcedcf2cf2b4301ee100c8fe19d19b7b74dde18161b3b",
+  "target": "啊啊！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4b3eb60b627e1fd3ee813ee9f059e63f3914bc2f41b39fab8f5a1c215189451d",
+  "target": "帮帮我们，上校！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "34ff645f8418e7f3bf0769ab2ed1b93d2ccbbf7f128b01913ec009e06a27f69f",
+  "target": "SPADS 正在策划政变！",
+  "text_role": "dialogue"
+ },
  "SSH101b.int:DialogueManager5:Speakers#0/Sentences.2": {
   "disposition": "translated",
   "reason": "",
@@ -8,6 +143,78 @@
   "target": "他们在等卡尔文·瓦克斯下令进攻！",
   "text_role": "dialogue"
  },
+ "SSH101b.int:DialogueManager5:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "90190f616de294c968380458d554cc3ab602a7617bf354632e089c81b7e0f54a",
+  "target": "必须制服他们！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager5:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7ac19e2cf805ab6f0d3b5cb1f70156b91ff7a23d9258674ec2979bab118a1386",
+  "target": "祝你好运，上校。",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8e82ddfbbc50891ed64873878efab445ca27069de0f15fd6a4f2d9c9db2d374c",
+  "target": "这边，上校，快！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a5ae93a23e65a513b4ca18a4ead86a2b113e344875b87087a7c803ca32a4149",
+  "target": "我来照顾他，把他留在这儿就行！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3313384d5fb28b840ddeaa5113204ed9bb852db9db423930b3c63c1780de368a",
+  "target": "总统先生！您听得到吗？……好……他还有呼吸。",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0b2bf05e686193fdd2a8ee99afe92a303d7a4ff15976422fdecf2131ebb9a4b",
+  "target": "ssh101b",
+  "text_role": "other"
+ },
+ "SSH101b.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0b2bf05e686193fdd2a8ee99afe92a303d7a4ff15976422fdecf2131ebb9a4b",
+  "target": "ssh101b",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:MessageGameOver#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8f76e3c80aec28180e20d5aafb4ff5ca9e4a9bb72495741e91958ca179cec23f",
+  "target": "警报已拉响，一号提前启动了“全红”行动，已经来不及拯救国家了。",
+  "text_role": "other"
+ },
  "SSH101b.int:SSH101b0:MessageGameOver#0/.1": {
   "disposition": "translated",
   "reason": "",
@@ -15,6 +222,51 @@
   "review_source_sha256": null,
   "source_sha256": "6c573ab6a8231579ba9652c2b6dac194cfdef8fab24970bfad8942ed58e1bed5",
   "target": "你杀死了无辜的人",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e55998832488c4acc10fe93128747ef49ef668df0a1e0f39754b20b19a928531",
+  "target": "避免被发现",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "494f7425378ad6c6b7c2f237c0d055424092dc75c649ad898030cc35e746e97c",
+  "target": "制服那些大兵",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3400527e692fe2e74fd714953d35c4098c70b1d3fc46cd280ec216ed04607ec",
+  "target": "SPADS 劫持了总统！救出他",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "be1c2f7fc7405328e6df23daff691c6b0ca65d5b0851ba5afbe882f75656af57",
+  "target": "保护总统，把他交给一名大兵",
+  "text_role": "other"
+ },
+ "SSH101b.int:SSH101b0:Objectif#0/GoalText.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "014c3837c81ab2bb3462293dae07bacd9bbb1ce341a01ed01094165c937c5585",
+  "target": "前往检查站",
   "text_role": "other"
  }
 }

@@ -1,1 +1,227 @@
-{}
+{
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1b905c6ba21f69cdf902aec66171eebb87988b4e05056415e2e87a6219e8cbc0",
+  "target": "有十三号的消息吗？",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "950f19ef74bb8de71cc2b3fb220bc8f2b42b5021a49329eea3fa6c6e642e29a7",
+  "target": "我欣赏你的乐观，麦考尔上校。现在带我参观一下营地吧？我想看看我们的武器库存……",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "da682e67b0af5c6baaa882f95e044502fd2825e694e8c4096f603139720ff83c",
+  "target": "猫鼬肯定会解决他的。这种事就别去烦一号了！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5c8ef755f34838be06869c6ffacd7652634d9d9fb832126712c3b038e74a2ca5",
+  "target": "不管怎样，XIII 都没本事打乱计划。我的人已经准备就绪，斯坦德威尔将军。",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af6435664aa96d40eb6a81791dac11c3a48da8d42546ce41f763ab850d08ff83",
+  "target": "他死而复生后确实闹出了不少乱子，但我们的第一阶段行动仍在按计划进行。",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b0003ec0b004099c0d66d4ffc99a413837eece79586baef43a9c326d95933d1",
+  "target": "当然，将军。这边请！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3935870850e0744ea03f8285eadf2c8c72d6a49e043e809930d43477baf58023",
+  "target": "这帮菜鸟还以为自己是约翰·兰博呢！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed574fc8e87fc029e824c29d4bdf1a4102526c5a3e8a53c54909b321f54a4c3e",
+  "target": "不管他是从哪儿招来的，他还真凑出了一帮狠角色……",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "377fbf7502dcdb56a2cf7842b5e280257f671d01c03c7f7aed1aca7fb449f17d",
+  "target": "麦考尔到底是从哪儿弄来这些蠢货的？",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c530984a0924c78f910ef0b535ff39a820ea62427ceb65ef65492527e74c9905",
+  "target": "上尉，有客人来了，我们怎么办？",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7927cbf8fd63d6440fcd65e1c6d15123a21ef2abd7e48695fd9eed6337169570",
+  "target": "可我们可能会被发现！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7e69d6282965e4f8cf766b54239c0d385aad77a170af795632485a93f4ef30fd",
+  "target": "是，长官！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c190efe0f2375e4d37787982539ce01882315758839c60d6055dd04229dafb08",
+  "target": "没什么！继续给潜艇装货。",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager2:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0f82d9bcbe0f33d6b3ade4bd06190867e45f6e9255ae9405038bd7014282983",
+  "target": "我刚才说什么了？继续干！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fd79ffbf9f5237112bf3dc94b359f7dbccc1bed6ca008d312d0cd2c99043d489",
+  "target": "按地图看，瞭望塔附近有一条排污管道。小心探照灯。",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3b27d5e27abe001dbc44347a1e4d5c1b38265acb2ee56a522681d20a002ebdd1",
+  "target": "很好。现在找到麦考尔的帐篷，放好窃听器！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "811ad17256ccf4206ee8294b6611719bd1c70f63651dd7c78059046d78f0bb19",
+  "target": "警报！发现入侵者！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "791226a6012991314211277e57a1dfc9272f1c38e45105f171861bd41b988ff8",
+  "target": "干掉他！",
+  "text_role": "dialogue"
+ },
+ "SPADS01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d2df89acefb0dd77d818fbaca1636472a44cb52e2b6f463a2ed2b96ab41de3e",
+  "target": "spads01",
+  "text_role": "other"
+ },
+ "SPADS01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d2df89acefb0dd77d818fbaca1636472a44cb52e2b6f463a2ed2b96ab41de3e",
+  "target": "spads01",
+  "text_role": "other"
+ },
+ "SPADS01.int:Spads0:MessageGameOver#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f85481b7d26a44c5ae16a1235cb670536af9f73cc628da76be7daa8a43bb705",
+  "target": "警报已拉响：秘密会议取消了",
+  "text_role": "other"
+ },
+ "SPADS01.int:Spads0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9bd83ca69d914b11d5e6c8f0d32ba221fe483eba517845100721b03420fe1fe9",
+  "target": "潜入 SPADS 营地",
+  "text_role": "other"
+ },
+ "SPADS01.int:Spads0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e55998832488c4acc10fe93128747ef49ef668df0a1e0f39754b20b19a928531",
+  "target": "避免被发现",
+  "text_role": "other"
+ },
+ "SPADS01.int:Spads0:TexteDuBriefing#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "76d9459ee4572697338046ea48d84bc99769e1da5834898807cabbc6c5d1784b",
+  "target": "如果金提供的情报准确，斯坦德威尔将军和威拉德参议员随时都会抵达岛上。你的任务是在麦考尔上校的帐篷里藏一个窃听器，让我能远程录下这次会议。我还怀疑麦考尔上校正通过 SPADS 营地转运大批武器，如果行动成功，你得在离开小岛之前摧毁这些弹药。祝你好运！琼斯少校",
+  "text_role": "other"
+ },
+ "SPADS01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d38fa21424e9e526eb926c6c452c38e5441d004552d6955ec78f316a89aa8e88",
+  "target": "SPADS 营地",
+  "text_role": "other"
+ }
+}

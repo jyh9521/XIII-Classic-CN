@@ -44,6 +44,15 @@
   "target": "手提箱",
   "text_role": "other"
  },
+ "xidmaps.int:Banque01MallettePick:PickupMessage#1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "15f86e24ed25aed154934fb1f3275d9b33e1ebaa64350694ed8661a7d6fc0f21",
+  "target": "手提箱",
+  "text_role": "other"
+ },
  "xidmaps.int:Hual02MagneticCardPick:PickupMessage#0": {
   "disposition": "translated",
   "reason": "",
@@ -162,6 +171,15 @@
   "text_role": "other"
  },
  "xidmaps.int:PRock03MicroHFPick:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d9c2dbd1b7be4755b3f200944fdbee178ece5ed53dc20c9060d38d6464ff72e",
+  "target": "高频麦克风",
+  "text_role": "other"
+ },
+ "xidmaps.int:PRock03MicroHFPick:PickupMessage#1": {
   "disposition": "translated",
   "reason": "",
   "review": "draft",

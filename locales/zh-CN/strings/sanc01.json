@@ -1,4 +1,103 @@
 {
+ "sanc01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7a9ebb1387bcc8ee4ca2d93b164b8b58b68fb2f6aca2dca92712f20307d274b7",
+  "target": "潜入圣所，找到他们的会议室。真想看看一号是什么表情！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d1a9594f200b228c06d73da1f51b3b728f6dda2331154103a71a74192e13b3fa",
+  "target": "他们肯定高度戒备！在我发出信号前别暴露自己。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ed90028758b2da5e38ca7ac6ab699eeabb831133128eb71848400a1d45491ec",
+  "target": "不，香槟还没送到，我也联系不上威拉德先生！嗯……跟他们说，那不是我拿薪水该干的活！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7272639ea8e0d3981fb5c3c0e786febca71996bcd346503048a09321d6a86a3b",
+  "target": "就这样！有消息再打给我。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2619acd16890061006e1ba985560af177769c836f00d1e1249c023fb5ef0aabb",
+  "target": "没有，没什么情况。完毕。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e6adc7b27b0cedce9273ae546cf97c592c1f5a02ffde06f79cabf4568e56713f",
+  "target": "嘿，小声点！你刚才差点把我耳膜震破了。好，收到！知道是什么滋味了吧？",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e29e9e2af2e843c1b53c4e2873f35fabe82e6276fcfe4cfae5c534705833c906",
+  "target": "我和马修斯整个周末都在打磨船体。下周日我们就刷防污漆。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6fb7c94ae8145048897f0b5008a7903496ebfddaa21b73eb4916831c1f5139ae",
+  "target": "嘿！快看这个！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7eafbc6b50b58a2e080996b028838f5a1b9d3c7212bef7eefdfbf9da2fb687f6",
+  "target": "一架直升机！在那边，通知总部！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3441d67e1e34850a3bbc17d79ff32161e0a9eaa137162686dd799beffd1e80b4",
+  "target": "好吧……出了事你负责。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "de0bcd50744adddd90de79d87b73638a0693edb92bda13611e58cc61a33491ee",
+  "target": "是，陛下……",
+  "text_role": "dialogue"
+ },
  "sanc01.int:DialogueManager4:Speakers#0/Sentences.5": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +105,60 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "533ec6bb4ec8e45ae540e4161c2fccbe556912601c5f0a63b3dad918ec8a9d1c",
+  "target": "别再说船了，听得我都晕船了！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d",
+  "target": "什么？",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b1ce857978d60ae75fbe83ba1b07ec511564e1959167d3b449a437d58656ba03",
+  "target": "这附近人人都有直升机，我才不报告呢！ ",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager4:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "459883f36df13b6e940b50f17384af1b949bc872ab728151dc6d7e4dea0d5366",
+  "target": "行。只要你让我清静五分钟……",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dffe83b026039958064d9102f8a1814fbaeecd1276a54d0dc6ed4bc9b2fdca17",
+  "target": "我跟你们说，十三号胸口中了三枪！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "df44302505d340270e303af094d6a37e7323a4382cc4c10b2e3dc61aa22c0d7c",
+  "target": "警察来了，我没能把它拿回来。但我向你们保证，他不可能——",
   "text_role": "dialogue"
  },
  "sanc01.int:DialogueManager5:Speakers#0/Sentences.2": {
@@ -17,6 +170,51 @@
   "target": "你们把他的尸体怎么了？",
   "text_role": "dialogue"
  },
+ "sanc01.int:DialogueManager5:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "68bdfe3c4b8aa9d6190d363a812ab49a6078c851096047b8e9196631d69ebcb5",
+  "target": "闭嘴！先生们，十三号还活着。我们必须在他破坏行动之前除掉他。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManager5:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1918f7a478bb575bb43e9ddea793fe198d611ed6e93fd8d04dc5ebbe39973a4e",
+  "target": "他知道我们背叛了他，他要报仇……",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "92a2943859747bd472297714cae56ab37b332bcf8e4a11a57bd7a3d9e3c8617a",
+  "target": "警报！总部通报的那个人已经潜入庄园。伙计们，抓住他！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a380eb2804cee45d2dfac13862feffb71bd03192747d63d7869c87fa7de03acd",
+  "target": "封锁出口！史蒂夫·罗兰潜入了圣所，他跑不掉了。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "adc5b77f883b6cd404ce7a323cc36cf197b790f2efdad61370cc9948d9e03bb8",
+  "target": "派增援来！罗兰在这儿，这次一定要逮住这家伙！",
+  "text_role": "dialogue"
+ },
  "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -24,6 +222,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2b7d345e5dc96fc0427f4a7e55c56fe0ffd51fd5b1b7d194f9d933be339bb144",
+  "target": "警报！有人倒下了，有人倒下了！取消会议！",
   "text_role": "dialogue"
  },
  "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.2": {
@@ -35,6 +242,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "125c098202f36dc9d62977d7cedc65613ff4c5573da061b3789b1456be5ecb87",
+  "target": "该死！通知总部！我们有一个人倒下了。全部取消！",
+  "text_role": "dialogue"
+ },
  "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.4": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -43,5 +259,113 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "46a127301f325bcd5de2283cb78de9b533e643cf8cc0f2054572ac49cd95dc6c",
+  "target": "通知总部！中止会议，我刚发现了一具尸体！",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f0be4852b9955b62dc12f81ab4880f277c4e8e052fba35cbf2f90d4342287bfd",
+  "target": "天哪……",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47632e490aaa1d26545716fb49263103a3ad02c74c077b51ee284d99d6bbaf79",
+  "target": "这到底是怎么回事？",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:DialogueManagerRandom3:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ad9e5891fefc1d8622ffaaab7ee837c916a16480acdecabb0a8151178cc3ae70",
+  "target": "伙计，他们把他整得够惨的。",
+  "text_role": "dialogue"
+ },
+ "sanc01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4364d18694819100928bafe07ede344cbc69d793933e2fcddda1e069e9c419b6",
+  "target": "sanc01",
+  "text_role": "other"
+ },
+ "sanc01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4364d18694819100928bafe07ede344cbc69d793933e2fcddda1e069e9c419b6",
+  "target": "sanc01",
+  "text_role": "other"
+ },
+ "sanc01.int:Sanc0:MessageGameOver#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "328c6755f2583525dae0e905f92055722ba5f5d1a6d63913a3ff532f3880daac",
+  "target": "一名守卫通知了一号，会议取消了",
+  "text_role": "other"
+ },
+ "sanc01.int:Sanc0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a6177af5c3159c1a237f0b7cb2b23046e5a91d267c2936c910aea512a8599e7b",
+  "target": "潜入圣所",
+  "text_role": "other"
+ },
+ "sanc01.int:Sanc0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b086599c3aad7955e8da286fdf9f6446c4b5e4f7aa1c3565ff5b5dc0cbe533d3",
+  "target": "在不触发警报的情况下解决守卫",
+  "text_role": "other"
+ },
+ "sanc01.int:Sanc0:TexteDuBriefing#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "979b27daffcecc73635223ecd6b12d9ad5e6ba73a6429f06f2302b080c7740c1",
+  "target": "我们都决心破坏二十人集团的计划，但为了避免国家遭受最坏的结果，我们需要知道“全红”行动将从哪里发动。阴谋集团的首领们将在圣所地下召开最后一次会议，我们指望你悄悄潜入监视。他们现在已经有所防备，庄园戒备森严。一旦有任何风吹草动，会议就会取消。但请记住，我完全信任你。祝你好运！阿莫斯上校",
+  "text_role": "other"
+ },
+ "sanc01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5a7e453f549a9a3d4867ad8e7ba638d355ccfa857356284f549b337bf68390e",
+  "target": "悬崖存档",
+  "text_role": "other"
+ },
+ "sanc01.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dc48fb2e0e75567cfbd8c07fd6197ff1e4f00ab06d835064bc07e56c61bb1e45",
+  "target": "圣所花园",
+  "text_role": "other"
  }
 }

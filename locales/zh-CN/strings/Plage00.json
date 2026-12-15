@@ -8,6 +8,60 @@
   "target": "我什么都想不起来……",
   "text_role": "dialogue"
  },
+ "Plage00.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5780eb9914bbef514c8e181624d8cfffa3a9e5ae1b518e2f779f20703c04365",
+  "target": "你觉得你能走到卡车那儿吗？",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9176f8a3d9eef25fd99d603ca1ee2be389d84cfdd2220633c064f82a25b7d0b3",
+  "target": "嗯……？",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a9b3b89f4584c2edcbaa9caa21b93beaa3c07268ea95e7f12c62ff736f2dbbb4",
+  "target": "直升机……我想起来了……",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ee64c9525cdc76189911120cfeadf48ab5b64c1fabee33f689b416c662e5982e",
+  "target": "我是金，听得到吗？",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b1f2677f8a1f21b798faa94b2aafd090d7b8abaf836f11d26620f1e7eaca38d2",
+  "target": "哦……我的头……",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0609d3c42b5ffc2cbf7e0a2bb6b0aab450679cc60bdb403687fc8b6cfdf00156",
+  "target": "他们发现你了。下船！马上！",
+  "text_role": "dialogue"
+ },
  "Plage00.int:DialogueManager13:Speakers#0/Sentences.3": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -15,6 +69,78 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b6d78ef9c3c10d42817e51b687a2267a47f8f09fc8e0532cad4b394f6e910508",
+  "target": "跳船！快！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f1236688df569f778dc264636d7b8d1af3d8208d399e50029e41940d8375758",
+  "target": "我会在另一边接你！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99b907076243e6d989e451f934557af87cd5d44af5a8821901b447e3afa7c323",
+  "target": "跳！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed06928419c8ed2fc22ebe330684e015a8eafbe597a91f0018e4ad85b659ba0b",
+  "target": "搜查所有船舱！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "68117a8902dc301c857c2b124bd58ec004332853521a0c97b8f04d4f112535b0",
+  "target": "别让他跑了！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager13:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "942b96b662fc10db968bcc6160de4d65b05d3a93ba57f02a26dca93428bf8189",
+  "target": "开枪打他！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager14:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "80f75e84c6390a4ef92425d6720380c7169c6ba3d2aed5e12dbbafc0131d4bac",
+  "target": "我抓到他了！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager15:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
   "text_role": "dialogue"
  },
  "Plage00.int:DialogueManager1:Speakers#0/Sentences.0": {
@@ -34,5 +160,77 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "03c883998c761ad678cfb50370379cd63fc1422e983aca4c7998097855905db2",
+  "target": "先生？先生！你听得到吗？",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "53d39a131538f1864a4b163cd1941e5dd8b460dcda5ba0a58a70a9bf96be04b9",
+  "target": "我带你去急救站……试着走走看。",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f9386cd31eba88648a8b72582058f99929ad43b06001bed69a9ac7b2b16b0ddc",
+  "target": "小心！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "37d81c0d97ea37e7eae9077c081814042caee2ce069b652ca1a209e2aa4d06b2",
+  "target": "该死！",
+  "text_role": "dialogue"
+ },
+ "Plage00.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4bdb17b65e91382ebd90ae08b3f082b06f91ffee0eb15f47bf7c04298fbddc7f",
+  "target": "plage00",
+  "text_role": "other"
+ },
+ "Plage00.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4bdb17b65e91382ebd90ae08b3f082b06f91ffee0eb15f47bf7c04298fbddc7f",
+  "target": "plage00",
+  "text_role": "other"
+ },
+ "Plage00.int:Plage0:MessageMissionSuccess#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6cedd4a675051859563aa582d7f61e6603e347717c7f1b3256aea7a4b6e92662",
+  "target": "你感到一阵晕眩……",
+  "text_role": "other"
+ },
+ "Plage00.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f7b42371eae59c71e2f7b0a1454d3dc56370904899928c744d255cd244dfb3a",
+  "target": "布莱顿海滩 1",
+  "text_role": "other"
  }
 }

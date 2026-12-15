@@ -1,4 +1,22 @@
 {
+ "palace01.int:CWndSFXTrigger0:OverLayMessage0#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0414ba35d49928854f70b0f7df8c1c7b8ea2c5b0fd02df8a46ee6452a5666442",
+  "target": "五号",
+  "text_role": "other"
+ },
+ "palace01.int:CWndSFXTrigger1:OverLayMessage0#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "774c2c9a6c67debdbf9ae6baaf79837911fa1cc30765f6f60a236855807399d5",
+  "target": "九号",
+  "text_role": "other"
+ },
  "palace01.int:DialogueManager0:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -15,6 +33,24 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d69adc3d19c0f2c95fc1dfb802c7144ba6786e6da47084fc6f43ef15d61a78d7",
+  "target": "开门！弗莱，一切还好吗？",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10ee0b3ff7decf95e12ba57c45600109da95c4641ed44045554b574264b1fc28",
+  "target": "我们跟丢威拉德了！",
   "text_role": "dialogue"
  },
  "palace01.int:DialogueManager0:Speakers#0/Sentences.4": {
@@ -44,6 +80,33 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager0:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af0408f13548d0faa6da3431a97e4d4ac7d1da123b3c12b7551ac8f5e5ef458f",
+  "target": "他跑不掉的！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager0:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "da2b4c3aa8c24f327077c266fca895ff6834362e5fccd63ab6fe732f18fd4d9b",
+  "target": "啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager10:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "713da44f43270cf3490d5ad5fe935af45c5ce1b637d30ac7584df30750a7caef",
+  "target": "放下武器！",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager10:Speakers#0/Sentences.1": {
   "disposition": "translated",
   "reason": "",
@@ -53,6 +116,33 @@
   "target": "啊啊啊！",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager10:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "209c9a508123f8515e59bc72d99327300b40fbba1ab87dd0a37f519505fce00c",
+  "target": "封锁出口！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager10:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager10:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2897a2ba574355d152a9995e1a414ae9e04ca5d1a7564b389d2d0a527a023b64",
+  "target": "你被捕了！",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager10:Speakers#0/Sentences.5": {
   "disposition": "translated",
   "reason": "",
@@ -60,6 +150,15 @@
   "review_source_sha256": null,
   "source_sha256": "a443529ba5eba66bd0c7f0afe45eb314203587123a4115d5aceb0fbc9cbf25f4",
   "target": "别动！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager10:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "da2b4c3aa8c24f327077c266fca895ff6834362e5fccd63ab6fe732f18fd4d9b",
+  "target": "啊啊啊！",
   "text_role": "dialogue"
  },
  "palace01.int:DialogueManager11:Speakers#0/Sentences.0": {
@@ -78,6 +177,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager11:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "84702e657cf07a8e458789827ce0b9188597ec57ccba2caebd5846c73082a483",
+  "target": "我不抽烟，温斯洛先生！",
   "text_role": "dialogue"
  },
  "palace01.int:DialogueManager11:Speakers#0/Sentences.2": {
@@ -134,6 +242,96 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager11:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f2c6a02b8419b0b6d2ee6e62505ccd9c884235b323e1dce1d72570fdbdccdc74",
+  "target": "把你的打火机给我，我要销毁这些文件。 ",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager11:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a09378ab0e43483f6b458894b946344e41e1016accaefd5ecfc252c5672ab619",
+  "target": "那就把你的枪给我，该死！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9ba1fa7923f6f75319b4d301bfa13579f3877a119808fa36527c531a79cdd503",
+  "target": "找到 41 号房间，别被人看见。如果两名嫌疑人察觉到任何异常，就会取消会面。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ffa0e662afb13e23d27e22fb443d8db01ec871c18eb47b84e1ed95c446216942",
+  "target": "温斯洛已经到了，先用定向麦克风对准他练习一下。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "77912cfb2d0bbfdd94c18855924a06b2e77f7b23f89682a5ed29e02cbe1f7c6c",
+  "target": "盯紧他！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8af68c5791aa9a46ae27080e5ebe264713ab3a1a0d33f5fdaead2b0136df48b9",
+  "target": "很好，继续盯着他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0fd5edceb2ababb51a43b38bf39e5f35156f41739c99ad76afd49abab43a84d4",
+  "target": "现在跟上他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d4a6a37ea962318e0f0efa12b7f6cf3d86ddfcd8366879d7236db0ba1a7f750",
+  "target": "他们发现我们了！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a5392ea9b0b8d073638a941fa0918dda41d96b88dc2054a40a38ed48f43c238",
+  "target": "威拉德和温斯洛正往电梯走！切断电源，我的小组已经准备拦截了。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager12:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3ce9e85610ef4dcbaa91b00faa8d2855caca260e39500be5cbdf99699e2ce960",
+  "target": "拿到那份支持者名单！",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager13:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -170,6 +368,69 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager13:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "954d7ca058c0973072c6110eaba14b6451b390c924069a7dda5596531534be22",
+  "target": "你低估了我们的力量！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d09aa22f1765418ad25641cc6e8d8856b55a01fe8b06d9314134c895bdf70e6f",
+  "target": "你疯了吗？缎子可不能用热水洗！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fdddaebb6e6b9bc86b0c7e9f0f24eaae39901601b76da193047cf31ac22c7852",
+  "target": "相信我，那还不是最糟的。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "856f9173c0edfc4d93a56214affdb36b9f98c33f3a6f3e59b45d62c6207ff75c",
+  "target": "你疯了吗？那样布料会变成一团糨糊，到时候领子还怎么上浆！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "34b3b920f766ab1996b99e274433f33cce08ff08e9a088d7d9697b55e77841b7",
+  "target": "早知道我会沦落到给老板洗衣服……",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "41abe8e882c5caa2291269d7a875d1185b84deca40e6da4dd8cbc8af457cf3d2",
+  "target": "你不用柔顺剂吗？",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "71051a83fd3d297b170bbb052763f2e577cb1a9346d11651db926a8d06414225",
+  "target": "呃……好吧。啊……随便了……",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager2:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -186,6 +447,24 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager2:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "946e073add5f54942a3371ce9eb9b7811e20e1524d417378de3cdbbc538b4204",
+  "target": "十三号……",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager2:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0bf05383fbe58b201cb8bbf6c742e1170f2256952a319ae5c146fde4f15d2a41",
+  "target": "帮我离开这里！我能让你大发横财，你知道吗？",
   "text_role": "dialogue"
  },
  "palace01.int:DialogueManager2:Speakers#0/Sentences.2": {
@@ -260,6 +539,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3dc31edc7584c85ff2f8d52f54aba56d82bb166c90f74459c2952a4cbd6dc418",
+  "target": "小心！你要跟丢目标了。",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager3:Speakers#0/Sentences.1": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -267,6 +555,51 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27dc8418b4b547c5b0c0c8e1f2df1eb5952b946ab194071bbf7885cd4d78a664",
+  "target": "走廊尽头的那个房间！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b072971418faebdff6d434e0e38bac1f3b5d495bd953d16a919887a5e4a8c0ee",
+  "target": "那个房间是玻璃屋顶，我们得到它上面去。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5b82e1c1b26e9b44229fcf471262e843910db00408bb3bf06d461c01a13c5754",
+  "target": "温斯洛退到台球室了，快！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "803ab7bc9bb2d43dffa999e08c231a6a7b9d5559c73e06ce9585853a20f3b6e7",
+  "target": "FBI！出来，温斯洛！",
   "text_role": "dialogue"
  },
  "palace01.int:DialogueManager5:Speakers#0/Sentences.0": {
@@ -278,6 +611,168 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "palace01.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0e138dcfbe031db5d94eabddb71d4b3e06a6794e089672ecfad333df02c02082",
+  "target": "他们来了，准备好！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9ba1fa7923f6f75319b4d301bfa13579f3877a119808fa36527c531a79cdd503",
+  "target": "找到 41 号房间，别被人看见。如果两名嫌疑人察觉到任何异常，就会取消会面。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ffa0e662afb13e23d27e22fb443d8db01ec871c18eb47b84e1ed95c446216942",
+  "target": "温斯洛已经到了，先用定向麦克风对准他练习一下。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "77912cfb2d0bbfdd94c18855924a06b2e77f7b23f89682a5ed29e02cbe1f7c6c",
+  "target": "盯紧他！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8af68c5791aa9a46ae27080e5ebe264713ab3a1a0d33f5fdaead2b0136df48b9",
+  "target": "很好，继续盯着他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0fd5edceb2ababb51a43b38bf39e5f35156f41739c99ad76afd49abab43a84d4",
+  "target": "现在跟上他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d4a6a37ea962318e0f0efa12b7f6cf3d86ddfcd8366879d7236db0ba1a7f750",
+  "target": "他们发现我们了！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a5392ea9b0b8d073638a941fa0918dda41d96b88dc2054a40a38ed48f43c238",
+  "target": "威拉德和温斯洛正往电梯走！切断电源，我的小组已经准备拦截了。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager6:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3ce9e85610ef4dcbaa91b00faa8d2855caca260e39500be5cbdf99699e2ce960",
+  "target": "拿到那份支持者名单！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0c749c6fc41cf5487280d66d343c3bbb7d79c95ddf79d33a0cf06ba5b14f1da2",
+  "target": "啊！猫鼬！你是来报告十三号死讯的吧？",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a3b340f4dd63aa6c319ec0140cfaef6123015314b3a4e643453a26c2308ad342",
+  "target": "太棒了……",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "814d3305ba12093a4988b339076702651fb2d59ceb0f9638d47b9cdd2f2e8dcf",
+  "target": "很好！我这边的消息也相当振奋人心。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e435d0dd9057f113bb43dd7e13f9919c4b2dae3a1416c0c0853e1daeea965c8c",
+  "target": "尽管出了点小挫折，但到明天晚上，我们就能控制全国所有的战略要地。通过“全红”行动，我们终将确立我们的权威。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c8bda68c0e803d970d9b6957f735938df0b7811953c2dddbc90b8c2706a7cee1",
+  "target": "而且正如预料的那样，加尔布雷恩总统什么都没有察觉……",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b525cb98bdf731d0e0783b4440eb3342049bbace95d8d7a1c25f6141731a5804",
+  "target": "我说服了所有人。企业界！金融界！连媒体都……",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2507993e7ddf996759ad955eafb4cb7d5e285bb1678d447b70f1a41879f33415",
+  "target": "这个国家最有影响力的人物都准备好支持未来的政权了！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "df0fa2cd373a1b5a69994218db038350983d25e34d710b9ad26eb73db78f4930",
+  "target": "支持者名单就在我身上。今晚在圣所等待开战时，我会把它交给三号。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4b0db3757f943babf99ed5271f9e46efd74d9ae079dcfddbe99b0f709640da2d",
+  "target": "你怎么看，五号？",
+  "text_role": "dialogue"
+ },
  "palace01.int:DialogueManager7:Speakers#0/Sentences.6": {
   "disposition": "translated",
   "reason": "",
@@ -286,6 +781,186 @@
   "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
   "target": "哈！哈！哈！",
   "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4d9e98741a5eaa90778ccdcdeb441c2999518152c323df9beb11368d48eb8306",
+  "target": "搞什么……！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ec5f088906e201f7a6d52311cde67865bd6b3ec82e68aa50fbefa453cee15612",
+  "target": "我来是为了确保你的安全，温斯洛先生。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager7:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3afdebaa09cc10af9c88933ffab0777c2ceecc662c9bd7ad615140ce4dadd7b0",
+  "target": "我们进度落后了！最新情况如何，九号？",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9ba1fa7923f6f75319b4d301bfa13579f3877a119808fa36527c531a79cdd503",
+  "target": "找到 41 号房间，别被人看见。如果两名嫌疑人察觉到任何异常，就会取消会面。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ffa0e662afb13e23d27e22fb443d8db01ec871c18eb47b84e1ed95c446216942",
+  "target": "温斯洛已经到了，先用定向麦克风对准他练习一下。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "77912cfb2d0bbfdd94c18855924a06b2e77f7b23f89682a5ed29e02cbe1f7c6c",
+  "target": "盯紧他！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8af68c5791aa9a46ae27080e5ebe264713ab3a1a0d33f5fdaead2b0136df48b9",
+  "target": "很好，继续盯着他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0fd5edceb2ababb51a43b38bf39e5f35156f41739c99ad76afd49abab43a84d4",
+  "target": "现在跟上他。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d4a6a37ea962318e0f0efa12b7f6cf3d86ddfcd8366879d7236db0ba1a7f750",
+  "target": "他们发现我们了！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a5392ea9b0b8d073638a941fa0918dda41d96b88dc2054a40a38ed48f43c238",
+  "target": "威拉德和温斯洛正往电梯走！切断电源，我的小组已经准备拦截了。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager8:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3ce9e85610ef4dcbaa91b00faa8d2855caca260e39500be5cbdf99699e2ce960",
+  "target": "拿到那份支持者名单！",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "88298f2f7c14c886800e4b656bfd8ac0b8a3881f44775689aa280066a1ae2503",
+  "target": "温斯洛刚到，不到一分钟就会到楼上。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9d8e38fd83e2e325e9ea2f210a22d8da98d659d0dad9c12335de2cd77090f1f3",
+  "target": "他在会议室里。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "140d0dde225b6af6188d80f835d3ab0c33373699f8c106c143f6c740b901429a",
+  "target": "能帮我接通 1 号频道吗？",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed8c5456bf8243512db537909571adace03bb75daa0cadd8ae8f3434488cb007",
+  "target": "全体探员注意，准备好，他来了。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aec1dfbc5fea73b6769319a89cf2f6db1e4438985550a3b4c3a46303ce639ed7",
+  "target": "收到，切换到 10-2-5。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:DialogueManager9:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0762cc37cbe0996ff78355d4b730cbb0929a241b0c785d2d8eebda28a8d5f5f8",
+  "target": "完成。让后援部队保持最高警戒。",
+  "text_role": "dialogue"
+ },
+ "palace01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6d6c67d8196a694ded660f9c7f863ff5d1b54f3806ddcb68e4bdf341aeae8d52",
+  "target": "palace01",
+  "text_role": "other"
+ },
+ "palace01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6d6c67d8196a694ded660f9c7f863ff5d1b54f3806ddcb68e4bdf341aeae8d52",
+  "target": "palace01",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:MessageGameOver#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5a64b8f7a1c3f2df99ef95734c0a3f028acc94e6e975b664988c313ff0e2555",
+  "target": "警报已拉响，威拉德和温斯洛取消了会面",
+  "text_role": "other"
  },
  "palace01.int:Palace01b0:MessageGameOver#0/.1": {
   "disposition": "keep_source",
@@ -303,6 +978,132 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:MessageGameOver#0/.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a1303c758350458da7588da33c050371d40f287aa0b6382a1b1248b1d9716f1e",
+  "target": "威拉德和温斯洛成功逃走了",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:MessageGameOver#0/.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a1303c758350458da7588da33c050371d40f287aa0b6382a1b1248b1d9716f1e",
+  "target": "威拉德和温斯洛成功逃走了",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:MessageGameOver#0/.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a1303c758350458da7588da33c050371d40f287aa0b6382a1b1248b1d9716f1e",
+  "target": "威拉德和温斯洛成功逃走了",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b086599c3aad7955e8da286fdf9f6446c4b5e4f7aa1c3565ff5b5dc0cbe533d3",
+  "target": "在不触发警报的情况下解决守卫",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0e173d6c04f745d74683d7f52054aa4007cf0abacc41a8597ebf60b5b6c5b0c8",
+  "target": "从 41 号房间监视会议",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "682e1edd9b791def018a39146925925949d74d36274a4ffb21e4e673dd5ed195",
+  "target": "录下谈话",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "da32a675ec7e37fadf52dae7c136470c2d97cf622a748494ec7812f984fc9c56",
+  "target": "不能让威拉德和温斯洛逃走",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9947576ec811f7594b50047374027885911e7081304b9fd59207d9b9ab173dd6",
+  "target": "切断电梯的电源！",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d404ef51a01d77ff723f5d699e247885c4eef8674217fac057bce96e5a7a6181",
+  "target": "协助 FBI 探员",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "75cfef8f524d77d3bc1f8fa0095b74bb2532d6db02d12f3e94df2bd61b3c6da7",
+  "target": "解决温斯洛",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:Objectif#0/GoalText.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d19f421dd20671b6a7dcf50d3b099642051b3463c0b204f7f540c40dacf8e0f3",
+  "target": "解决威拉德",
+  "text_role": "other"
+ },
+ "palace01.int:Palace01b0:TexteDuBriefing#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "913b5ea6039c3896548364140208b76eb0e0f3dcd59d3af8d49383d03b885027",
+  "target": "我们的监听设备已经就位，我的人随时准备行动。悄悄潜入 41 号房间，然后等待我的指示。房间的窗户正对着温斯洛和威拉德会面的会议室，你的任务是用定向麦克风录下他们的谈话。务必小心！一旦有任何风吹草动，两人就会取消会面，我们追查一号的所有希望也就落空了。阿莫斯上校",
+  "text_role": "other"
+ },
+ "palace01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6aab62884cf68de43f7eafb5ee724a5497c648d72298097695ce7b024ee490f0",
+  "target": "布里斯托套房酒店",
+  "text_role": "other"
+ },
+ "palace01.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ade60abe93f5cfce908a10bb2d1b474f024779843faba4bb1f2ef06f277d3c7",
+  "target": "发电机",
   "text_role": "other"
  }
 }

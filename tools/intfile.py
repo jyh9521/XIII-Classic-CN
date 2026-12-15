@@ -85,14 +85,16 @@ def parse(path, display_name=None):
     f = IntFile(display_name or path.replace('\\', '/').split('/')[-1], text.split(nl), nl)
     base = f.name.rsplit('.', 1)[0].lower()
     section = ''
-    counts = {}
+    seen_sections = {}
+    counts = seen_sections.setdefault(section, {})
     for ln, line in enumerate(f.lines):
         s = line.strip()
         if not s or s.startswith(';'):
             continue
         if s.startswith('[') and s.endswith(']'):
             section = s[1:-1]
-            counts = {}
+            # A section may appear more than once; keep counting keys across.
+            counts = seen_sections.setdefault(section, {})
             continue
         if '=' not in line:
             continue
@@ -107,6 +109,10 @@ def parse(path, display_name=None):
             vstart += 1
         value = line[vstart:]
         sid = f'{f.name}:{section}:{key}#{n}'
+        if value.startswith('"(') and value.rstrip().endswith(')"'):
+            # A struct literal wrapped in quotes; parse it as a struct.
+            vstart += 1
+            value = value[1:]
         if value.startswith('('):
             occ = {}
             for m in LITERAL.finditer(value):

@@ -1,4 +1,139 @@
 {
+ "plage01.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f34df2b971ce14a5898ecd6276b690c83f96ef0023fcf86775ef2e89ea18c32",
+  "target": "过来！他还活着，不过伤得不轻……",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b24b55e74d43c86a1802d6abb14a8f604aead7f4981623031efcb14c2156222c",
+  "target": "别动！该算账了！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "200c2a2a8c1666e95534fd947814edaaa7e3da4174985873e2344569955fe095",
+  "target": "这次你逃不掉了！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7d0f9444a01a5c613d72133c16eaa5efee6b776111cd459af252f673f18c6025",
+  "target": "海伦？我是珍妮特。我刚在布莱顿海滩救起一个受伤的男人，他身上没有证件，什么都不记得了。我得尽快带他去做 CT 扫描……一小时？好极了，我们这就过去。",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e81c8e94bda1b7e91ed099007c1fb8268f45903ddb450ae8dd2a6540e8e9992a",
+  "target": "感觉怎么样？还是什么都想不起来？我在你口袋里找到了这把钥匙。听说过温斯洛银行吗？ ",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a14b17ebd4709ae3125b52bcd214375bf41142fd539116fb6e72e98e4ec2c34a",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cbe8e4adc9ca52df78d99c8e95c7e65eb0e64fcf764f58a7f0c05a496442d3c8",
+  "target": "那是谁？",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1892577b2239cadface43069abb15d382ac337fdfba4be7edb5743b38a13abe3",
+  "target": "嘿！啊！啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4215365e2a4f26f26225807101da3f4c6c7b2f32b79903a61288adf81de8d79d",
+  "target": "珍妮特，我是弗兰克。如果你在的话请回话。珍妮特，你在哪儿？我们都在总部等你。给我们回个话，好吗？",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "59ab0b6a685ecd5f71fd77a6f3e92f7e29ab43109085f9196493e05968036280",
+  "target": "说。是吗？现在不方便。告诉猫鼬我们发现目标了！事情办完我再汇报。",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "395af9269e165db78416a74e1dac9ca38a61ad094f9e01046ad47d682b48a3c4",
+  "target": "嘿！出来。",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "118cf643c461dd95f47702b77c8e37ff4ca42745ade1a00dbc8f980560d572c0",
+  "target": "这次别让他跑了！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2e9daf8ba75bf16804e39da7a4dcc4f1c53e14bc877e85395b069bd7e9675228",
+  "target": "我要那把保险箱钥匙！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6f8cce02e7a986642598474d51f514aa44ea204c08e4944a5488fb9d92ce7f5a",
+  "target": "干掉他！",
+  "text_role": "dialogue"
+ },
+ "plage01.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "60a9a1ac104d781a4ae0dabca2f3638c37217150d4ecf593e4e856813fc64d0f",
+  "target": "你们这群白痴！他要跑了！",
+  "text_role": "dialogue"
+ },
  "plage01.int:DialogueManager4:Speakers#0/Sentences.4": {
   "disposition": "translated",
   "reason": "",
@@ -7,5 +142,113 @@
   "source_sha256": "ca1d8daf61f58f211e1c121b820d76b4221acd41e629e521a877722339c23add",
   "target": "你逃不了一辈子的，十三号！",
   "text_role": "dialogue"
+ },
+ "plage01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "faaf4e970b7949ce631b80d90490be30e9079429ad6061ac870b805c592e7b6d",
+  "target": "plage01",
+  "text_role": "other"
+ },
+ "plage01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "faaf4e970b7949ce631b80d90490be30e9079429ad6061ac870b805c592e7b6d",
+  "target": "plage01",
+  "text_role": "other"
+ },
+ "plage01.int:MessageTrigger4:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0ef17c0828eec5f1f73d9ea1236f3651ef1ce43416d037d63050f5a3bb5c020b",
+  "target": "要搜查尸体并拿走装备，从尸体上走过即可",
+  "text_role": "other"
+ },
+ "plage01.int:MessageTrigger5:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1afbb31051787f23fad910c5f0220fa1caf085f319b8ec5e050c96b48aae0bc8",
+  "target": "要恢复体力，在物品栏中选中医疗包并按“动作”键",
+  "text_role": "other"
+ },
+ "plage01.int:MessageTrigger6:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "41a2a1f3a35d4282809d61a902dcc84bd767ccae22162a114991ccdf1a35b9af",
+  "target": "瞄准敌人的头部，一枪就能将其击毙",
+  "text_role": "other"
+ },
+ "plage01.int:MessageTrigger7:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fedef36470564222d027837d3cf4a81748cb8b912285d43cef15687cf289378a",
+  "target": "要打开门锁：按一次“动作”键选中钥匙，再按一次使用",
+  "text_role": "other"
+ },
+ "plage01.int:Plage01CahuteKeyPick0:PickupMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af373ce56b3dbca95dd48497a8bd349016968a3adb92ce482974d47f35d5afd6",
+  "target": "急救站钥匙",
+  "text_role": "other"
+ },
+ "plage01.int:Plage0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a8bc41384b693e7901cbc661da0922b8f3cbf49901659dbd6643f0cb49eab8d4",
+  "target": "逃出急救站！",
+  "text_role": "other"
+ },
+ "plage01.int:Plage0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0c1339e3fc10885bc632d5a3b376a55b0f6fcf4fbd3f8764bed9c2c8efc7545a",
+  "target": "开着杀手的皮卡离开海滩",
+  "text_role": "other"
+ },
+ "plage01.int:Plage0:sClefPickup#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "66fcc3cd2d78445c1133c8c2f84755d6fae7ae597ffae41c7eaa085288421b42",
+  "target": "皮卡钥匙",
+  "text_role": "other"
+ },
+ "plage01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "10988fa4836dec393a0376acf36465d51ac6e9b64e826a1e4fb70687e4ef176d",
+  "target": "苏醒",
+  "text_role": "other"
+ },
+ "plage01.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "31a91ae13282148dfc108a78eb9be06b3b39542311a5fa7ce2f8c712e2da7cc2",
+  "target": "下床",
+  "text_role": "other"
  }
 }

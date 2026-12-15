@@ -2151,12 +2151,12 @@
   "text_role": "other"
  },
  "Engine.int:Pawn:NameArticle#0": {
-  "disposition": "translated",
-  "reason": "",
+  "disposition": "intentional_empty",
+  "reason": "no Chinese equivalent (article)",
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "cbf7f30004f3667cb093b3c7b55169a90e3f0044f6ea3ff93d3f75427a72e377",
-  "target": " ",
+  "target": "",
   "text_role": "other"
  },
  "Engine.int:Pickup:ExpireMessage#0": {

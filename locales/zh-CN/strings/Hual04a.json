@@ -8,6 +8,105 @@
   "target": "快，孩子！我们去找保险丝！",
   "text_role": "dialogue"
  },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7f5becec16b05074ac3252994b5bb19994c2492559db2cedc45430db5bc85736",
+  "target": "把这些小丑解决掉！我去通知琼斯！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e727942d796f31517e3a8e1e0aec1bc386add2479932be2422c760efddad317b",
+  "target": "在你后面！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "34ce43d655f403dc03d090bc40acda9f752815dd2d8a8b91d7632b1d76cb53cf",
+  "target": "这边！他们不会轻易放我们走的！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e7e3c396fad355130a63b060a1d364dd89cb56d4a5e54d0711b765124ab28d66",
+  "target": "咳！咳！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c65dfcf00fdcfd1de93113cdc2777da4c6a673bf369046ebac6e0b2dfb068da3",
+  "target": "安全了！琼斯在下面等我们！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "719a6863645268048905c87ec3805eae837d7762d942356a70e01ef9cdf7fa5d",
+  "target": "我们离开这儿！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7e4db37f3f1629f4e9f7500dbd209bdbad96de0e0350234c0cd7bfc2bb0431bb",
+  "target": "你听到了吗？",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d0335d68f7fdbfeec4d9dcec755fd2523d030f1bcd7ad48abd6439d03681ead9",
+  "target": "掩护我！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e0d74d7976742ab952725cb08d16df00d94346e1363cb1fc5ce15376385efd2b",
+  "target": "装上保险丝，发动这破玩意儿，我们赶紧离开这鬼地方！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dd34ae0eb1ff701633ad42488798a47404168bf41e17c7c737e956d4d5d02198",
+  "target": "过来，小子，我有个礼物给你！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9469d02a2a9a56349746354200e90d0af725399d7e40098a4afc558580ce56f6",
+  "target": "小心！",
+  "text_role": "dialogue"
+ },
  "Hual04a.int:DialogueManager2:Speakers#0/Sentences.0": {
   "disposition": "translated",
   "reason": "",

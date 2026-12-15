@@ -1,4 +1,121 @@
 {
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "11c03f1678f20ed74ef1c0233c3b6fea2b33a9e9be5bb1da458c6ca0275d02ba",
+  "target": "你那些 SPADS 太过卖力，会让我们付出惨重代价的，上校。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5338877d4b39136f687c09c3faf8090083f742590f04443b5dd351722c5d2cae",
+  "target": "让你们制服那些大兵，不是屠杀他们！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "24de481f5df8d5bfb2912ec91c144df1913d7786d125b17759640bdb12bc851e",
+  "target": "现在已经晚了。叫你的人把活干完……不留活口，明白吗？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7d88419f7b5c2196bff6b52a1c40e065917bf6c763957582f41e3c95fa76a467",
+  "target": "把他关在禁闭室里。我要知道谢里丹案中和他合作的所有特工的名字。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e7e67f5c3e5d399fbd3b235408560838e178275532f26e835e83283f68803fd0",
+  "target": "可那是您的命令，将军！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0aaeabd0c97e980223c5e859d37445017fbb6dbf36bb2f59bcffe8aab7f1a2ac",
+  "target": "包在我身上。那卡林顿呢？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager0:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a3477c32b147238f14bb26ab93484e3a4c0777541c850e7b9061502e29b32d8d",
+  "target": "他要是不开口，就把他的雪茄拿走，那老家伙自然会开口。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "309f8fc14e099c97a496a5f890e73b8c61598f080afa58638f47b1b28edd3d7b",
+  "target": "孩子，在 SPADS 你已经没什么需要证明的了。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "aea29745e8440e456a49542393886ba124c3038b01aaddf453b5f617366b2dcb",
+  "target": "我有一个顶级的英雄任务交给你！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e87d520022a3428158943266bb14878e166c1ddaf54dfd90b8a6d39ffa9f4d85",
+  "target": "斯坦德威尔！我要求立即释放我！斯坦德威尔！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "de3d2ba2ebb1fd89483d8e5c507c15cd287d9059c75b7ecfc67bee8b4dfed408",
+  "target": "嘿！那边那个，把我的雪茄拿来……就在桌上！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e7177165c5ab9853d681fc35891de0cf869e6407ba101f6645ac7f92534f45fd",
+  "target": "嘿！你听到没有，小子？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c8bedcc57637c1b92c0690a769e1267fd85217a7f1eeca7610d8ebd55bbba25f",
+  "target": "谁来把我那该死的雪茄拿过来？！",
+  "text_role": "dialogue"
+ },
  "hual02.int:DialogueManager2:Speakers#0/Sentences.4": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +123,132 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a4eb34b507f2fdfd83864f66e84d3ab1aba9742016fe4e821c36a98773089a2d",
+  "target": "我得审问一下这个人……",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "35219a06696cc8b49ada6feb9a3c7f7e8d6f40d824314fc309c8f6b3822ad720",
+  "target": "闭嘴，卡林顿！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager2:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1288f4f7736ec426e10e2368753ef32f3158a2f0652045f2a4c547afac241626",
+  "target": "他们为什么把我塞到这里来？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "64e3c094ab863b37cafca21dd5173c8db5c2712cc40985c7e7bc340e33c619af",
+  "target": "出了点意外，我就知道这么多。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f9466c8f6d07659b2d142d3445e05d0c132b967faceb1e93b1284e2df133c9c3",
+  "target": "闭嘴！这玩意儿我弄不好……啊啊！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "995054d80beece8e8b4517e9073713ce127ef752cf96e87fcc460c7271fc4a92",
+  "target": "闭嘴，让我想想！这整个基地都乱七八糟的。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b73b905484618c00c81840fb5651917bd3a815c39ed93093e54e4dc759aebe8c",
+  "target": "杰克……",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "721ba25dbec8540b23dfe913e4383bab60c3459250540ce43e11a62233c52278",
+  "target": "闭嘴。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6be44462aa44e1af2fd638e155fd089a489bf7d1f62d274ecb908676fceb35d7",
+  "target": "嘿，麦考尔为什么总戴着那副墨镜？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc5af1f803fd636e3e9aae02bfe295d706c9f23e3f710db47e8c544b3148fc6e",
+  "target": "我听说有个 SPADS 骂过他笨蛋，然后……",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea719f8e73141aa771edd6d2f21b51e3bb3b727dfbbb4403b3fb1948db329f38",
+  "target": "麦考尔真把他关进平岩精神病院了？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ee9ccf6ea87f4776c9c9afbf1e33588b9550464f58ac0e51c0b7695df8e1a650",
+  "target": "抱歉，我只是有点紧张……",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager3:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d",
+  "target": "什么？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a083341119755eee444439f0e05c2889be69ede7991327c29f1ce0a9afdeb26f",
+  "target": "怎么样，卡林顿……没那么神气了吧？哈！哈！哈！",
   "text_role": "dialogue"
  },
  "hual02.int:DialogueManager5:Speakers#0/Sentences.0": {
@@ -26,6 +269,96 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd9b8e680471bd873fca8a5fd8a325b3ebfcded47a80558c236b0e935d074c68",
+  "target": "救命！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d565ae025428809bdbcd689c52c2442bdb632f8f3dacf70614c2d4da88b2b39d",
+  "target": "这边！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9469d02a2a9a56349746354200e90d0af725399d7e40098a4afc558580ce56f6",
+  "target": "小心！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.13": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "590797bb01d00dcebe55422b355bfe64561fc3fe37714221d2c82aed4c12e03b",
+  "target": "出口，这边！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.14": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "75745792ebaf386ad26d264a838086631d52cb412a21b00f8d26913b68b831af",
+  "target": "这是你的高频发报机。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.15": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f38f5c30342261ab5af4869dff7938966ecb954e1e1a121d26b2d456a44ad953",
+  "target": "快点，他们会回来的。",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5c980f51be813d6b8dbda2edeba59ac19b40acfd30ce79d8643d932e7a10d2b4",
+  "target": "看看这个蠢货！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.17": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e0154383e06b00809c7fd78a4b8dd5aac77b028172498cf12e659b475998c9b0",
+  "target": "我们来收拾他！准备好了吗？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.18": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd12e3de40de05a5c814655dd77e68e63f0444373b9124ded3818c9c2b11e7d1",
+  "target": "准备好了吗，孩子？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.19": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "87c12b7f95251181d46cdbd741171ef5ee01d4b4970aad940f18b370a1769607",
+  "target": "嘿，跑腿的！过来，我又要撒尿了！",
+  "text_role": "dialogue"
+ },
  "hual02.int:DialogueManager5:Speakers#0/Sentences.2": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -35,6 +368,33 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.20": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "462164a0645e1ed27e1b1970082fe070d84b343179217a59cfc2d788999c225e",
+  "target": "干得好！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.21": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d0335d68f7fdbfeec4d9dcec755fd2523d030f1bcd7ad48abd6439d03681ead9",
+  "target": "掩护我！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.22": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7f70e2d8381eb9eb0671481d287bef73e1438634145178272e8bce274f0f8ed0",
+  "target": "啊啊！我中弹了！",
+  "text_role": "dialogue"
+ },
  "hual02.int:DialogueManager5:Speakers#0/Sentences.3": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -42,6 +402,60 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f3a48aca8ce1306e5a0c3f7818e62487c6b62a05e7c1e8fc17e82f7438bb786",
+  "target": "我是在做梦吗……？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "890eb17953576f4dc30b27464c7a5a26bb352ca06bb0f31f90e5dbca00f22660",
+  "target": "天哪！真不敢相信……",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "51b479d48bd3b7b787395c2c45096dec779aa9d99b3bf48941b086ba9c0ed412",
+  "target": "我最得力的手下，竟然还活着！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0efb1e14266c0068a9beae80c0abcc688ba6feaa03058c14717a0fc4ec9c3fec",
+  "target": "琼斯……听得到吗？什么？你说失忆是什么意思？",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3b354d7c48412b5c03e0e41d16213efd53479cbad5ac5b069b390594ffe2566d",
+  "target": "啊！我的雪茄！",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager5:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "89a41c20522556040edd277515ab0d5ca3f9619d8a3bd4ae320c3050d8a1423a",
+  "target": "基地后面有一条滑雪缆车。",
   "text_role": "dialogue"
  },
  "hual02.int:DialogueManager6:Speakers#0/Sentences.0": {
@@ -60,6 +474,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3c18e83f7a48b974ad0eabc0298450072dd84da279b5324123e04bfadb16b5c3",
+  "target": "我要宰了他！",
   "text_role": "dialogue"
  },
  "hual02.int:DialogueManager7:Speakers#0/Sentences.0": {
@@ -98,6 +521,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "hual02.int:DialogueManager7:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cad2454516d4e68243c0c7d0ddc8c4e1e0f5861efbb1c8c5ac33aedabf952823",
+  "target": "什么？他还活着！",
+  "text_role": "dialogue"
+ },
  "hual02.int:DialogueManager8:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -125,6 +557,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "hual02.int:DialogueManager8:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "70fc33a32739bbe1154a06ec7832685ccb6eb6c8904d0baa7f4bfaea8297d896",
+  "target": "十三号？！",
+  "text_role": "dialogue"
+ },
  "hual02.int:DialogueManager9:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -132,6 +573,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "hual02.int:DialogueManager9:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b3251536df294f8a48a07559ba05405c68ba0bdcd9ef2539724e1e1d798858c5",
+  "target": "我永远也查不出自己的真实身份了……",
   "text_role": "dialogue"
  },
  "hual02.int:FullMedPick8:PickupMessage#0": {
@@ -206,6 +656,42 @@
   "target": "卡林顿将军死了",
   "text_role": "other"
  },
+ "hual02.int:Hual3:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7cd1bcd895f9edef424b1739b2fcf3eebedc88980221b2b934ebd3d824784b5e",
+  "target": "救出卡林顿将军",
+  "text_role": "other"
+ },
+ "hual02.int:Hual3:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f90160c064897450bfc79c987ebe820faa0fe81e3070ef26c5a79de13fd690ab",
+  "target": "偷听谈话",
+  "text_role": "other"
+ },
+ "hual02.int:Hual3:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1c1d04ffc37f450586f3ee391688ca4958ecf81dd9c4514790db79835111fb70",
+  "target": "找到卡林顿将军的牢房",
+  "text_role": "other"
+ },
+ "hual02.int:Hual3:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9137a2ae8aebd7e6d05898b34c82fd51f5b6051575dffe4ed9d41b3217cd1721",
+  "target": "护送卡林顿到出口",
+  "text_role": "other"
+ },
  "hual02.int:Hual3:Objectif#0/GoalText.4": {
   "disposition": "translated",
   "reason": "",
@@ -215,6 +701,33 @@
   "target": "卡林顿将军不能死",
   "text_role": "other"
  },
+ "hual02.int:Hual3:TexteDuBriefing#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "42e84a2d2fb51b39b91a6f9837c65dcaf330cb687b4180722a8bc8670de039b4",
+  "target": "卡林顿将军被关押在瓦尔帕军事基地，主角的任务是潜入基地救出这名囚犯。控制基地的雇佣兵一旦察觉任何异常就会处决将军，完成第一个目标后，主角必须护送将军到基地出口。",
+  "text_role": "other"
+ },
+ "hual02.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dae0e29e6fdc5340e1138f1f049e648fe06b3a2b91c1707513f23443752f08db",
+  "target": "hual02",
+  "text_role": "other"
+ },
+ "hual02.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dae0e29e6fdc5340e1138f1f049e648fe06b3a2b91c1707513f23443752f08db",
+  "target": "hual02",
+  "text_role": "other"
+ },
  "hual02.int:MedPick5:PickupMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -222,6 +735,42 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "hual02.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "278ddf2021ad87dc631b64d551c8a7cf28c724b003d3cc0ac72d754860d02de8",
+  "target": "监控室",
+  "text_role": "other"
+ },
+ "hual02.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "19e17961fd4d0963c9baa42189b2b98122020f85736d6b7453846d1d7bd9e6f6",
+  "target": "地图开始",
+  "text_role": "other"
+ },
+ "hual02.int:XIIISaveGameTrigger2:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e5309a1193fbca780e99827cc7cd9f134c9fea08d1ae41720a0db308670bca76",
+  "target": "麦考尔的办公室",
+  "text_role": "other"
+ },
+ "hual02.int:XIIISaveGameTrigger3:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f5488b2a447621da3f6cffe1a7028bbc36f30fc257ce5064346b6cee6b1f0313",
+  "target": "通风管道",
   "text_role": "other"
  }
 }
