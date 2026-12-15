@@ -30,7 +30,7 @@ LOCALE = ROOT / 'locales' / 'zh-CN'
 DIST = ROOT / 'dist' / 'XIII-Classic-CN'
 BACKUP_DIR = 'XIII-CN-Backup'
 
-TOKEN = re.compile(r'%[-+ #0-9.]*[a-zA-Z%]|%\w+%|[|@]|\\n')
+TOKEN = re.compile(r'%\w+%|%[-+#0-9.]*[a-zA-Z%]|[|@]|\\n')
 SENTENCE_END = re.compile(r'[。！？!?]')
 
 

@@ -1,4 +1,13 @@
 {
+ "Plage00.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f8e49fb252d2980788d76297329dfa824b220385589340dcd9a36bd56f479a2d",
+  "target": "我什么都想不起来……",
+  "text_role": "dialogue"
+ },
  "Plage00.int:DialogueManager13:Speakers#0/Sentences.3": {
   "disposition": "keep_source",
   "reason": "empty in the source",

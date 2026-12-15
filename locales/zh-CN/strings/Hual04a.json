@@ -1,4 +1,58 @@
 {
+ "Hual04a.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0276365a76357066ede1849f2c418503e6022e6bd9f68e19cc08f6bd6ebc8dea",
+  "target": "快，孩子！我们去找保险丝！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5082a9082a8ddb9d1dd53d55f60953093b5059f7a47bb220137a7edcf084e28f",
+  "target": "嘿！有人见过储藏室的钥匙吗？",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0cbf0d008b3a0813ffc3b3421500540450de64236ccd341c13110e2f6c10db53",
+  "target": "在奥尼尔那儿！",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "edcfb440c1e45ddd3638d3b2373a081de7513f3d44c64d57a5275329b435eb82",
+  "target": "那该死的保险丝在哪儿？",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "93ef49d218af3fc5a906b12f591f08784e7d82ba8db738cca479dd307163fd28",
+  "target": "总有办法启动这玩意儿……",
+  "text_role": "dialogue"
+ },
+ "Hual04a.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "43aa5666864eb85286db03f40a3c10638067baf9a5880c62a433a10ab9d3a5e6",
+  "target": "是的，办妥了。那些尸体很久都不会被人发现。虽然西德尼那个蠢货想把他们埋在雪里！",
+  "text_role": "dialogue"
+ },
  "Hual04a.int:Hual04a1:MessageGameOver#0/.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +60,114 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:MessageGameOver#0/.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d39e07a588d67fb692d48adce8c906cc954385395197f9c298848efca83deef",
+  "target": "卡林顿将军死了",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0b104667d1f0ea77e0ba2dd05b373b97f135fc0756f9ebe65e718073ee060727",
+  "target": "乘坐缆车离开基地",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c485196949430ef46317536feed91991d33f8f5dd09ddd70601abb8bb8227066",
+  "target": "卡林顿将军不能死",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bf70ae6a02c3877b04a1a677cbef028dd936da4a8a6955d3604be38c16ac3311",
+  "target": "找到保险丝，让缆车恢复运行",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "787b6bf491ea8e535676d9e7e61687f6d254dd1dff01cf51b54d9364341a565c",
+  "target": "把保险丝装进断路器",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d9d7d5530a5bd154ef96f823afd4be52c51e5ca7ebfda6892862092f06da82d",
+  "target": "启动缆车",
+  "text_role": "other"
+ },
+ "Hual04a.int:Hual04a1:Objectif#0/GoalText.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dad421cd298cdc152452cb56ff71a6457cc5ca9870ffc9a1b09ec773d3f1365d",
+  "target": "到缆车车厢前与卡林顿会合",
+  "text_role": "other"
+ },
+ "Hual04a.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a920da602a5ce81405f6b2d7a78e7a306d5bb2627e57a03ac03327025c9f10a4",
+  "target": "hual04a",
+  "text_role": "other"
+ },
+ "Hual04a.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a920da602a5ce81405f6b2d7a78e7a306d5bb2627e57a03ac03327025c9f10a4",
+  "target": "hual04a",
+  "text_role": "other"
+ },
+ "Hual04a.int:MessageTrigger0:TriggeredMsg#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dd2ec8ee619a1a1a7d6a5c5739bd06dcb72b1c0751e18e193998b29bcc8b257e",
+  "target": "你没有保险丝！",
+  "text_role": "other"
+ },
+ "Hual04a.int:Porte11:LockedMessage#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "75124fa50759de4779ab5d466e2896c2c2b84eee412a10ec5590177ddb34e020",
+  "target": "这扇门锁着",
+  "text_role": "other"
+ },
+ "Hual04a.int:XIIISaveGameTrigger1:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f5a2469a3318ed35171d2dde17e3a60d9d8678f88d5c395f10626ac28870199",
+  "target": "瓦尔帕 04a",
   "text_role": "other"
  }
 }

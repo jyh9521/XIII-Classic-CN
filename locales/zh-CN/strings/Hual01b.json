@@ -1,1 +1,299 @@
-{}
+{
+ "Hual01b.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed717252edbed1e6d0a591d20cc719a334a975acaf8370b0f878347447e29508",
+  "target": "第二辆卡车呢？",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a78646e4cdf18d4fa757473bae54902758846b22f86470f6baf0cd0cffad24a9",
+  "target": "算了！让他们自生自灭吧！",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager0:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9b77b893b5e9676aa1e1348701c0f6534bf114943f84b82cdd63b0f07c18e2a6",
+  "target": "它就在我们后面！要我去看看吗？",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7db9b3c479739cf621a6720a55aa328d25d2e3c13782377a0a3ab4333c5cf543",
+  "target": "说好的悄悄进去呢！真有必要干掉那么多人吗？",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "25f1f2ed35eb1a14039a7b381b78439f910b38f5cbad66bd7d938a5664451faa",
+  "target": "就为了看守卡林顿那老家伙的牢房……",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47fcb077a165a2e254bd6f7f64d09e5ca208c85b175ec243bd15ba919b4e74d4",
+  "target": "别问我……麦考尔上校疯了！",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "221fad0cbe06f6a300087ef87b5b2957947cff5c682fbeebf3a18f53d8149690",
+  "target": "别小看他，他是只老狐狸。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7db9b3c479739cf621a6720a55aa328d25d2e3c13782377a0a3ab4333c5cf543",
+  "target": "说好的悄悄进去呢！真有必要干掉那么多人吗？",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "25f1f2ed35eb1a14039a7b381b78439f910b38f5cbad66bd7d938a5664451faa",
+  "target": "就为了看守卡林顿那老家伙的牢房……",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47fcb077a165a2e254bd6f7f64d09e5ca208c85b175ec243bd15ba919b4e74d4",
+  "target": "别问我……麦考尔上校疯了！",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "221fad0cbe06f6a300087ef87b5b2957947cff5c682fbeebf3a18f53d8149690",
+  "target": "别小看他，他是只老狐狸。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager3:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d394875a33279993a49403944facc45be110f2fdf00d9ec45d288dd2b85e539a",
+  "target": "打开箱子，开始整理武器！",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager3:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "efa153ce96783f413ec555db3cadb5b4a6a89a24311832a1af827f2d0007ee5d",
+  "target": "一小时后装车，动作快点！",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager4:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a3b55f806fda183b560de9801f5c70e1fca6c8dd022ffd93ceda86c39161022e",
+  "target": "去屋顶，你应该能找到进去的路。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e41a26d53abb4f0c9da78decb18f3ae816a30818e4bed07ca8081d1f36fc9ac6",
+  "target": "关掉 4 台主发电机，它们给那些梯子通着一万伏的电。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e0edc63af658e661e4dce581ad0e70a4ba2ff887f18230335c6b714ac2b052b",
+  "target": "地图显示悬崖上有一条通风井，用你的钩索下去。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager5:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a3b55f806fda183b560de9801f5c70e1fca6c8dd022ffd93ceda86c39161022e",
+  "target": "去屋顶，你应该能找到进去的路。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager5:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e41a26d53abb4f0c9da78decb18f3ae816a30818e4bed07ca8081d1f36fc9ac6",
+  "target": "关掉 4 台主发电机，它们给那些梯子通着一万伏的电。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e0edc63af658e661e4dce581ad0e70a4ba2ff887f18230335c6b714ac2b052b",
+  "target": "地图显示悬崖上有一条通风井，用你的钩索下去。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a3b55f806fda183b560de9801f5c70e1fca6c8dd022ffd93ceda86c39161022e",
+  "target": "去屋顶，你应该能找到进去的路。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e41a26d53abb4f0c9da78decb18f3ae816a30818e4bed07ca8081d1f36fc9ac6",
+  "target": "关掉 4 台主发电机，它们给那些梯子通着一万伏的电。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e0edc63af658e661e4dce581ad0e70a4ba2ff887f18230335c6b714ac2b052b",
+  "target": "地图显示悬崖上有一条通风井，用你的钩索下去。",
+  "text_role": "dialogue"
+ },
+ "Hual01b.int:Hual01b0:MessageGameOver#0/.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4d8f0487dd45c0536d42f0c8a03cf1afd5bcb887eae9ff0e6c5dfcdccbefaf91",
+  "target": "一名 SPADS 拉响了警报：卡林顿将军已被处决！",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3e1b73978d596a9bd9f460092bb3c1b5f0a76ae3d006580147917ba89a40074a",
+  "target": "阻止 SPADS 拉响警报",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4d7dca069613b6d0cec04a62d0b933875f8e00106965e03b9356efabe2439fad",
+  "target": "找到通道并潜入基地",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "617e3e514b6b07ceb63ac6c11bfd71a8449faab8fb334d0b68f6d0998dc2cd97",
+  "target": "关掉 4 台发电机",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c9e4199de853b6022b20e8c73b1d61d53099d3c9fe3b6e4b104df2912feeae59",
+  "target": "还剩 3 台发电机 ",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d945f4fbffee5d26eea7daa55cc742bc9baf6b0e759e55daaa1971568f18b98c",
+  "target": "还剩 2 台发电机 ",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "88e0af79257c510687e11afdbe75bf20fcca6b73b3181cfa1262d86a36b5b030",
+  "target": "还剩 1 台发电机 ",
+  "text_role": "other"
+ },
+ "Hual01b.int:Hual01b0:Objectif#0/GoalText.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c393430701637b9fd3bf1e590cb39992d922f99a0f819357c4ea0310dd83f21",
+  "target": "梯子已断电，你可以上屋顶了",
+  "text_role": "other"
+ },
+ "Hual01b.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4ca8ef1a9b200e33baa65ee1fbc570ead68af80a1ec346543e78dda3878a7363",
+  "target": "hual01b",
+  "text_role": "other"
+ },
+ "Hual01b.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4ca8ef1a9b200e33baa65ee1fbc570ead68af80a1ec346543e78dda3878a7363",
+  "target": "hual01b",
+  "text_role": "other"
+ },
+ "Hual01b.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "31c27aa01a96a86901b45a48ffd31dfd1af76df8f4bbaad8a06c356559b5a4fa",
+  "target": "瓦尔帕 01b 开始",
+  "text_role": "other"
+ }
+}

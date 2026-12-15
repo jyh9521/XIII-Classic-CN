@@ -1,1 +1,20 @@
-{}
+{
+ "SSH101b.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5fe91ce98422be9472b0903cd27e095a3e88ed0446ac36cb21ab3c0d3ae9717d",
+  "target": "他们在等卡尔文·瓦克斯下令进攻！",
+  "text_role": "dialogue"
+ },
+ "SSH101b.int:SSH101b0:MessageGameOver#0/.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c573ab6a8231579ba9652c2b6dac194cfdef8fab24970bfad8942ed58e1bed5",
+  "target": "你杀死了无辜的人",
+  "text_role": "other"
+ }
+}

@@ -1,4 +1,166 @@
 {
+ "Bateau01.int:DialogueManager0:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2b4ba2419a69a4aada0bc21f6e22a94865561b04b92424dc07510ab74d473465",
+  "target": "说曹操曹操到。杰森·弗莱！我们的国家英雄！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager0:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "85738384e5209de615762c31107e6491187a22966f3675706cbd9ceec9c61ae3",
+  "target": "非常荣幸。",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6ce9411beb1781c3dd2155bb6c09ad0e616f41f10c299bd28058bc207f94a440",
+  "target": "啊！他来了！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "72749d0e37f65f4dcf9ef776b7279f68336c47927a00a43151db063209ad696b",
+  "target": "嘿，你的礼服呢？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1fc1f06416e295eb0c2e9ea157562178d6e638d3a447097dbfcb42e84555827a",
+  "target": "啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.11": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3d0002cbb148de3000676a1aaa508ff2e016879071730d367614cdeb8bd241ba",
+  "target": "那边！快看！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.12": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "944be8d1862c73fe37fd8452aba2fe388fde6196e920fed0761afbf16d83a41a",
+  "target": "蹲下，我什么都看不见！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.13": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ab15436d8f1bd05bfab41949e2a424e0b36c82f2e4b890463fac2de3ed8e143",
+  "target": "太棒了！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.14": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1b1aaf4e9b4f8e2794638fba16d7f5045e27a2f31f2256ffd222d46a4ee88051",
+  "target": "嗯……我见过更好的……",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.15": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a7d6d3e8888a86b41c710f1d44c43d9ec7a4f97dce4f1ec3c0fb124ca0188de",
+  "target": "哇！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a7d6d3e8888a86b41c710f1d44c43d9ec7a4f97dce4f1ec3c0fb124ca0188de",
+  "target": "哇！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "718781aaa6520d3bdfed8c58c6a90bc090ad0d5429d22aab6d36d5a5958d7814",
+  "target": "沃利去哪儿了？他得来看看这个！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a7d6d3e8888a86b41c710f1d44c43d9ec7a4f97dce4f1ec3c0fb124ca0188de",
+  "target": "哇！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "030c5f64716406eafcbca4590ed3953b92fd380313b44fc4a0b1eaa0ef507d5d",
+  "target": "你好，弗莱。我们终于在更好的场合见面了！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "35ec3e6693c296d2e93a6d2b80d4fb068aae3f18a4d04b7ff990f9acaeaf529f",
+  "target": "嘿，弗莱！你何不去把他找来？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ad6be592cea33f3f1f482124d2a6e8c209f2c53da187b2b82c9da26ffd693f2f",
+  "target": "太壮观了！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8ca29f3b199467ecf5ca15c903a1b7da60851a9e02301ff538e8bb3f689c6fba",
+  "target": "大家，我们去船头吧！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager1:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4907ee25d9f6991a18c21fdb1eeceb76f3ad3b480bda4eeaa647adffa5e1a3ae",
+  "target": "快来！",
+  "text_role": "dialogue"
+ },
  "Bateau01.int:DialogueManager1:Speakers#0/Sentences.9": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +168,42 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc3e89a738ffebea752bcde94a0dcd074e4207d88da5162f87749efd00a22191",
+  "target": "呜……呜……呜",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a4edf8de50ab0a16b9c439beba53a00e87b1173039b6771a388bd6e5c492cc61",
+  "target": "求你了，沃利，把儿子还给我！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b76e148c2984ce392cb7845a0311bd7dc5dd39eef95a59a2b565b8fc7c4f1885",
+  "target": "啊！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc3e89a738ffebea752bcde94a0dcd074e4207d88da5162f87749efd00a22191",
+  "target": "呜……呜……呜",
   "text_role": "dialogue"
  },
  "Bateau01.int:DialogueManager2:Speakers#0/Sentences.4": {
@@ -44,6 +242,24 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "313f4943dd8a0433e2ee8dadf1dd5f9f1197f4e26c9b8098cbb4e473568f8140",
+  "target": "我们说好了的，金。",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager2:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "880bd74f1971e22e0970070d7989e7d172bfc55c0264cd052395e01e100c2b82",
+  "target": "你有机会除掉 XIII！为什么没动手？",
+  "text_role": "dialogue"
+ },
  "Bateau01.int:DialogueManager4:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -51,6 +267,33 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager4:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4f644dc9963bc0ee1090880927ff8bfb2db23df3ce89107d554df4cd0ab5b6ac",
+  "target": "请和我的客人们一起吧，他们都迫不及待想见你！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager4:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "42d082fff4b2c19aa5e4aa7dfb659494a33e0f6fdab561b68284088aa0f962db",
+  "target": "别告诉我你觉得无聊！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "52cc5e432c2fefa917a14038b9f8e3208ced254ec0f90847caf5a996083dcb42",
+  "target": "我马上就来。",
   "text_role": "dialogue"
  },
  "Bateau01.int:DialogueManager5:Speakers#0/Sentences.0": {
@@ -107,6 +350,150 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "Bateau01.int:DialogueManager5:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "49c977b46e51fb1ab1b37c4a94b3f73468f814a2ae5440bf1c671a9b0b0436f7",
+  "target": "弗莱先生，烟花不合你的口味吗？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "740ecb18a1401faa826bd32e9bd835baeab234fe76273b8d7293a2f169035de5",
+  "target": "嘿！弗莱！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bf5b3e6cf192509ef444eb08120e6b80c34f703fd6091dd97d4b1252e4c62d44",
+  "target": "觉得我这身新制服怎么样？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5436f9db81a2f629fa3e8e32708ca93b0d7536966d32c70824fb16b9fa9d8788",
+  "target": "嗯",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d107d96af5773a0aad98c0cb9bc6ac2569e0da7ec2e09cb91bdf5cd5d83cf154",
+  "target": "怎么样？ ",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c7641aefc891cd79c98d294d8404f1dc42e1a9ce8e5bf2b08cfa8392bb6deae4",
+  "target": "我知道……",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9f953013e1dd488008b7ad90e5d4e1b6fa2337db2df278c4eb92ddb568031af8",
+  "target": "你怎么了？剃须刀丢了？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.5": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c7641aefc891cd79c98d294d8404f1dc42e1a9ce8e5bf2b08cfa8392bb6deae4",
+  "target": "我知道……",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5824913ebbd35b7a20ef114c820b5bfc59709e1d7c743cbd83e92f81f545a01",
+  "target": "卡林顿急着要跟你谈谈，去见他吧。然后我也有几句话要跟你说……  ",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.7": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e77db359c8a06747097841c12293e8dc24c8153f52309e07785f8dd1facc21fd",
+  "target": "宝贝，你真是火辣！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "73b7e4aa9687f6c6f9268fbe8e218b6e16d8da74730c13c26d7b4332b079cce8",
+  "target": "而且还挺幽默！",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager6:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "25469b6c7705bbf9f92691e9296485c46dc2a2e67ad2a605b5f6d6b8ed6b75be",
+  "target": "没兴趣，嗯？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager7:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b609735201370a971c19dfed7f1ed843144777e0357064cc664ec4063dae6adb",
+  "target": "这里是猫鼬……重复……这里是猫鼬……",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager7:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7ac72826833b380db3d354154545b27d16ef9d43dc064ac7183ba7d57708442e",
+  "target": "一号！收到吗？",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager7:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "40bb8f30574e6e2d0be3a16f122f7981f8aa41ba4714faefa4daf2f7be5d4562",
+  "target": "一号收到！听得很清楚……",
+  "text_role": "dialogue"
+ },
+ "Bateau01.int:DialogueManager7:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c510cc02bbb7cb313391f2fc16b66e79a48326626e3d7593a059e9d5f2f9996d",
+  "target": "你看得见他吗？一号是谁？告诉我！快！",
+  "text_role": "dialogue"
+ },
  "Bateau01.int:DialogueManager7:Speakers#0/Sentences.4": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -115,5 +502,59 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "Bateau01.int:LevelInfo0:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07ecdadd531edc090075588d298a81da9f2978a0ddb67760a22ab7bd2f428999",
+  "target": "bateau01",
+  "text_role": "other"
+ },
+ "Bateau01.int:LevelSummary:Title#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "07ecdadd531edc090075588d298a81da9f2978a0ddb67760a22ab7bd2f428999",
+  "target": "bateau01",
+  "text_role": "other"
+ },
+ "Bateau01.int:Map17_Epilogue0:MessageMissionSuccess#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b66813ada2a248a04d7d167b8297a5b63e59841d2ff8bc963fd8366a2a8b8d16",
+  "target": "未完待续……",
+  "text_role": "other"
+ },
+ "Bateau01.int:Map17_Epilogue0:Objectif#0/GoalText.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f7d181f8f69c70051c8fb69aa29a6cef45aab650fe7e31fdfa2149a37c55b5ce",
+  "target": "找到沃利·谢里丹",
+  "text_role": "other"
+ },
+ "Bateau01.int:XIIIDocumentPick0:Information#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f8b03273f4f85a8657ff8fbddea246c6b856bb4138828ef671f34f88c03fa488",
+  "target": "关于一号的一些情报",
+  "text_role": "other"
+ },
+ "Bateau01.int:XIIISaveGameTrigger0:SaveDescription#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "44d1937ca131c48531462989353c94b5792e5b067895d898b7ae5ed3d9e11503",
+  "target": "船 01 - 开始",
+  "text_role": "other"
  }
 }

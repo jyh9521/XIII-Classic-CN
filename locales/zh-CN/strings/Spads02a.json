@@ -1,4 +1,22 @@
 {
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager0:Speakers#0/Sentences.8": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
  "Spads02a.int:DialogueManager4:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -24,6 +42,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Spads02a.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b356a126e4318643dbf54db33635cfdeb6f432960fe14752ab6caeec04b5dbfe",
+  "target": "哦。",
   "text_role": "dialogue"
  },
  "Spads02a.int:DialogueManager4:Speakers#0/Sentences.5": {
@@ -69,6 +96,24 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIISaveGameTrigger2:SaveDescription#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+  "target": "1",
+  "text_role": "other"
+ },
+ "Spads02a.int:XIIISaveGameTrigger3:SaveDescription#0": {
+  "disposition": "keep_source",
+  "reason": "same in Chinese (name, number or code)",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+  "target": "2",
   "text_role": "other"
  }
 }

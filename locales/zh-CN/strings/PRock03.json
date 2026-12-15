@@ -53,6 +53,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "PRock03.int:DialogueManager10:Speakers#0/Sentences.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e",
+  "target": "阿莫斯 第二检查点",
+  "text_role": "dialogue"
+ },
  "PRock03.int:DialogueManager11:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -566,6 +575,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "PRock03.int:DialogueManager23:Speakers#0/Sentences.10": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
  "PRock03.int:DialogueManager23:Speakers#0/Sentences.2": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -737,6 +755,33 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "PRock03.int:DialogueManager3:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8fd34584d0f946e9e43decfaf867a6352eedda7779fb94cec20b8cbd77929922",
+  "target": "啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "PRock03.int:DialogueManager4:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8fd34584d0f946e9e43decfaf867a6352eedda7779fb94cec20b8cbd77929922",
+  "target": "啊啊啊！",
+  "text_role": "dialogue"
+ },
+ "PRock03.int:DialogueManager6:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d84d1c266529dbc41c2acb957a28ae3321fec9e0e2b29dc04b69f609595ca6c2",
+  "target": "嗯？",
+  "text_role": "dialogue"
+ },
  "PRock03.int:PRock0:MessageGameOver#0/.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -753,6 +798,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "PRock03.int:PRock0:MessageGameOver#0/.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c573ab6a8231579ba9652c2b6dac194cfdef8fab24970bfad8942ed58e1bed5",
+  "target": "你杀死了无辜的人",
   "text_role": "other"
  }
 }

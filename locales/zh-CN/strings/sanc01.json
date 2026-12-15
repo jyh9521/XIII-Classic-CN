@@ -8,6 +8,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "sanc01.int:DialogueManager5:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "507c9eb8defca483e93f00c80d09f58fcd8bbf0759b909701eb890f864ad6699",
+  "target": "你们把他的尸体怎么了？",
+  "text_role": "dialogue"
+ },
  "sanc01.int:DialogueManagerRandom1:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",

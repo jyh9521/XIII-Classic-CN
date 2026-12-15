@@ -1,1 +1,11 @@
-{}
+{
+ "plage01.int:DialogueManager4:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ca1d8daf61f58f211e1c121b820d76b4221acd41e629e521a877722339c23add",
+  "target": "你逃不了一辈子的，十三号！",
+  "text_role": "dialogue"
+ }
+}

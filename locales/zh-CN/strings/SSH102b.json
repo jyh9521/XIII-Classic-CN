@@ -26,6 +26,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "SSH102b.int:DialogueManager2:Speakers#0/Sentences.9": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
  "SSH102b.int:Explosif1:LockedMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",

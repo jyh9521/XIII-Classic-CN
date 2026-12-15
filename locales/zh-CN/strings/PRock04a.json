@@ -17,6 +17,15 @@
   "target": "",
   "text_role": "other"
  },
+ "PRock04a.int:PRock04a1:MessageGameOver#0/.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c573ab6a8231579ba9652c2b6dac194cfdef8fab24970bfad8942ed58e1bed5",
+  "target": "你杀死了无辜的人",
+  "text_role": "other"
+ },
  "PRock04a.int:explosif4:LockedMessage#0": {
   "disposition": "keep_source",
   "reason": "empty in the source",

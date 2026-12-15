@@ -89,6 +89,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "sanc02b.int:DialogueManager6:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d284cc096d19ab0b82f7f7f24f3d184de92808a169618db62f9c29fd25398a3",
+  "target": "先生们，别让自助餐久等了。",
+  "text_role": "dialogue"
+ },
  "sanc02b.int:Sanc02b0:MessageGameOver#0/.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",

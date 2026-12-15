@@ -1,4 +1,22 @@
 {
+ "Kello01a.int:DialogueManager10:Speakers#0/Sentences.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "Kello01a.int:DialogueManager1:Speakers#0/Sentences.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
  "Kello01a.int:DialogueManager7:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +24,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "Kello01a.int:DialogueManager8:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "abd8a4b3b44958bc50d8e2981c8d3888a71ef2d5102f14dff430929db2ce6e98",
+  "target": "赶在他之前找到那个女孩。",
   "text_role": "dialogue"
  },
  "Kello01a.int:DialogueManager9:Speakers#0/Sentences.0": {

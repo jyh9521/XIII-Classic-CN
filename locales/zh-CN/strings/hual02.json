@@ -179,6 +179,15 @@
   "target": "",
   "text_role": "other"
  },
+ "hual02.int:Hual3:MessageGameOver#0/.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d39e07a588d67fb692d48adce8c906cc954385395197f9c298848efca83deef",
+  "target": "卡林顿将军死了",
+  "text_role": "other"
+ },
  "hual02.int:Hual3:MessageGameOver#0/.5": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -186,6 +195,24 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "other"
+ },
+ "hual02.int:Hual3:MessageGameOver#0/.6": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d39e07a588d67fb692d48adce8c906cc954385395197f9c298848efca83deef",
+  "target": "卡林顿将军死了",
+  "text_role": "other"
+ },
+ "hual02.int:Hual3:Objectif#0/GoalText.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c485196949430ef46317536feed91991d33f8f5dd09ddd70601abb8bb8227066",
+  "target": "卡林顿将军不能死",
   "text_role": "other"
  },
  "hual02.int:MedPick5:PickupMessage#0": {

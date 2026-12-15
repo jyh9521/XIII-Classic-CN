@@ -35,6 +35,15 @@
   "target": "",
   "text_role": "dialogue"
  },
+ "kello01b.int:DialogueManager1:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "942009d6789b0fcf1276dd1a1d4a3dcf00350dfcd322d1f6fc1334e27f823a6e",
+  "target": "我是谁？",
+  "text_role": "dialogue"
+ },
  "kello01b.int:DialogueManager7:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",

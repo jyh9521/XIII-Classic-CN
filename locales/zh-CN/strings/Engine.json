@@ -179,6 +179,42 @@
   "target": "击杀",
   "text_role": "other"
  },
+ "Engine.int:EndMsgMap:Amos01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fb98674f40cb62e42d31f8c01ba6779dd6ba892f21d9a0c2fe122bb748d841c2",
+  "target": "我说了，十三号还活着！@罗兰先生……好久不见了。@失忆了，是吧？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Banque01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "88ee3e419cd8adea2c4618a6b597c0db9aa0a7ea9b3f76039ef0e50af32e3d4b",
+  "target": "我要那把保险柜钥匙！@听说过温斯洛银行吗？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Base01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6d50f17e374a6e2db488f77876f93a2f404fe7ab84d0af671d6fbe48cb005853",
+  "target": "有艘潜艇已经准备出发……那是你唯一的出路！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Bateau01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d391ad43ca82019fa10b6ec13cb96624535bda98e94911bc344134464810db7e",
+  "target": "美国人民正在庆祝华特·谢里丹的胜利。",
+  "text_role": "dialogue"
+ },
  "Engine.int:EndMsgMap:CTF_Base#0": {
   "disposition": "translated",
   "reason": "",
@@ -296,6 +332,15 @@
   "target": "你不用柔顺剂吗？@你疯了吗？@那东西会把衣服泡烂的！",
   "text_role": "dialogue"
  },
+ "Engine.int:EndMsgMap:DM_Prock#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "56bc53d6eb2f5f95852b77523d05e87442a8922c8a53e7655caf8010dfa59216",
+  "target": "放轻松。@平岩可是有一流的神经科中心！@迈克尔医生请到 11 号房间。",
+  "text_role": "dialogue"
+ },
  "Engine.int:EndMsgMap:DM_Prock01a#0": {
   "disposition": "translated",
   "reason": "",
@@ -341,6 +386,69 @@
   "target": "嗯……看来镇上来了个新面孔……@交给我！@完事了再归你！",
   "text_role": "dialogue"
  },
+ "Engine.int:EndMsgMap:Hual01a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "405a4532967797ee1a912d960152e6d3829eaadca66749e60cd8b0c7304a80e8",
+  "target": "斯坦德威尔想让卡林顿远离五角大楼。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Hual01b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e3b13bfa1a4c37fcd27ef9204724f78fcf44fbd98802f2019657c7fd0b5241ff",
+  "target": "再这么议论麦考尔……@……你就会落得跟布莱克一个下场。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Hual02#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "86d6aa6216cae4977d4b9b8c39f334b969df6bae9df699077c6f8f33b7ecee23",
+  "target": "服了……麦考尔上校真是疯了！@搞这么大阵仗就为了看住老卡林顿的牢房……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Hual04a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "262d9a6728a171628a3745ec906f39ea7aa75c28ddafca01f5626f4d91e4c905",
+  "target": "……不能留活口，明白吗？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Hual04c#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e9736a5f148cd3d659476cacbe1801a38dfb589b6d671a3f4a51a42283dac8b6",
+  "target": "如果史蒂夫·罗兰死了……那我是谁？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Kello01a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c222e213ca0019fe3b9f54e6d3a904f946152c72b8fd96f8a5b8a870d6a818d2",
+  "target": "我受够了，将军。听到了吗？！@听到了，金。待在里面别出来。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Kello01b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "abd8a4b3b44958bc50d8e2981c8d3888a71ef2d5102f14dff430929db2ce6e98",
+  "target": "赶在他之前找到那个女孩。",
+  "text_role": "dialogue"
+ },
  "Engine.int:EndMsgMap:MapMenu#0": {
   "disposition": "translated",
   "reason": "",
@@ -348,6 +456,69 @@
   "review_source_sha256": null,
   "source_sha256": "4125a78d66d5e602760273422f1e5aecaa3a1ec84450420c40f38861a451d4f3",
   "target": "好，我回总部去。@就是这个，大鱼在这儿！@我们要把他们全部定罪！从二十号到一号！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:PRock01a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "92b6ed4dd67808bab31c413a9a8a61a0aa32cdf7355e11358c921cf33046293e",
+  "target": "当黑夜攫住我的灵魂，医生……@……那些声音告诉我，痛苦不过是一种信息。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:PRock03#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "777727eaf665c9609cfed3f31d61c3b3bb762bed3509eb1626e685d14d98a120",
+  "target": "放轻松……@平岩可是有一流的神经科中心！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:PRock04a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5cac5eda01577b45e18e0bfcd013ae53596c52553a31b5343f053a756c327e3f",
+  "target": "他们会像宰狗一样宰了你。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:PRock04b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e9345405b76cb01963cc0e6690830c735d61178a1a4d6e84ea056d89e339c672",
+  "target": "我把出租车藏在峡谷底下了。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Palace01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "31191c80f4a39b4cf37a5286ac52931d2b9a31be141aea053012af804c3e9e0f",
+  "target": "明天我就能拿到支持“大业”的人员名单@九号明天会在广场饭店交给我。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Plage00#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "66e687d16b6d782e625dc229a1f88b677f7ff0b2e16969c659228f374f15e104",
+  "target": "看来今天会很平静……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Plage01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc9a6c72a1a61cf5c2f8590d085ed91fce07c9aed52ad73d0189b8d1544212b5",
+  "target": "我什么都想不起来……@我是金，听得到吗？@别让他跑了！",
   "text_role": "dialogue"
  },
  "Engine.int:EndMsgMap:SB_Hual1a#0": {
@@ -384,6 +555,159 @@
   "review_source_sha256": null,
   "source_sha256": "3d3a0acfdfdaaf4c7830fc7e4a2652b3a34f3c28dd9ff28e6c84677059b1a414",
   "target": "我有种预感，事情没我们想的那么简单！@你是新来的，对吧？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SMarin01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7daaf9de2252d5a291c619ef6182bcdea3c0734f5adc6132dcfe99692e5848ed",
+  "target": "那批军火今晚到。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SMarin02#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d52f28e43a87fc517a2ab9f47c83270ae71c5fcadd80a029b426d5e2b994f41c",
+  "target": "……我们终于能查出一号的真实身份。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SPADS01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "eaa6055e2d6d748d1b2c0cb190298f11734fa50ccff71188edfbc6ffdbf3e2dd",
+  "target": "我查出了三名阴谋集团成员。@他们正前往 SPADS 营地参加秘密会议。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SPADS02a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c0bbf75bad02d14500749f0ddb7af443f3d9ad557bcb8f5620c5106ed1c17909",
+  "target": "自打他“复活”以来，可闹出了不小的动静……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SPADS02b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fd047d00fcbfdfd952e68d52e1d3c56c729d13e7a0a8c3cfc5dc5a44dcc807c3",
+  "target": "加尔布雷恩总统相信模拟战争状态……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SSH101a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "999a676558b18ff74090fe63e38d10d1f8ae62c8b5d18f02499873ff4aa9f26a",
+  "target": "我想帮你抓住杀害我哥哥的凶手。@控制中心在 SSH。@我们会在那里找到一号！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SSH101b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e6b395b017ad9517259af8e0c17fc57781637945c4cf2a85876122cbda659606",
+  "target": "不过既然你觉得他们是最好的，卡尔文，我相信你……",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SSH101c#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5fe91ce98422be9472b0903cd27e095a3e88ed0446ac36cb21ab3c0d3ae9717d",
+  "target": "他们在等卡尔文·瓦克斯下令进攻！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:SSH102b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b59d94ea7e3ddd516527b1e9d7e77bae268d3af598bf3fe15b25f9a8cb51ba96",
+  "target": "……一号的身份也将随我们一同埋葬。@立即撤离此地。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Sanc01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bec99f676a5d18c191cac81230a983571179c39df1a5e690f2b541fad6bb0680",
+  "target": "……这里的气派正配得上我们的雄心。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Sanc02a#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "856373ed09f02974b83d48dbd84280f54356f7dd1797671f2949011f0ef66e5f",
+  "target": "你把他的尸体怎么处理了？@等他们看到史蒂夫的鬼魂……@……就会露出马脚。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Sanc02b#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1f6f94cead6b4d4db45ae9fc06cd4f3af741a4044981f13bafc6e58ead87cef5",
+  "target": "我要他们全都烧死，听见没有？",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Sanc03#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8d284cc096d19ab0b82f7f7f24f3d184de92808a169618db62f9c29fd25398a3",
+  "target": "先生们，别让自助餐久等了。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:Toits01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d5ea6e731205d5c8457bbc27d9c69ec1eeafbc54ecc134d200cd7cf0481f4b70",
+  "target": "到屋顶跟我碰头。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:USA01#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0d60b670a5854e60ccecd7674edcb6fa3605f0a4d2ff69888d688433d35f8ded",
+  "target": "乘坚毅号 AFDM-10 前往马里兰……@我宁可死在这里，也不愿告诉一号我们失败了！",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:USA02#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b565e7c9e478092b2c83d665bfdd4948c27160c7664c81f5e7259eda8e43ccce",
+  "target": "卡林顿会在 33 号机库外接你。",
+  "text_role": "dialogue"
+ },
+ "Engine.int:EndMsgMap:mapcredits#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c510cc02bbb7cb313391f2fc16b66e79a48326626e3d7593a059e9d5f2f9996d",
+  "target": "你看得见他吗？一号是谁？告诉我！快！",
   "text_role": "dialogue"
  },
  "Engine.int:GameInfo:DefaultPlayerName#0": {
@@ -746,6 +1070,996 @@
   "target": "未命名",
   "text_role": "other"
  },
+ "Engine.int:MPClassList:ClassListInfo#0/ReadableName.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "680ce38047bf1f299d9f7e3956216b0ecc353171be36b86754c6f0442f702e23",
+  "target": "猎手",
+  "text_role": "other"
+ },
+ "Engine.int:MPClassList:ClassListInfo#0/ReadableName.1": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fc1d8a39fdd4d1b1c0236f539e127a052640bd509ce6224819921aaa32168669",
+  "target": "重装兵",
+  "text_role": "other"
+ },
+ "Engine.int:MPClassList:ClassListInfo#0/ReadableName.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3d46249e7981482f0ae8d3a7eb770a5e27e5c863d1a4f8aa9e4e3e5e4808b4e2",
+  "target": "狙击手",
+  "text_role": "other"
+ },
+ "Engine.int:MPClassList:ClassListInfo#0/ReadableName.3": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f826baa05bef6921a165d323c4dcd7c60d9ec8a3e443482e8ee26f9933bf8340",
+  "target": "士兵",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[0]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5903445b68c4154acb986b83c8bb05f91c3944ea006998cf0326b838fb091c9",
+  "target": "无错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[100]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ba01e32e2c298699a3b64a03c64fa60722cfb45599590bfa0416e3c75b5ae69",
+  "target": "你不是创建者",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[101]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9e9664dacd9a204b1098c2bed1a46051a16a0e5509f1048ceca261dff9aac89d",
+  "target": "游戏尚未结束",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[102]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed7189f15fecad9660e879e854066312c6120309f27ec4b1b65766ab28fabfb1",
+  "target": "通行证验证超时",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[103]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b5667c40d755894acfc025e183df2fe4ad9df61d721137be0ff6102214728c12",
+  "target": "未找到通行证",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[104]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5da242e3663e40c7189df991d4716b5a3fc1233024f866dc305b120abe4e6776",
+  "target": "该组已存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[105]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a7ece7f0944aa7292d4263fdf4b2205a7b742fd9380bbcad2c6b68204555aad",
+  "target": "无法完成此操作",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[10]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d50c78bfae528e657d4bafad64a9f4203cbd111dd358dd764715ef872b2e0225",
+  "target": "你选的名字已被其他玩家使用",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[11]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1b698d49b1e69f0496cffddd707840e6c8f92e5f285e27bdc6946d218d68428e",
+  "target": "你已经注册过了",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[12]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "741be5491b0372a337280909fafebe7eb860bf99647acc6737119831ca460079",
+  "target": "你使用的 GSClient 版本过旧且无法升级，请从 http://www.gameloft.com 获取最新版本",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[13]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "23f3ee6994cade182b11c81346c4a7c42cf0343e22710692e4621e74355ecca3",
+  "target": "GS 数据库出现问题，部分功能已禁用",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[14]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b472e384d3ad272ac4acd08d5cd53f55c126a42ab58057ca476b148b6664012",
+  "target": "UBI.com 数据库出现问题，正在修复，请稍候。给你带来不便，敬请谅解",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[15]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7779bb3abfaf56bdffb9c11ee8d39efccd5e715e42a6467c6bc9c86db3dfae93",
+  "target": "该玩家不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[16]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b89fad9ec474901a48105f22e72c4dcc18d393087ccd2c5dc6d24cd557b35249",
+  "target": "密码无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[17]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a0c687c4b236ea81cc5d15bedfb5ee9c9d3b00130b803b64298fb8dd726070b0",
+  "target": "该玩家不在线",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[18]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fdf988b966d79447bb16d43d0dd2463ff5f372710135abb1920b57dab792e855",
+  "target": "该玩家不在会话中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[19]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2c18a2b276d675b96cb4a58e51519e227d73a5c355f2f66f911db58ef31bea9c",
+  "target": "该玩家屏蔽了你",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[1]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[20]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "548ddc6a9f7eec8ff69e0ac82c61a51c37407a35943406e54a15e4e3528cae4a",
+  "target": "该玩家已连接",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[21]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5e36ae1f8f59fb01335d3ea4a553863c16d845fb0ef5d742d1840b9a5e6277f4",
+  "target": "好友服务器无法容纳更多玩家",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[22]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0715097002a164fb8edff9b9aebd9762003c85b96bb0af0635fe35204c2a174e",
+  "target": "已存在同名会话",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[23]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "92a3358824fd10a2b641a712e2524f2d189a49e50192e145009392eb8296360c",
+  "target": "此会话不允许该游戏",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[24]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dd508b4a9b0039f757012cebd5998a65cd1285b919d1ec0c61889371e8ef75d4",
+  "target": "已达到玩家人数上限",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[25]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "26df14656207a3484cdfa124aa5dffcbccfbd9699e2ebde7a3b48af075247567",
+  "target": "已达到观战人数上限",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[26]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "49657f33c017ba0dccc366cb7358c799183c64e4560eb6258c2895ff97565930",
+  "target": "此会话不允许访客",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[27]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4cef62337d70e2e9c4000f4f5fb61158a043b96e30b7f7dcbf65767db0d7eed9",
+  "target": "竞技场未注册",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[28]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5cbbe9b03e50f1ecc024f080896e3386a0f0b01846e68f9b960534be213d96c8",
+  "target": "此会话不能再加入玩家",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[29]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0f908dcc4070e10b17b4ab95ca64ce1c60291008696e8bb8e78d137f6a6a18fd",
+  "target": "此会话不能再加入观战者",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[2]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8c778a704172f27a1209bc5a5775f604c861294655d758d37176cb856d8b2a89",
+  "target": "你尚未注册，请先创建新账户",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[30]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bfddbb88947f9ce843192f0d7a51687dcd7333e3ed13765e1fa212e5824ec98b",
+  "target": "该玩家未注册",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[31]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7972e003e3f2e95a17fb7eb3c8d16c013be0155abfdcea56a1bd81c6f3ef99ad",
+  "target": "该会话不可用",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[32]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3396cf56ad6775040929e0d6a8582469ea37abdcc8b5b1ee6e5ee744e1e46833",
+  "target": "会话正在进行中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[33]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f05cf231854e8f5fb467ec3030f5f15fa6dc90ab4d83811555e39fe6366dd607",
+  "target": "游戏版本无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[34]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e33b13a954f5583215369d01dd0aa367dfc087eb4e30f348d49ed65f6b2c1429",
+  "target": "密码无效，必须输入正确的密码才能加入此会话",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[35]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4e04cbe513bd56323c4042c7f5529cff8e5eec06e605bbabd2242b621891ebe5",
+  "target": "你已经在会话中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[36]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "093e3505974a854efc37e6618c8dd4e6b2faf636567c7896737075bedf928678",
+  "target": "错误：你不是此会话的主持者",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[37]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2cf0d3ff7bcf09012c6944132e87f0201fbc031c4d5ab5b977e41a3bb056aef9",
+  "target": "错误：当前不在会话中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[38]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f2594f6d5eca3fc15d667d96047e69bfdc1c711a0d10969f7c71eaed601fb07",
+  "target": "会话人数不足，无法开始游戏（未达最少人数）",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[39]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "430141e0ca8a3ee4cb0bb4785582f9522f1dd406efff8073e8217fa661cb662b",
+  "target": "该游戏不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[3]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4e39789beae54dfae363bd7cf05e7891472b83117eed634f6bc91427f587103f",
+  "target": "密码不正确",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[40]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f36acde86644febf6a792d06cd40fba5e4ac274ee1ff50d6a5d5e94b1cf9128a",
+  "target": "该会话不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[41]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4473d2c115dda3a6366b0e8457486df2eab1205cd8df5feb23f833823d60c562",
+  "target": "竞技场内部错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[42]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4473d2c115dda3a6366b0e8457486df2eab1205cd8df5feb23f833823d60c562",
+  "target": "竞技场内部错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[43]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b230af15fe21fcc3f8a70158de29fb3370dcf197845997b01385563ee29b6517",
+  "target": "无法登录（账号或密码错误）",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[44]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ef93d03c7eed725b4d0d3f72456d9c9fdfb19d137fb1d769bf1088c3b995a332",
+  "target": "指定的主机竞技场无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[45]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6b445b128d277d3a09b4ea75235e2504541102e9c30eb8e848b00b04e5912cb1",
+  "target": "已与竞技场断开连接",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[46]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0a1d6d33ac046ea946835377c6ff655f262b8ed88af71fece999f0d942b5d02f",
+  "target": "组名无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[47]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4311ebeba53eb92f53c7b0a642ffd7748dee0b881a9f5b8bfcb8b5b4342aa7e4",
+  "target": "游戏类型无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[48]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "93d5f5be2955ea1e8840ad35baef8aeee3a8ee768ff98bb21972790cffa433c1",
+  "target": "数据库中没有该玩家的分数",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[49]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6f203fe1698870116f60d5b20f671ed0380bc2de052f509e7647eb3bb5c93193",
+  "target": "玩家搜索完成",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[4]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "708b3e2957c30b6f47f70d79da32bc39209a4df97ea6af12ba2d9000717c826e",
+  "target": "该账号已在使用中，或尚未检测到你的断线",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[50]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f48e372cc3ae5e58783e229ba563e2edbbeb13af014134f9e26ca685e9f82288",
+  "target": "档案无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[51]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0a982b84f9eee395cfca10011083475add98f8b292d6e018d3275402bcbac66e",
+  "target": "客户端与服务器不兼容",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[52]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[53]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[54]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[55]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[56]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[57]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c5e8851f5f60ef50983c0c5015f1083f09c1e778506c13b020b1a2bdfd796de8",
+  "target": "该玩家状态为 COREONLINE，不接收呼叫或私信",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[58]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[59]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[5]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3336a0189343e7805779e2e3ea9ef1741d665cb5aed331ce2ccaa1d5e9f50b67",
+  "target": "该账号不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[60]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[61]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5e9f507f4d8dd3ea1dfa1bd2be5d8e7da46479879ab5c88ba8aa515af14f09ca",
+  "target": "指定的组不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[62]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5280f5e10f888e8b1a4ba84e1ab72ba848eaf264a661fe0087dff6aef7a2ae0",
+  "target": "该组不允许指定的游戏",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[63]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[64]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1a4ee12ee066e7f3e64e663f811a593e9ec7592e40c08894001ec4790e7af05f",
+  "target": "此组不允许观战者",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[65]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "57e08c0787b830ee056dbe4459d67ff3f8abbca4016bf67f797bc177f910ee6b",
+  "target": "房间已满",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[66]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7b0db894433d0425ac09c50b5eed8b653c1f4d9a9a5538adccc963fe038700bb",
+  "target": "观战人数已达上限",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[67]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b7940fe085c9c35eeeb3939ac15652d0a454ed9321729d48767d8ca59175f7b3",
+  "target": "大厅已满",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[68]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f3dd0843991972cd7bbaeecd80c760945f8f1bc98e3ae84d426ce69c265cfe07",
+  "target": "你尚未注册",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[69]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ced0120e925d335840d98b697865b26831ffab048a8425afa1859f8a6e1930b4",
+  "target": "比赛正在进行中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[6]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "db03b065fcdd44b679b54c00e3ed7c4eb09b964859325bb8ffc84c72f2859e68",
+  "target": "好友服务器不可用",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[70]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "83b7b5cd7797ff76a808bf6150ab4ab29ba0e50171dff2939ef94423764f6ea2",
+  "target": "游戏版本错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[71]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2dde10bde49e9ca4993418ac22edefe900d8041862794ca053c84d18e8454e2a",
+  "target": "密码错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[72]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a6654741340cde651800416d5f2f22ef59d5449efa660a399b441c91232c49ee",
+  "target": "你已经在该组中",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[73]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5cfe7db7d51bc5762aed3498545816c63bfd6366054d4cf644f6939a45d479d7",
+  "target": "只有主持者才能执行此操作",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[74]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f70687dc69df24d95397fd8756a804746cb71a65e4421d1eacc53602875ffac3",
+  "target": "只有组成员才能执行此操作",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[75]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6e57edefc3a82b362bc4a614b1dee3ce7c709bdeb1137134d4f0ff72f7506587",
+  "target": "未达到最少玩家人数",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[76]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6897a16f4087a0da24450b8c5e03989232f5a952d4a6872ee9a0058daf781050",
+  "target": "登录错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[77]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6897a16f4087a0da24450b8c5e03989232f5a952d4a6872ee9a0058daf781050",
+  "target": "登录错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[78]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6897a16f4087a0da24450b8c5e03989232f5a952d4a6872ee9a0058daf781050",
+  "target": "登录错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[79]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1188858a3f2a60e4cd5e7cf3f82c0a1ea6bc44106ccc02323b4ae0103e20891c",
+  "target": "没有主机大厅服务器",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[7]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a83525824c1b58d973197fcea001c108c54be42282f7e50e02ff211c5e4ea282",
+  "target": "已有同名玩家在线",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[80]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "723c71f1280fba7dfc9476ceafb9a390452daef6293d821b2fbc27bba755371e",
+  "target": "已与大厅服务器断开连接",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[81]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0a1d6d33ac046ea946835377c6ff655f262b8ed88af71fece999f0d942b5d02f",
+  "target": "组名无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[82]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b4009fd82d8e1a400c9dad53ac7d4a304ead4c6a42b0efc8724a6a6225c74373",
+  "target": "游戏类型无效",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[83]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8fa03a14cffb42e4f5ab9cd90a6a1c4286f54cd17edf8fd05c2f832ff3f2dd36",
+  "target": "没有更多游戏模块",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[84]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "98cee4fa53131a295bce9aa56bba87461d3cdf94b9b5cb657e7afed6ed4bd71c",
+  "target": "不允许在该组中创建",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[85]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ba63b07652b4b0d0157078f883cfc07da84eb6de3a0cbae9ecd4c7b11dd3a595",
+  "target": "该组已关闭",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[86]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4330fc0343f543784e81ac0b7365eb894b455edaa0115647b17cb7d32bc99640",
+  "target": "组类型错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[87]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4902d47f7de03e039d339d419d85f58e7726eafc576b68874b2017212ebc65a0",
+  "target": "未找到成员",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[88]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[89]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "27c2ccd962c2b8dccb52fe3688ab236f186f7a41fd57d810478712048e9ad3f8",
+  "target": "未知错误",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[8]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "03857cd3d252636e979bf32f7621a37847554aea42c0964ab12515042a1851ae",
+  "target": "该玩家当前未连接到游戏服务",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[90]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3bc9ceea6d39373c9e3490240436b02258c46f0ba18b9c00499b4e637cabea98",
+  "target": "比赛不存在",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[91]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0c052fb7eeb9c813acdea44148f7f11bd6221dac6c0eca57dd3ff2504e73b6bd",
+  "target": "比赛尚未结束",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[92]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cf0aa239b0da5aa01442f7a0c5d346b54fcd5adc4f59d59a083139d708a336a8",
+  "target": "比赛尚未开始",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[93]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ce2ca4601a22ebf093a5bc0c1c6d358bb4b92c87b1afda024242cbf8109e0151",
+  "target": "开始指令已发送",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[94]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "89ac5088bfaacd3ce70084997fa0dc2a288f367ae5147192dad516031b4c9585",
+  "target": "比赛已经结束",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[95]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "43fb9c395bc9b5e5d76835014ef2a21e8cc7633feb9b2608947ac729da32d067",
+  "target": "提交分数失败",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[96]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5f263fd94c949d4553d16a33d7bd01c8cccdce0ca532f4e100b292cb3974983b",
+  "target": "分数已提交",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[97]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c6c9bdda7c1f9fcc2aaa93037fa8af693cfd51fef452883b6a9c125cad226e4",
+  "target": "结果尚未处理完毕",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[98]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3ff9a4caf21883acdd32a29746ce740178e0354a3a47d4ce0dd0a9231e8f3a2d",
+  "target": "该成员已被封禁",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[99]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "290a81fd26dab3cbe41f497fed9f241b8096269c4349f34b90d0e05a24425138",
+  "target": "通行证验证失败",
+  "text_role": "other"
+ },
+ "Engine.int:MatchMakingManager:FailureMessages[9]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "809ba9a641fc6b9dd1b00f79253f1b543f7840f9d4b529bf13456d19db6a3847",
+  "target": "该玩家未在游戏服务中注册",
+  "text_role": "other"
+ },
  "Engine.int:Menu:CenterString#0": {
   "disposition": "translated",
   "reason": "",
@@ -870,6 +2184,15 @@
   "review_source_sha256": null,
   "source_sha256": "9e03264194acf92c5e0147e49345eed26a20f2b4d50a1992f1d409ff54d25f79",
   "target": "游戏无法暂停",
+  "text_role": "other"
+ },
+ "Engine.int:PlayerController:OwnCamera#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dec819c3c00b444291d50500ec6be6666d401de87667fc21a686cb3b06f1f936",
+  "target": "当前为自身视角",
   "text_role": "other"
  },
  "Engine.int:PlayerController:QuickSaveString#0": {
@@ -1284,6 +2607,1185 @@
   "review_source_sha256": null,
   "source_sha256": "10370b79e22cb5b12e8371511af1f009c0ef31f7e6a2ba51f7e2b2156a15bd64",
   "target": "网线已断开！",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[0]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5903445b68c4154acb986b83c8bb05f91c3944ea006998cf0326b838fb091c9",
+  "target": "无错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[100]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "47837d21eedeadaa361de33badf5b512d8f7fbc01da2d77549c4fb68d4d423a3",
+  "target": "信用卡已过期",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[101]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7079d3c3d3649499818f363b4a67164b1af15b4c03059255eea7feccae83a2de",
+  "target": "账户未激活",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[102]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6206d4208719181bf86c79e167b0ce2ddeab64aa282999fc4ec5e2f7cedeb9f0",
+  "target": "支付方式状态无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[103]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cad2a6819ce4cdb38e87ac97ad07eed6ea025d6fa1c86d5fd48d9cf20be40eb9",
+  "target": "数据库键已存在",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[104]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "330509caa0f2887db626f7c8e31732090558da1931406299ed6632b20c8ab66b",
+  "target": "请求无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[105]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5ab7a82c77b908aa83b0dbbe3f5f9db812cee3808eabab8c4cc53ca8023e1eee",
+  "target": "目标为空",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[106]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cd771910170a9c2a2e0bfca79fc4e13d20a000204cda51c29693527fac21596e",
+  "target": "类型错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[107]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2b11dc29703c669e9878133bf0a719c283f42c5a6497ec22b3a7eb7feb28403",
+  "target": "无法记录",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[108]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "917ef22f94f460141928531e1945453e29d89dcd58e3383c2b3ba0e2e19eb0d7",
+  "target": "错误的请求",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[109]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3ca8f3ec5f2bd04ad37229771dd4de4522c24c28adf269dad2b6f855ff474915",
+  "target": "游戏或排行榜无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[10]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e1b9b94ee19aaa6d15994a5d8399f9f1c2b07eabde763ab9a4301937f55e597e",
+  "target": "任务繁忙",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[110]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "98bf5784304893218b3d47617a00cdca0d5966dec0d164cdacf210ed1eab51b3",
+  "target": "规格过多",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[111]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5542da61f27d1d1d9c786b11af9bd971e552d805b1b1dd3abf7c3a37a9a421cf",
+  "target": "统计数据过多",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[112]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a1793e9900cd31287a96c8b3f308becaa20fa3e0436a33baecad2be3d0d06d6",
+  "target": "未找到用户",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[113]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "db617c5e4949ffe0a282081e69e7666344ddf06edcf0ddbb44963ec8290a45dd",
+  "target": "设置失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[114]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "59b77dbd5bd2fc76b94d7b9a41837433c8c74be0e80427665d2b2664e60a3a91",
+  "target": "权限被拒绝",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[115]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4b57bd0200137af177d2a1e14305d301ed3ff35c985c15be398f7b1943b1b1a3",
+  "target": "排行榜已重置",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[116]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1ca403ed167520ee544b8eedad32823d636507af1adabebd9112a5dd4e29d726",
+  "target": "附件无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[117]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d6345308f95f22319b764d1619fd22bab017589f77c9990d335840710ed3b0c1",
+  "target": "可以上传附件",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[118]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "330509caa0f2887db626f7c8e31732090558da1931406299ed6632b20c8ab66b",
+  "target": "请求无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[119]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cc11d415d9326ccc4e749aed6d2d8f12a28e53d001938f6b4cf2c47a2422dad0",
+  "target": "拒绝访问",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[11]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dfe0c2e802b1ff632ce6e3b43ea8d6055b4db02c3b52e6871a72b05e9cc76d5e",
+  "target": "服务器错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[120]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b3d87b5701bda480616b3c325ac0bdf5008c81a169d12e4c19224adf5a677f2b",
+  "target": "文件过大",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[121]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3521021a2e875fbc52ae82e2a3fea5024d507bbc919f504ca8521292c3fe14d3",
+  "target": "未找到文件",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[122]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5db53670d26346d789b76b901eac1509434c3278a75ee2dc6ae8122f1d81f535",
+  "target": "访问令牌无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[123]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "169e2cec280eb36285a5e6f05961e19885c02d19cbdedd2129d2ad4efe15353d",
+  "target": "找不到路径",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[124]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "da620b22b18fc433f295dc8840e1551b45c92e6d743cf43df90ab4f7d9afab02",
+  "target": "文件在其他位置",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[125]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4e24e95551e0988e9717daf71c28ce88cca56f5273a3a0da3561cc4fb922a2be",
+  "target": "存储路径无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[126]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c0c38db8cb4b431d58b8f5a05bb428e7e8ac0c4342877c1785bb555e5dff8a13",
+  "target": "设施无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[127]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0efaae6d4f2450f55f16774ad933a03e0b1443dfff0f7f7cbd325da38a8c18ce",
+  "target": "未知域",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[128]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "348ecb04391c4d3ee0022b5c62be92793d247cb5091c7277d207e5dcbf9922b3",
+  "target": "同步时间偏差",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[129]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a6ae7fb2221d8f680fdc502f265bdd201a80cf1ed4e171cf7fd4966a168bd12f",
+  "target": "同步时间与本地时间偏差",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[12]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c6f1914a006015ca0ba3b02d9a492b611d297ef339036079dca638d05c43ac8a",
+  "target": "IO 错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[130]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f40a853e58a18759e1f7321d266d63494e320e9651af27d9373ec16380e414b6",
+  "target": "处理中……",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[13]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5cfeaa8a14978b7f5be70755857a5be2c0323b78050340f3a31319d803cada81",
+  "target": "内容错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[14]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3396603b0c969f62e2034d408084ec2dac586d73ba8ab6c44ce46002b336a471",
+  "target": "用户不在",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[15]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "338b815e499777ff95df05f0ac57246360c98ddb7eb6727f86cd26653a0f69bf",
+  "target": "协议不匹配",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[16]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "0b2ddd72bc338874f91079eebc5b3ef72c38f98425d7d19d2674bdccf5e24ca7",
+  "target": "服务 ID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[17]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "330509caa0f2887db626f7c8e31732090558da1931406299ed6632b20c8ab66b",
+  "target": "请求无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[18]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ffc8f26ffcb9049b20dbdb16b30e505b3e3b3c0971f05c5cf243858e8001d4a4",
+  "target": "无网络连接",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[19]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9b979b903f24b260152a1b3c3fcab337994e5a9321703b69d62cae8bda5cb536",
+  "target": "无法访问服务",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[1]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d24c41ae530aa23cf3859982199700454c99b66747770438e0f76f449b5fb3bd",
+  "target": "意外错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[20]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "210ddabba40a4a3fb243ae1c35de3e6c6f6cdafdb71604391e9c99b8f3d5c4f1",
+  "target": "需要更新",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[21]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4df2891ca9261545e2f6cb61556ecf375cf605cf70b8dcd4ea59b6646ccbde45",
+  "target": "服务器过于繁忙",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[22]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6c44751e62681094d6b5e8a011fcdd176dbbb291bb03b19e361a270b42c727ef",
+  "target": "连接已断开",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[23]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "72e6d582725f2b03c3fb824bd0a5e0bc788b0c7516e326299590db62503ace1f",
+  "target": "已登录",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[24]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc78d29c95639ebac475197665e9be2f809a78532bb86946bc8172ea0c68e5b2",
+  "target": "用户无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[25]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b4f766c5b34f4638a7dee7236c01d4c00cb36052e3efc2ba425c24e099d56899",
+  "target": "登录已禁用",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[26]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "177116ee517769ebd53f493129667bcbbb2b65d9d0df661ad714b4c1b8a2647a",
+  "target": "无账户",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[27]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "239c9253e6505f3ccb7986ea446bd168ef87c34a464433f17ca5c85ef8d5c664",
+  "target": "需要密码",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[28]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "9d030da3d9448043a27623944acc59dfc3917f383ecdba41b95bc8011635fb47",
+  "target": "未请求服务",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[29]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e30f4267133789d8f8fe45cb5f9e1119c26f42a9305a1f26f86e480d0c42a967",
+  "target": "服务未授权",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[2]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "24d155b5b6d88c86256d4365247482b202d7ca5ab7155d83a12dfcd560b2b604",
+  "target": "溢出错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[30]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "461b88ea6f04bd77d8b5ef150232b956cd3ca17737d8bbfd98d1747493f17812",
+  "target": "服务暂时不可用",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[31]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "44930c61d486f1b65130ef0f2fd2f11e68434b32cafc96809ec7c53493a1a698",
+  "target": "用户有新消息",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[32]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ed62287d1cc00275474af209f9cf6c672403bf88681ca02955976d5fcdcf68ad",
+  "target": "账户需要管理",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[33]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d4664ba54efa12592d36479247c8344dca4f65edd37c9ab6b9558e2a03e20b52",
+  "target": "未挂载记忆卡",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[34]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e715c77eea697cf831d0db08eaeca75840d0842b3be1f6e18049f81a0231ca7d",
+  "target": "读取记忆卡失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[35]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "06ae4693fd863f40bda4437e6bf4dbc9b6d95547b128657dad54f6ffcbce8325",
+  "target": "切换用户失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[36]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "e7c99b1a0038a9ef90c2d36df0d161cdb62bb1da7dd7ebbc5ed0610413e4acd7",
+  "target": "未登录",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[37]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "624aa5b3df739ebedfe24ed62c07295dbd85cde1495dc08e94a38baeef775a8d",
+  "target": "内容类型错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[38]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2dd27a5f7347e5c3cc003231e2a0bc85de87ab46e7b873760fedbf6ec0a559d4",
+  "target": "消息类型无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[39]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "841a3bc2f23b3a9ac7f2329544a9977c6d9a8d4d9bc47d55e002024b0a701361",
+  "target": "无地址",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[3]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cb315b6b5f87c0e6511364f5fded734deb67b09190af10e27854adaffed0d293",
+  "target": "未找到会话",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[40]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af5d67178b6332d58723d9a7656c2c9295cb296e3e32c7c790fac2b3fc02d19c",
+  "target": "PUID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[41]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c9e1a2004384b36a0d42e525350089107d05991b61ae46a67a40ca6404278e06",
+  "target": "无连接",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[42]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "010e570c9b8885a67df4c677e9164750e935f2217bfa0bbbc53ae15b6917cd06",
+  "target": "发送失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[43]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "66f471d4507db410fe29adffaa95b145d2969a2e91b7129f284c51705c830008",
+  "target": "接收失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[44]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4dcd0ca68086c879df6568637507194e3025497d9709809e0300e67b4d172382",
+  "target": "消息被截断",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[45]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3218e919ce02e2e3104ba25c6b4de8ba16ff605c8bab70bcc459062b17a827ab",
+  "target": "服务器繁忙",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[46]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "71a7bcb2f28205b5712a8cc116ff4ebed793760be4d3209802de4eff77c83dc5",
+  "target": "列表已满",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[47]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dea09907c98e4ebda7741765e5d143488272ca790a3f50f559cb3c7a7bb892b1",
+  "target": "通知已屏蔽",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[48]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4eca1a182c9d9b7593482d3d7be837af04e19ff2abe7fc9452d209f3cc7ba9df",
+  "target": "好友请求待处理",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[49]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d21b06d6cb86c73c5155347670a31daa3eadd9bc4e5b80b0924bb081118dfbf8",
+  "target": "清除票据",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[4]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4c3e1db939206aaacdaba21533602107b2787a117482cd160e6126ce34dba39d",
+  "target": "用户未登录",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[50]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "802600d124464157037a2519acb3cff90b97670fd04809ea902fbb95497a12ca",
+  "target": "请求过多",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[51]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1f8d968436365ad9a7811ec0429efeac6ed3727889062b12a6061a4ee25f8e62",
+  "target": "用户已存在",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[52]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a1793e9900cd31287a96c8b3f308becaa20fa3e0436a33baecad2be3d0d06d6",
+  "target": "未找到用户",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[53]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "71a7bcb2f28205b5712a8cc116ff4ebed793760be4d3209802de4eff77c83dc5",
+  "target": "列表已满",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[54]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2f480928100ecdfa3717968d6fa3a6789456d25707f6d91bd3c22f468514be32",
+  "target": "自我通知",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[55]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f590aa01c67d89f82e24f693b9e4d3578da67bad7204abf5f5549ea7a12b4be3",
+  "target": "同一游戏",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[56]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c2a5a505c4678a34ec525cb4dd7f9bd4cd4dea84567fe2c9da736d35ac515a03",
+  "target": "无任务",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[57]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2aa56153a98ed8fb8e142d97f0fc17d830a162996674efcd90a9388deb95fed6",
+  "target": "会话 ID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[58]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "5edcc16c1487bcecc3ee665c147ad8b43f399c2cc876fd892b19dd2cfeba2fda",
+  "target": "游戏 ID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[59]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8f66653ad387e7438c758cf8f427ef34bc925f80b185b6336ee7b6e9c1524174",
+  "target": "数据类型无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[5]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "11e7131ea198780abaa41e63565f4b24c1c7414a2b083f7f2d74bbad1bd4c847",
+  "target": "不允许访客访问",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[60]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fc0012924ee0612e21a0dc7a2437886f565ffb38545e7002d2c9eadf54bbe543",
+  "target": "请求过小",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[61]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3cdff3facb7a97688d7b59ff81cdfde339710b337ee4437407cd6b1169c30ed2",
+  "target": "请求被截断",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[62]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "545b6daf95be84b151c5712354b22176e3e2cad4e3f7a359df9ce1f3dc374c83",
+  "target": "搜索请求无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[63]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "70c2c0f42a3b254e7411911f482ca5d4b2e44fd52d6a3ea08dec29e263745bc5",
+  "target": "偏移无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[64]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "af24922da35550373d08c06fdba54ac174f4b463507a41dc3bd8c26792625a75",
+  "target": "属性类型无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[65]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "c30967e6bcde8836275e22581e33f3c0b27451b344e1b9cfe13f4a2bd86a6656",
+  "target": "版本无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[66]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "17b8dcf53e4ba045ddf86985ba6f75857065b73c202aaf596d3501f71dba9f97",
+  "target": "溢出",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[67]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "fcf6ce319bce48b21821d60abd62183d8839db9ae4a34a7812f2bf968e5246b0",
+  "target": "结果无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[68]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "eab22e22be516984c5804a762bedb3ccb6e0b6c82cac7910fa74b1c8290879b8",
+  "target": "字符串无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[69]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ea41a3df05a4f6efcc216c6220bb543337e6cebcdf63a1a1abbefc177c406585",
+  "target": "字符串过长",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[6]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "cff9e8597307aa4118b556a1fc3c71b6fb77233d2fdde45056d0290ad2234158",
+  "target": "未初始化",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[70]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ef6701f822ac6fba1de26d83fe44510d2d979b1d6bc106dc4f8850e0fd18291e",
+  "target": "数据过大",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[71]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "ad27f3e028de8f5532f7614c9a9f6697299f815421e4b859d366d8b9359ce7f1",
+  "target": "属性 ID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[72]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "84b9b6f46169b2606386867e714c1817a356c47baec219e5ff81db3895597b18",
+  "target": "会话已存在",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[73]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "6ad9863bff0c0372a04710ca40bcfc503f123c5bc8d9dfbf0830dc950b293d90",
+  "target": "数据库严重错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[74]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4a63119ab0245abe9f6135b6a894ae188be893e778ceabce34897b69af7da982",
+  "target": "列数不足",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[75]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "59b77dbd5bd2fc76b94d7b9a41837433c8c74be0e80427665d2b2664e60a3a91",
+  "target": "权限被拒绝",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[76]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "8acbd0a5fb87885be88108effae1fbb427eccf35e594bef5fae3ca920dbb574b",
+  "target": "分区方案无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[77]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4fcab85b04658178f797e58b744da5a25066e75d458777afbda96ef6050bd405",
+  "target": "参数无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[78]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "2c935e2304d524be91311ad2a501c07dd9223c1c25c5278bcc9ed4dcf55960d8",
+  "target": "数据类型不匹配",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[79]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "dfe0c2e802b1ff632ce6e3b43ea8d6055b4db02c3b52e6871a72b05e9cc76d5e",
+  "target": "服务器错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[7]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "08c1141a3325ad5dc2f7687d4d204903a0b05a0ae6220e97ed6b8193438007c9",
+  "target": "无用户",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[80]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f15ad1bc9e6da0d481387849f46ac2c424c880c26b849144bbf0c6f26b85c8a4",
+  "target": "没有用户",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[81]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "26130482ca65e533a15dd9d55362b10dcd3b674d980e3cedf1daa934489401cc",
+  "target": "数据无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[82]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "12f41b1c321df0c829ce581996566fde52af6cafe1d2a0c7466cde53e6f13cca",
+  "target": "有新内容",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[83]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "26c6c69828c9f662a391fe125b4ab510f2dd127426f7acc6c4fe6e405dc468b8",
+  "target": "没有新内容",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[84]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "917ef22f94f460141928531e1945453e29d89dcd58e3383c2b3ba0e2e19eb0d7",
+  "target": "错误的请求",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[85]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc78d29c95639ebac475197665e9be2f809a78532bb86946bc8172ea0c68e5b2",
+  "target": "用户无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[86]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "542ce88d59c8f907722482f07d73f647a0fbf1eabd4ae0dce5a69aef12c13618",
+  "target": "优惠 ID 无效",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[87]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1b08a3f37bba7ddea61cadfac716d2544fceb03f8532fec24130d55c4c055daa",
+  "target": "不符合优惠条件",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[88]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a207710042eeb0890fb381bc0b2fae1f8e8847afb8a5715e8bbc0eabc4540680",
+  "target": "优惠已过期",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[89]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "80fb356c73506eabeeed80d2e4475204531e331cc6a7c19e06a95719179001c6",
+  "target": "服务无法访问",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[8]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1dac8deadf07408d9a2d94c7e5e61ff2448f500c654a8474262ca7c2c1d51605",
+  "target": "内部错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[90]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "459e29594139ed4a0e326c3651789232c720146364073a4d6fd40e3621d72eac",
+  "target": "购买已被阻止",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[91]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "b8d455b3aaedf23430de97246e3d7e99d483ec6aa5f54183146995b32d965af4",
+  "target": "购买被拒绝",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[92]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "3b7857d36344c227507e04cb9fa21610fe60a540a1692c5f07a27654046e0abe",
+  "target": "计费服务器错误",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[93]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7b2f2a95cafea4324dc269cf5414abd2ef625d3edbb19253f3b86e003310bbba",
+  "target": "该优惠无法取消",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[94]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "d11917e4a3bf65a09855cd04874d0fe64444a3c0a6c4169300be238def446c24",
+  "target": "没有可取消的内容",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[95]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "7e4d35159d1714268872cb8ba7b7bd7fce8929db3e0db351b773d279673ab53c",
+  "target": "已达拥有上限",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[96]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bcd6e8533e9bc9f4ba4a3b48a7811894f26ba31c91800be1f709ab321b74b2a3",
+  "target": "免费",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[97]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "59b77dbd5bd2fc76b94d7b9a41837433c8c74be0e80427665d2b2664e60a3a91",
+  "target": "权限被拒绝",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[98]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "4339c4f4340b8e75bec46588a75f3f1531150db70a0433ddba13bfb67a16f986",
+  "target": "该名字已被占用",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[99]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "1cea48869be36a804b798514938281f029c0af8f920fffcabba672b26edbfeed",
+  "target": "授权失败",
+  "text_role": "other"
+ },
+ "Engine.int:XboxLiveManager:errorMessages[9]#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "f1ceb3600e68d55ea2e4ceaeb5173931f8026d583b3c64119e39c4ca006e82e6",
+  "target": "内存不足",
   "text_role": "other"
  },
  "Engine.int:fell:DeathString#0": {

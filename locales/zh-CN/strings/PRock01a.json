@@ -1,4 +1,31 @@
 {
+ "PRock01a.int:DialogueManager0:Speakers#0/Sentences.16": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "PRock01a.int:DialogueManager0:Speakers#0/Sentences.18": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "PRock01a.int:DialogueManager0:Speakers#0/Sentences.4": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "bc3e89a738ffebea752bcde94a0dcd074e4207d88da5162f87749efd00a22191",
+  "target": "呜……呜……呜",
+  "text_role": "dialogue"
+ },
  "PRock01a.int:DialogueManager12:Speakers#0/Sentences.0": {
   "disposition": "keep_source",
   "reason": "empty in the source",
@@ -6,6 +33,15 @@
   "review_source_sha256": null,
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
+  "text_role": "dialogue"
+ },
+ "PRock01a.int:DialogueManager14:Speakers#0/Sentences.0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
   "text_role": "dialogue"
  },
  "PRock01a.int:DialogueManager15:Speakers#0/Sentences.0": {
@@ -241,5 +277,68 @@
   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "target": "",
   "text_role": "dialogue"
+ },
+ "PRock01a.int:DialogueManager9:Speakers#0/Sentences.2": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "a5ffa464afc28bec850c134ec5ff559a1ac45074535496b7259f4293bdd06326",
+  "target": "哈！哈！哈！",
+  "text_role": "dialogue"
+ },
+ "PRock01a.int:PRock01a0:sClefCouloir#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
+ },
+ "PRock01a.int:PRock01a0:sClefDebarrasLingerie#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
+ },
+ "PRock01a.int:PRock01a0:sClefEntreeRotonde#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
+ },
+ "PRock01a.int:PRock01a0:sClefEscaliers#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
+ },
+ "PRock01a.int:PRock01a0:sClefPorteLocal#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
+ },
+ "PRock01a.int:PRock01a0:sClefSortieRotonde#0": {
+  "disposition": "translated",
+  "reason": "",
+  "review": "draft",
+  "review_source_sha256": null,
+  "source_sha256": "99a52df3ff3d499488e2fa28150c4106a2cb5e928891a830a9aa3922b2d32160",
+  "target": "钥匙",
+  "text_role": "other"
  }
 }
