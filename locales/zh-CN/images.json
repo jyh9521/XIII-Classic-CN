@@ -34581,6 +34581,1463 @@
      "line_gap": 0.05
     }
    ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prtexte01MD"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i3_2",
+     "box": [
+      3,
+      2,
+      110,
+      39
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      1,
+      111,
+      40
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      2,
+      110,
+      39
+     ],
+     "text": "监　区",
+     "fill": "ink:i3_2",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prsignalMD"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i5_14",
+     "box": [
+      5,
+      14,
+      38,
+      26
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      13,
+      39,
+      27
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      14,
+      38,
+      26
+     ],
+     "text": "禁止",
+     "fill": "ink:i5_14",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i7_31",
+     "box": [
+      7,
+      31,
+      35,
+      42
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      6,
+      30,
+      36,
+      43
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      7,
+      31,
+      35,
+      42
+     ],
+     "text": "入内",
+     "fill": "ink:i7_31",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i42_43",
+     "box": [
+      42,
+      43,
+      85,
+      61
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      41,
+      42,
+      86,
+      62
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      42,
+      43,
+      85,
+      61
+     ],
+     "text": "放射性\n物质",
+     "fill": "ink:i42_43",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "line_gap": 0.05
+    },
+    {
+     "op": "capture",
+     "name": "i86_41",
+     "box": [
+      86,
+      41,
+      127,
+      61
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      85,
+      40,
+      128,
+      62
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      86,
+      41,
+      127,
+      61
+     ],
+     "text": "有毒\n化学品",
+     "fill": "ink:i86_41",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     },
+     "line_gap": 0.05
+    },
+    {
+     "op": "capture",
+     "name": "i22_75",
+     "box": [
+      22,
+      75,
+      81,
+      102
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      21,
+      74,
+      82,
+      103
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      22,
+      75,
+      81,
+      102
+     ],
+     "text": "高　压",
+     "fill": "ink:i22_75",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i36_103",
+     "box": [
+      36,
+      103,
+      77,
+      117
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      33,
+      101,
+      80,
+      119
+     ],
+     "by": "light",
+     "tol": 140,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      36,
+      103,
+      77,
+      117
+     ],
+     "text": "危险",
+     "fill": "ink:i36_103",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i87_111",
+     "box": [
+      87,
+      111,
+      126,
+      121
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      86,
+      110,
+      127,
+      122
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      87,
+      111,
+      126,
+      121
+     ],
+     "text": "焚化炉",
+     "fill": "ink:i87_111",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prsignal01"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i2_2",
+     "box": [
+      2,
+      3,
+      104,
+      15
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      2,
+      105,
+      13
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      2,
+      104,
+      15
+     ],
+     "text": "约翰森医生",
+     "fill": "ink:i2_2",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_17",
+     "box": [
+      2,
+      18,
+      104,
+      30
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      17,
+      105,
+      28
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      17,
+      104,
+      30
+     ],
+     "text": "迈耶医生",
+     "fill": "ink:i2_17",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_32",
+     "box": [
+      2,
+      33,
+      104,
+      45
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      32,
+      105,
+      43
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      32,
+      104,
+      45
+     ],
+     "text": "勒克莱尔医生",
+     "fill": "ink:i2_32",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_48",
+     "box": [
+      2,
+      49,
+      104,
+      61
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      48,
+      105,
+      59
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      48,
+      104,
+      61
+     ],
+     "text": "接待处",
+     "fill": "ink:i2_48",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_64",
+     "box": [
+      2,
+      65,
+      104,
+      77
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      64,
+      105,
+      75
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      64,
+      104,
+      77
+     ],
+     "text": "停尸间",
+     "fill": "ink:i2_64",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_81",
+     "box": [
+      2,
+      82,
+      104,
+      94
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      81,
+      105,
+      92
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      81,
+      104,
+      94
+     ],
+     "text": "储藏室",
+     "fill": "ink:i2_81",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_96",
+     "box": [
+      2,
+      97,
+      104,
+      109
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      96,
+      105,
+      107
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      96,
+      104,
+      109
+     ],
+     "text": "更衣室",
+     "fill": "ink:i2_96",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    },
+    {
+     "op": "capture",
+     "name": "i2_112",
+     "box": [
+      2,
+      113,
+      104,
+      125
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      112,
+      105,
+      123
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#e6dcbc"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      112,
+      104,
+      125
+     ],
+     "text": "A 区",
+     "fill": "ink:i2_112",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prpark"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i50_1",
+     "box": [
+      50,
+      1,
+      71,
+      18
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      49,
+      0,
+      72,
+      19
+     ],
+     "by": "light",
+     "tol": 140,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      50,
+      1,
+      71,
+      18
+     ],
+     "text": "禁止",
+     "fill": "ink:i50_1",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i50_22",
+     "box": [
+      50,
+      22,
+      91,
+      36
+     ],
+     "by": "sat",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      44,
+      20,
+      94,
+      37
+     ],
+     "by": "sat",
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      50,
+      22,
+      91,
+      36
+     ],
+     "text": "停车",
+     "fill": "ink:i50_22",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i51_39",
+     "box": [
+      51,
+      39,
+      89,
+      53
+     ],
+     "by": "sat",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      44,
+      38,
+      93,
+      55
+     ],
+     "by": "sat",
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      51,
+      39,
+      89,
+      53
+     ],
+     "text": "2-6 点",
+     "fill": "ink:i51_39",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i17_74",
+     "box": [
+      17,
+      74,
+      83,
+      89
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      8,
+      72,
+      86,
+      91
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      17,
+      74,
+      83,
+      89
+     ],
+     "text": "专用车位",
+     "fill": "ink:i17_74",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i2_97",
+     "box": [
+      2,
+      97,
+      81,
+      111
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      96,
+      84,
+      112
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      97,
+      81,
+      111
+     ],
+     "text": "约翰森医生",
+     "fill": "ink:i2_97",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prplaque"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i15_3",
+     "box": [
+      15,
+      3,
+      47,
+      13
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "#d8c8a0"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      14,
+      2,
+      48,
+      14
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#d8c8a0"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      15,
+      3,
+      47,
+      13
+     ],
+     "text": "医生",
+     "fill": "ink:i15_3",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i2_12",
+     "box": [
+      2,
+      12,
+      62,
+      24
+     ],
+     "by": "dark",
+     "tol": 60,
+     "bg": "#d8c8a0"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      11,
+      63,
+      25
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "#d8c8a0"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      12,
+      62,
+      24
+     ],
+     "text": "约翰森",
+     "fill": "ink:i2_12",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "prplan"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i118_222",
+     "box": [
+      118,
+      222,
+      227,
+      241
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      113,
+      219,
+      229,
+      247
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      118,
+      222,
+      227,
+      241
+     ],
+     "text": "您在此处",
+     "fill": "ink:i118_222",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.1
+    }
+   ]
+  },
+  {
+   "package": "XIIISanc01",
+   "tiles": [
+    [
+     "SAcaveau"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "c",
+     "box": [
+      100,
+      86,
+      180,
+      96
+     ],
+     "by": "bright",
+     "tol": 62
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      48,
+      78,
+      216,
+      176
+     ],
+     "mask_box": [
+      [
+       52,
+       82,
+       212,
+       172
+      ]
+     ],
+     "margin": 3,
+     "grain": 0.7
+    },
+    {
+     "op": "ctext",
+     "box": [
+      54,
+      84,
+      210,
+      97
+     ],
+     "text": "此处长眠",
+     "fill": "#b09a78",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#2a1c0c"
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      54,
+      104,
+      210,
+      118
+     ],
+     "text": "塞缪尔·威拉德",
+     "fill": "#b09a78",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#2a1c0c"
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      54,
+      123,
+      210,
+      136
+     ],
+     "text": "享年约五十八岁",
+     "fill": "#b09a78",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#2a1c0c"
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      54,
+      140,
+      210,
+      153
+     ],
+     "text": "卒　于",
+     "fill": "#b09a78",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#2a1c0c"
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      54,
+      158,
+      210,
+      170
+     ],
+     "text": "1689 年 3 月 15 日",
+     "fill": "#b09a78",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.18
+     },
+     "shadow": {
+      "dx": 1,
+      "dy": 1,
+      "color": "#2a1c0c"
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIISanc01",
+   "tiles": [
+    [
+     "SAmaptablo"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i2_0",
+     "box": [
+      2,
+      0,
+      110,
+      10
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      -1,
+      111,
+      11
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      0,
+      110,
+      10
+     ],
+     "text": "美利坚合众国",
+     "fill": "#f0eee8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIISanc02a",
+   "tiles": [
+    [
+     "SAmaptablo"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i2_0",
+     "box": [
+      2,
+      0,
+      110,
+      10
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      -1,
+      111,
+      11
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      0,
+      110,
+      10
+     ],
+     "text": "美利坚合众国",
+     "fill": "#f0eee8",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIISPADS",
+   "tiles": [
+    [
+     "spaevacuA"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      2,
+      22,
+      62,
+      42
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      22,
+      60,
+      41
+     ],
+     "text": "疏　散",
+     "fill": "#141408",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.26
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIITelepherique",
+   "tiles": [
+    [
+     "TLfusible"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i8_48",
+     "box": [
+      8,
+      48,
+      56,
+      59
+     ],
+     "by": "dark",
+     "tol": 50
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      47,
+      57,
+      60
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      48,
+      56,
+      59
+     ],
+     "text": "保险丝",
+     "fill": "ink:i8_48",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "slant": 0.3,
+     "tracking": 0.2
+    }
+   ]
   }
  ]
 }
