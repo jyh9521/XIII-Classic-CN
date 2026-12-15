@@ -32929,6 +32929,1658 @@
      "line_gap": 0.1
     }
    ]
+  },
+  {
+   "package": "XIIIPalace",
+   "tiles": [
+    [
+     "plift"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i6_7",
+     "box": [
+      6,
+      7,
+      58,
+      23
+     ],
+     "by": "sat",
+     "tol": 80
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      6,
+      59,
+      24
+     ],
+     "by": "sat",
+     "tol": 70,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      7,
+      58,
+      23
+     ],
+     "text": "电　梯",
+     "fill": "ink:i6_7",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.24
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPalace",
+   "tiles": [
+    [
+     "Pplan"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i124_7",
+     "box": [
+      124,
+      7,
+      229,
+      21
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      116,
+      4,
+      238,
+      23
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      124,
+      7,
+      229,
+      21
+     ],
+     "text": "平　面　图",
+     "fill": "ink:i124_7",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      156,
+      48,
+      175,
+      58
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      157,
+      49,
+      174,
+      57
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      189,
+      48,
+      208,
+      58
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      190,
+      49,
+      207,
+      57
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      222,
+      48,
+      241,
+      58
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      223,
+      49,
+      240,
+      57
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      105,
+      61,
+      126,
+      71
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      106,
+      62,
+      125,
+      70
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      106,
+      103,
+      126,
+      113
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      107,
+      104,
+      125,
+      112
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      229,
+      93,
+      246,
+      102
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      230,
+      94,
+      245,
+      101
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      154,
+      185,
+      174,
+      195
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      155,
+      186,
+      173,
+      194
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      188,
+      185,
+      208,
+      195
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      189,
+      186,
+      207,
+      194
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      221,
+      185,
+      241,
+      195
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      222,
+      186,
+      240,
+      194
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      153,
+      223,
+      173,
+      233
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      154,
+      224,
+      172,
+      232
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      185,
+      223,
+      206,
+      233
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      186,
+      224,
+      205,
+      232
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      221,
+      223,
+      241,
+      233
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      222,
+      224,
+      240,
+      232
+     ],
+     "text": "卧室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      68,
+      19,
+      101,
+      39
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      69,
+      20,
+      100,
+      38
+     ],
+     "text": "台球\n室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      146,
+      92,
+      186,
+      112
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      147,
+      93,
+      185,
+      111
+     ],
+     "text": "会议室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      187,
+      92,
+      227,
+      112
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      188,
+      93,
+      226,
+      111
+     ],
+     "text": "会议室",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      109,
+      151,
+      128,
+      161
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      110,
+      152,
+      127,
+      160
+     ],
+     "text": "大厅",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      179,
+      151,
+      214,
+      161
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      180,
+      152,
+      213,
+      160
+     ],
+     "text": "花园",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      55,
+      145,
+      71,
+      156
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      56,
+      146,
+      70,
+      155
+     ],
+     "text": "电梯",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      55,
+      164,
+      71,
+      175
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      56,
+      165,
+      70,
+      174
+     ],
+     "text": "电梯",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      39,
+      225,
+      55,
+      236
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      40,
+      226,
+      54,
+      235
+     ],
+     "text": "电梯",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      78,
+      187,
+      106,
+      206
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      79,
+      188,
+      105,
+      205
+     ],
+     "text": "衣帽\n间",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      74,
+      221,
+      110,
+      233
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      75,
+      222,
+      109,
+      232
+     ],
+     "text": "洗衣房",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      116,
+      241,
+      135,
+      252
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      117,
+      242,
+      134,
+      251
+     ],
+     "text": "出口",
+     "fill": "#f4f0f0",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPalace",
+   "tiles": [
+    [
+     "Pplan2M"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      10,
+      2,
+      52,
+      40
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      2,
+      50,
+      13
+     ],
+     "text": "您",
+     "fill": "#f0f040",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      12,
+      14,
+      50,
+      26
+     ],
+     "text": "在",
+     "fill": "#f0f040",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      10,
+      28,
+      52,
+      40
+     ],
+     "text": "此处",
+     "fill": "#f0f040",
+     "hand": {
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.45,
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPrison",
+   "tiles": [
+    [
+     "prtexte01MD"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i3_2",
+     "box": [
+      3,
+      2,
+      110,
+      39
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      2,
+      1,
+      111,
+      40
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      3,
+      2,
+      110,
+      39
+     ],
+     "text": "监　区",
+     "fill": "ink:i3_2",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIIPrison",
+   "tiles": [
+    [
+     "prposter"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i2_101",
+     "box": [
+      2,
+      101,
+      71,
+      124
+     ],
+     "by": "dark",
+     "tol": 40,
+     "bg": "median:20,96,40,99"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      1,
+      100,
+      72,
+      125
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "median:20,96,40,99"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      101,
+      71,
+      124
+     ],
+     "text": "脱衣舞",
+     "fill": "ink:i2_101",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i72_7",
+     "box": [
+      72,
+      7,
+      126,
+      23
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      71,
+      6,
+      127,
+      24
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      72,
+      7,
+      126,
+      23
+     ],
+     "text": "凯特",
+     "fill": "ink:i72_7",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIIPrison",
+   "tiles": [
+    [
+     "prcartonbiere"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i29_77",
+     "box": [
+      29,
+      77,
+      106,
+      95
+     ],
+     "by": "dark",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      28,
+      76,
+      107,
+      96
+     ],
+     "by": "dark",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      29,
+      77,
+      106,
+      95
+     ],
+     "text": "德州佬",
+     "fill": "ink:i29_77",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2,
+      "slant": 0.2
+     },
+     "outline": {
+      "width": 1,
+      "color": "#e8d8c8"
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i27_96",
+     "box": [
+      27,
+      96,
+      111,
+      112
+     ],
+     "by": "dark",
+     "tol": 50,
+     "bg": "median:20,113,110,116"
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      22,
+      95,
+      113,
+      113
+     ],
+     "by": "dark",
+     "tol": 40,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2,
+     "bg": "median:20,113,110,116"
+    },
+    {
+     "op": "ctext",
+     "box": [
+      27,
+      96,
+      111,
+      112
+     ],
+     "text": "艾尔啤酒",
+     "fill": "#6a4a3a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIISMarin",
+   "tiles": [
+    [
+     "SMkey02"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i5_12",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      11,
+      63,
+      26
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "text": "插入钥匙",
+     "fill": "ink:i5_12",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i20_25",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "by": "light",
+     "tol": 160
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      19,
+      24,
+      45,
+      39
+     ],
+     "by": "light",
+     "tol": 150,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "text": "然后",
+     "fill": "ink:i20_25",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i8_38",
+     "box": [
+      8,
+      38,
+      58,
+      51
+     ],
+     "by": "light",
+     "tol": 170
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      37,
+      59,
+      52
+     ],
+     "by": "light",
+     "tol": 160,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      38,
+      58,
+      51
+     ],
+     "text": "向左转",
+     "fill": "ink:i8_38",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIISMarin",
+   "tiles": [
+    [
+     "SMkey03"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i5_12",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "by": "light",
+     "tol": 120
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      4,
+      11,
+      63,
+      26
+     ],
+     "by": "light",
+     "tol": 110,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      5,
+      12,
+      62,
+      25
+     ],
+     "text": "插入钥匙",
+     "fill": "ink:i5_12",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i20_25",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "by": "light",
+     "tol": 110
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      19,
+      24,
+      45,
+      39
+     ],
+     "by": "light",
+     "tol": 100,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      20,
+      25,
+      44,
+      38
+     ],
+     "text": "然后",
+     "fill": "ink:i20_25",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i8_38",
+     "box": [
+      8,
+      38,
+      58,
+      51
+     ],
+     "by": "light",
+     "tol": 110
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      37,
+      59,
+      52
+     ],
+     "by": "light",
+     "tol": 100,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      38,
+      58,
+      51
+     ],
+     "text": "向左转",
+     "fill": "ink:i8_38",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "package": "XIIISMarin",
+   "tiles": [
+    [
+     "SMpancart"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "capture",
+     "name": "i8_8",
+     "box": [
+      8,
+      8,
+      93,
+      22
+     ],
+     "by": "sat",
+     "tol": 60
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      7,
+      7,
+      94,
+      23
+     ],
+     "by": "sat",
+     "tol": 50,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      8,
+      93,
+      22
+     ],
+     "text": "电力",
+     "fill": "#a83020",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.22
+     },
+     "tracking": 0.4
+    },
+    {
+     "op": "capture",
+     "name": "i29_36",
+     "box": [
+      29,
+      36,
+      65,
+      48
+     ],
+     "by": "light",
+     "tol": 150
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      28,
+      35,
+      66,
+      49
+     ],
+     "by": "light",
+     "tol": 140,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      29,
+      36,
+      65,
+      48
+     ],
+     "text": "区域",
+     "fill": "ink:i29_36",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i4_70",
+     "box": [
+      4,
+      70,
+      61,
+      94
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      3,
+      69,
+      62,
+      95
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      74,
+      57,
+      90
+     ],
+     "text": "船长室",
+     "fill": "ink:i4_70",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.13
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i67_70",
+     "box": [
+      67,
+      70,
+      125,
+      94
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      66,
+      69,
+      126,
+      95
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      71,
+      74,
+      121,
+      90
+     ],
+     "text": "军官室",
+     "fill": "ink:i67_70",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.13
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i6_99",
+     "box": [
+      6,
+      99,
+      63,
+      121
+     ],
+     "by": "light",
+     "tol": 140
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      98,
+      64,
+      122
+     ],
+     "by": "light",
+     "tol": 130,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      99,
+      63,
+      121
+     ],
+     "text": "核　区",
+     "fill": "ink:i6_99",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15
+     }
+    },
+    {
+     "op": "capture",
+     "name": "i67_101",
+     "box": [
+      67,
+      101,
+      126,
+      122
+     ],
+     "by": "dark",
+     "tol": 40
+    },
+    {
+     "op": "inpaint",
+     "box": [
+      66,
+      100,
+      127,
+      123
+     ],
+     "by": "dark",
+     "tol": 30,
+     "dilate": 1,
+     "grain": 0.4,
+     "margin": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      67,
+      101,
+      126,
+      122
+     ],
+     "text": "导航\n控制",
+     "fill": "ink:i67_101",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.2
+     },
+     "line_gap": 0.05
+    }
+   ]
   }
  ]
 }
