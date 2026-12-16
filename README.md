@@ -1,6 +1,6 @@
 # 杀手13（XIII - Classic）简体中文汉化
 
-Steam 版《XIII - Classic》（2003）的简体中文汉化补丁。界面、任务目标、简报、剧情对话、带字贴图、敌人头顶的拟声词和过场视频字幕全部中文化，并自带完整的高清材质。中文显示做成 [XIII: Mongoose Fix](https://github.com/TGP482/XIII-MongooseFix)（MIT）里的一个模块，汉化和它的宽屏、高帧率、界面缩放等修复一起装。
+Steam 版《XIII - Classic》（2003）的简体中文汉化补丁。界面、任务目标、简报、剧情对话、带字贴图、敌人头顶的拟声词和过场视频字幕全部中文化，并自带完整的高清材质。**本补丁基于 [XIII: Mongoose Fix](https://github.com/TGP482/XIII-MongooseFix)（MIT）制作**：中文显示做成它的一个模块，汉化和它的宽屏、高帧率、界面缩放等修复一起装。
 
 ## 下载和安装
 
