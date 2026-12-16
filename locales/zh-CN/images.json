@@ -47455,17 +47455,17 @@
     {
      "op": "ctext",
      "box": [
-      3,
-      38,
-      125,
-      76
+      4,
+      26,
+      124,
+      96
      ],
-     "text": "嗡嗡嗡",
+     "text": "嗡嗡",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.09,
       "slant": 0.12,
       "jitter": [
        0,
@@ -47480,10 +47480,10 @@
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.4,
       "color": "#080808"
      },
-     "tracking": 0.0,
+     "tracking": 0.03,
      "line_gap": -0.05
     }
    ]
@@ -47951,21 +47951,21 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.1,
       "slant": 0.12,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.5,
       "color": "#080808"
      },
-     "tracking": 0.0,
+     "tracking": 0.04,
      "line_gap": -0.05,
      "angle": 8
     }
@@ -48153,30 +48153,30 @@
      "op": "ctext",
      "box": [
       8,
-      15,
-      119,
-      107
+      16,
+      120,
+      114
      ],
      "text": "嘎嘎",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.1,
       "slant": 0.12,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.5,
       "color": "#080408"
      },
-     "tracking": 0.0,
+     "tracking": 0.04,
      "line_gap": -0.05,
      "angle": -12
     }
@@ -48254,16 +48254,16 @@
      "op": "ctext",
      "box": [
       4,
-      40,
-      125,
-      86
+      28,
+      124,
+      100
      ],
      "text": "嘀嗒",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.095,
       "slant": 0.12,
       "jitter": [
        0,
@@ -48274,7 +48274,7 @@
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.5,
       "color": "#080408"
      },
      "tracking": 0.0,
