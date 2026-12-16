@@ -17843,7 +17843,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "dc8659db6d416dc32fcad510cc921af3c7eaf1176ddedfbe050ecf708fbac087",
-  "target": "进入",
+  "target": "回车键",
   "text_role": "other"
  },
  "xidinterf.int:XIIIWindow:EscapeText#0": {
@@ -17852,7 +17852,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "037c968467aa3fd7c059c7d0b57e3460aa332f30db816efcd98943724a1d8db0",
-  "target": "退出",
+  "target": "ESC键",
   "text_role": "other"
  },
  "xidinterf.int:XIIIWindow:MyFailureMessage[0]#0": {
