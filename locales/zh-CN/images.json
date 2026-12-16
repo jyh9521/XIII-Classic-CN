@@ -46571,10 +46571,10 @@
     {
      "op": "ctext",
      "box": [
+      10,
       8,
-      9,
-      250,
-      118
+      246,
+      120
      ],
      "text": "呜！呜！",
      "fill": "#ffc241",
@@ -46582,13 +46582,14 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.15,
-      "slant": 0.12,
+      "slant": 0.45,
       "jitter": [
        0,
        0.05,
        6
       ],
-      "bounce": 0.03
+      "bounce": 0.03,
+      "condense": 0.75
      },
      "outline": {
       "width": 2.3,
@@ -46596,7 +46597,8 @@
      },
      "tracking": 0.0,
      "line_gap": -0.05,
-     "angle": 6
+     "angle": -4,
+     "slant": 0.3
     }
    ]
   },
@@ -46941,10 +46943,10 @@
     {
      "op": "ctext",
      "box": [
-      9,
       10,
-      250,
-      118
+      8,
+      246,
+      120
      ],
      "text": "呜呜呜！",
      "fill": "#e6ce31",
@@ -46952,13 +46954,14 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.15,
-      "slant": 0.12,
+      "slant": 0.45,
       "jitter": [
        0,
        0.05,
        6
       ],
-      "bounce": 0.03
+      "bounce": 0.03,
+      "condense": 0.75
      },
      "outline": {
       "width": 2.3,
@@ -46966,7 +46969,8 @@
      },
      "tracking": 0.0,
      "line_gap": -0.05,
-     "angle": 6
+     "angle": 0,
+     "slant": 0.3
     }
    ]
   },
