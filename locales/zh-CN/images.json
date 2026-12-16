@@ -6783,7 +6783,7 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.19,
+      "weight": 0.21,
       "condense": 0.9
      },
      "line_gap": 0.12
@@ -7250,7 +7250,8 @@
        21
       ]
      ],
-     "grain": 0.1
+     "grain": 0.15,
+     "method": "smooth"
     },
     {
      "op": "inpaint",
@@ -7274,7 +7275,8 @@
        33
       ]
      ],
-     "grain": 0.7
+     "grain": 0.15,
+     "method": "smooth"
     },
     {
      "op": "inpaint",
@@ -7298,7 +7300,8 @@
        42
       ]
      ],
-     "grain": 0.7
+     "grain": 0.15,
+     "method": "smooth"
     },
     {
      "op": "ctext",
@@ -7315,7 +7318,10 @@
       "pen": "square",
       "weight": 0.22
      },
-     "tracking": 1.0
+     "tracking": 1.2,
+     "size": 15,
+     "pixel": false,
+     "pad": 0
     },
     {
      "op": "ctext",
@@ -7330,7 +7336,7 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2
+      "weight": 0.17
      },
      "tracking": 0.08
     }
@@ -7385,7 +7391,7 @@
      "op": "inpaint",
      "box": [
       8,
-      2,
+      4,
       122,
       63
      ],
@@ -7408,18 +7414,22 @@
     {
      "op": "ctext",
      "box": [
-      30,
-      1,
-      98,
-      13
+      28,
+      3,
+      102,
+      16
      ],
      "text": "警告！",
-     "fill": "ink:r",
+     "fill": "#c42a1c",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2
-     }
+     },
+     "pad": 0,
+     "size": 13.5,
+     "pixel_max": 12,
+     "bold": false
     },
     {
      "op": "ctext",
@@ -7450,11 +7460,11 @@
       124
      ],
      "text": "未经授权\n人员\n禁止入内",
-     "fill": "ink:r2",
+     "fill": "#a8301c",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2,
+      "weight": 0.22,
       "condense": 0.9
      },
      "line_gap": 0.12,
@@ -7676,7 +7686,7 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.17
+      "weight": 0.21
      },
      "line_gap": 0.12,
      "tracking": 0.1
@@ -7825,7 +7835,7 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.19
+      "weight": 0.21
      },
      "line_gap": 0.1,
      "tracking": 0.3
@@ -9187,12 +9197,13 @@
      "fill": "#e8f0e0",
      "glow": {
       "color": "#5a7a60",
-      "radius": 1.5,
-      "strength": 1.0
+      "radius": 1.0,
+      "strength": 0.6
      },
      "hand": {
-      "cap": "round",
-      "weight": 0.12
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.18
      },
      "tracking": 0.15
     }
@@ -12303,12 +12314,12 @@
      "box": [
       0,
       0,
-      111,
+      106,
       22
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -12334,7 +12345,7 @@
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -12355,12 +12366,12 @@
      "box": [
       1,
       41,
-      111,
+      106,
       63
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -12376,9 +12387,10 @@
      "text": "辐射危险",
      "fill": "ink:i30",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.19
      },
      "stencil": 0.3
     },
@@ -12393,9 +12405,10 @@
      "text": "注　意",
      "fill": "ink:i28",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.21
      },
      "stencil": 0.3
     },
@@ -12410,9 +12423,10 @@
      "text": "X 射线",
      "fill": "ink:i29",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.17
      },
      "stencil": 0.3
     }
@@ -12926,7 +12940,7 @@
       "r1": 61.5
      },
      "method": "smooth",
-     "grain": 0.3,
+     "grain": 0.08,
      "poly": [
       [
        124.9,
@@ -13136,25 +13150,27 @@
       0,
       0,
       118,
-      14
+      15
      ],
-     "text": "翡翠基地",
-     "fill": "#1e1a10",
+     "text": "翡翠　基地",
+     "fill": "#262016",
      "hand": {
       "skeleton": "serif",
       "pen": "hbar",
       "contrast": 0.45,
-      "weight": 0.17
+      "weight": 0.12
      },
-     "tracking": 0.5,
+     "tracking": 0.3,
      "arc": {
       "cx": 64,
       "cy": 50,
-      "r": 55,
+      "r": 53,
       "a0": 242,
       "a1": 118,
       "inner": true
-     }
+     },
+     "size": 14,
+     "pixel_max": 12
     }
    ]
   },
@@ -13187,7 +13203,7 @@
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -13203,12 +13219,14 @@
      "text": "仓库",
      "fill": "ink:i3",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.19
      },
      "stencil": 0.3,
-     "tracking": 0.3
+     "tracking": 0.15,
+     "align": "left"
     },
     {
      "op": "capture",
@@ -13231,7 +13249,7 @@
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -13247,12 +13265,14 @@
      "text": "警局",
      "fill": "ink:i4",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.19
      },
      "stencil": 0.3,
-     "tracking": 0.3
+     "tracking": 0.15,
+     "align": "left"
     },
     {
      "op": "capture",
@@ -13275,7 +13295,7 @@
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -13291,12 +13311,14 @@
      "text": "监狱",
      "fill": "ink:i5",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.19
      },
      "stencil": 0.3,
-     "tracking": 0.3
+     "tracking": 0.15,
+     "align": "left"
     },
     {
      "op": "capture",
@@ -13319,7 +13341,7 @@
      ],
      "tol": 30,
      "dilate": 2,
-     "grain": 0.5,
+     "grain": 0.1,
      "bg": "#000000",
      "method": "smooth",
      "plate": "median"
@@ -13335,12 +13357,14 @@
      "text": "出口",
      "fill": "ink:i6",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.2
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.5,
+      "weight": 0.19
      },
      "stencil": 0.3,
-     "tracking": 0.3
+     "tracking": 0.15,
+     "align": "left"
     }
    ]
   },
@@ -14198,27 +14222,31 @@
       100
      ],
      "by": "dark",
-     "tol": 50,
+     "tol": 40,
      "bg": "median:40,100,90,104",
-     "dilate": 1
+     "dilate": 2,
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.12
     },
     {
      "op": "ctext",
      "box": [
-      33,
-      75,
-      100,
-      100
+      31,
+      74,
+      102,
+      101
      ],
      "text": "白宫\n华盛顿",
      "fill": "ink:k",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.16
+      "weight": 0.2
      },
      "line_gap": 0.1,
-     "tracking": 0.2
+     "tracking": 0.4,
+     "pad": 0
     }
    ]
   },
@@ -34173,23 +34201,25 @@
      ],
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "by": "dark"
+     "grain": 0.08,
+     "by": "dark",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "inpaint",
      "box": [
-      61,
-      137,
-      94,
-      144
+      71,
+      138,
+      109,
+      143
      ],
-     "tol": 40,
+     "tol": 236,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "by": "dark"
+     "grain": 0.08,
+     "by": "lum",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "inpaint",
@@ -34201,9 +34231,10 @@
      ],
      "tol": 40,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "by": "dark"
+     "grain": 0.08,
+     "by": "dark",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -34214,30 +34245,33 @@
       118
      ],
      "text": "特别探员",
-     "fill": "ink:k",
+     "fill": "#141414",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.16
+      "weight": 0.2
      },
-     "tracking": 0.3
+     "tracking": 0.15,
+     "size": 13
     },
     {
      "op": "ctext",
      "box": [
-      60,
-      137,
-      95,
+      70,
+      135,
+      110,
       144
      ],
      "text": "签名",
-     "fill": "ink:k",
+     "fill": "#3a3a3a",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.14
      },
-     "tracking": 0.3
+     "tracking": 0.1,
+     "size": 8,
+     "pixel_max": 8
     },
     {
      "op": "ctext",
@@ -37266,20 +37300,23 @@
       20,
       67,
       118,
-      99
+      102
      ],
      "by": "dark",
-     "tol": 35,
+     "tol": 30,
      "bg": "median:30,100,90,104",
-     "dilate": 1
+     "dilate": 2,
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.12
     },
     {
      "op": "ctext",
      "box": [
-      24,
-      69,
-      114,
-      94
+      22,
+      67,
+      116,
+      96
      ],
      "text": "白宫\n华盛顿",
      "fill": "ink:k",
@@ -37289,7 +37326,8 @@
       "weight": 0.2
      },
      "line_gap": 0.1,
-     "tracking": 0.2
+     "tracking": 0.5,
+     "pad": 0
     }
    ]
   },
@@ -37809,88 +37847,76 @@
    ],
    "ops": [
     {
-     "op": "capture",
-     "name": "i119_82",
-     "box": [
-      119,
-      82,
-      184,
-      91
-     ],
-     "by": "sat",
-     "tol": 50
-    },
-    {
      "op": "inpaint",
      "box": [
-      118,
-      81,
-      185,
+      126,
+      85,
+      187,
       92
      ],
-     "by": "sat",
-     "tol": 40,
+     "by": "bright",
+     "tol": 88,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
-    },
-    {
-     "op": "capture",
-     "name": "i119_91",
-     "box": [
-      119,
-      91,
-      184,
-      106
-     ],
-     "by": "light",
-     "tol": 110
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.2
     },
     {
      "op": "inpaint",
      "box": [
-      118,
-      90,
-      185,
-      109
+      127,
+      97,
+      184,
+      111
      ],
-     "by": "light",
-     "tol": 85,
+     "by": "dark",
+     "tol": 35,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.2
     },
     {
      "op": "ctext",
      "box": [
-      119,
-      91,
-      184,
-      108
-     ],
-     "text": "易　碎",
-     "fill": "#f2e4cc",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
-     }
-    },
-    {
-     "op": "ctext",
-     "box": [
-      119,
-      82,
-      184,
-      91
+      127,
+      84,
+      186,
+      93
      ],
      "text": "小心轻放",
-     "fill": "#a83424",
+     "fill": "#ecd6b8",
+     "angle": -2.5,
+     "pad": 0,
+     "pixel_max": 8,
+     "tracking": 0.5,
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.18
      }
+    },
+    {
+     "op": "ctext",
+     "box": [
+      128,
+      97,
+      183,
+      111
+     ],
+     "text": "易碎",
+     "fill": "#7a3a22",
+     "angle": -2.5,
+     "pad": 0,
+     "tracking": 0.6,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.21
+     },
+     "bold": true,
+     "size": 16,
+     "fit": true
     }
    ]
   },
@@ -37903,131 +37929,73 @@
    ],
    "ops": [
     {
-     "op": "capture",
-     "name": "i36_73",
-     "box": [
-      36,
-      73,
-      88,
-      82
-     ],
-     "by": "light",
-     "tol": 110
-    },
-    {
      "op": "inpaint",
      "box": [
-      35,
+      33,
       72,
       89,
-      83
-     ],
-     "by": "light",
-     "tol": 100,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
-    },
-    {
-     "op": "capture",
-     "name": "i45_82",
-     "box": [
-      45,
-      82,
-      78,
-      88
-     ],
-     "by": "light",
-     "tol": 110
-    },
-    {
-     "op": "inpaint",
-     "box": [
-      44,
-      81,
-      79,
-      89
-     ],
-     "by": "light",
-     "tol": 100,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
-    },
-    {
-     "op": "capture",
-     "name": "i36_88",
-     "box": [
-      36,
-      88,
-      92,
-      95
-     ],
-     "by": "light",
-     "tol": 110
-    },
-    {
-     "op": "inpaint",
-     "box": [
-      35,
-      87,
-      93,
       96
      ],
-     "by": "light",
-     "tol": 100,
+     "by": "bright",
+     "tol": 82,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "method": "smooth",
+     "grain": 0.5
     },
     {
      "op": "ctext",
      "box": [
       36,
+      72,
       88,
-      92,
-      95
-     ],
-     "text": "批号：1890075 US 24",
-     "fill": "#b4b4b4",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.12
-     }
-    },
-    {
-     "op": "ctext",
-     "box": [
-      36,
-      73,
-      88,
-      82
+      80
      ],
      "text": "闪光弹",
-     "fill": "#b4b4b4",
+     "fill": "#a2a2a2",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.14
      },
-     "tracking": 0.3
+     "tracking": 0.5,
+     "pad": 0,
+     "pixel_max": 8
     },
     {
      "op": "ctext",
      "box": [
-      45,
-      82,
-      78,
+      44,
+      80,
+      80,
       88
      ],
      "text": "手榴弹",
-     "fill": "#b4b4b4",
+     "fill": "#9a9a9a",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.14
-     }
+     },
+     "pad": 0,
+     "pixel_max": 8
+    },
+    {
+     "op": "ctext",
+     "box": [
+      34,
+      88,
+      90,
+      96
+     ],
+     "text": "批号1890075",
+     "fill": "#9a9a9a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.12
+     },
+     "pad": 0,
+     "pixel_max": 8
     }
    ]
   },
@@ -38056,16 +38024,17 @@
      "op": "inpaint",
      "box": [
       9,
-      0,
+      1,
       52,
       10
      ],
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#e6e6e6"
+     "grain": 0.12,
+     "bg": "#e6e6e6",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -38080,7 +38049,7 @@
      "hand": {
       "skeleton": "serif",
       "pen": "square",
-      "weight": 0.2
+      "weight": 0.17
      },
      "tracking": 0.3
     },
@@ -38100,7 +38069,7 @@
     {
      "op": "inpaint",
      "box": [
-      9,
+      11,
       12,
       47,
       23
@@ -38108,16 +38077,17 @@
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#e6e6e6"
+     "grain": 0.12,
+     "bg": "#e6e6e6",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      10,
+      11,
       12,
-      46,
+      47,
       23
      ],
      "text": "物理学",
@@ -38125,7 +38095,7 @@
      "hand": {
       "skeleton": "serif",
       "pen": "square",
-      "weight": 0.2
+      "weight": 0.15
      },
      "tracking": 0.1
     }
@@ -38791,15 +38761,16 @@
      "op": "inpaint",
      "box": [
       3,
-      1,
+      2,
       60,
       13
      ],
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -38814,9 +38785,9 @@
      "hand": {
       "skeleton": "serif",
       "pen": "square",
-      "weight": 0.2
+      "weight": 0.15
      },
-     "tracking": 0.2
+     "tracking": 0.9
     }
    ]
   },
@@ -38843,16 +38814,17 @@
     {
      "op": "inpaint",
      "box": [
-      77,
+      78,
       26,
       115,
-      35
+      34
      ],
      "by": "sat",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.3,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "capture",
@@ -38869,16 +38841,18 @@
     {
      "op": "inpaint",
      "box": [
-      77,
+      78,
       33,
       115,
-      42
+      41
      ],
-     "by": "sat",
-     "tol": 30,
+     "by": "dark",
+     "tol": 40,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.3,
+     "method": "smooth",
+     "plate": "rows",
+     "bg": "#c8c0b0"
     },
     {
      "op": "ctext",
@@ -38889,7 +38863,7 @@
       41
      ],
      "text": "暂停营业",
-     "fill": "ink:i78_34",
+     "fill": "#6a5a48",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -39790,16 +39764,17 @@
     {
      "op": "inpaint",
      "box": [
-      27,
+      26,
       3,
-      87,
-      27
+      88,
+      31
      ],
      "by": "sat",
      "tol": 40,
      "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.5,
+     "method": "smooth",
+     "plate": "rows"
     },
     {
      "op": "ctext",
@@ -39840,8 +39815,9 @@
      "by": "sat",
      "tol": 40,
      "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.5,
+     "method": "smooth",
+     "plate": "rows"
     },
     {
      "op": "capture",
@@ -39866,8 +39842,9 @@
      "by": "dark",
      "tol": 30,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.5,
+     "method": "smooth",
+     "plate": "rows"
     },
     {
      "op": "ctext",
@@ -39926,14 +39903,11 @@
     {
      "op": "inpaint",
      "box": [
-      0,
-      0,
-      77,
-      25
+      1,
+      2,
+      76,
+      24
      ],
-     "dilate": 1,
-     "grain": 0.5,
-     "margin": 3,
      "mask_box": [
       [
        2,
@@ -39941,31 +39915,31 @@
        74,
        22
       ]
-     ]
+     ],
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.12
     },
     {
      "op": "ctext",
      "box": [
-      3,
-      4,
-      73,
-      21
+      2,
+      1,
+      78,
+      24
      ],
      "text": "泡泡糖",
      "fill": "#f2ead2",
-     "hand": {
-      "pen": "round",
-      "weight": 0.2,
-      "jitter": [
-       0.03,
-       0.06,
-       5
-      ]
-     },
-     "tracking": 0.1,
+     "tracking": 0.04,
      "outline": {
-      "width": 1.2,
-      "color": "#3a2410"
+      "width": 0.8,
+      "color": "#2a1808"
+     },
+     "pad": 0,
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.11
      }
     },
     {
@@ -39983,27 +39957,28 @@
     {
      "op": "inpaint",
      "box": [
-      7,
+      10,
       39,
-      37,
-      59
+      30,
+      52
      ],
-     "by": "sat",
-     "tol": 50,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "by": "red",
+     "tol": 45,
+     "dilate": 2,
+     "method": "smooth",
+     "plate": "#dcdad0",
+     "grain": 0.3
     },
     {
      "op": "ctext",
      "box": [
-      8,
-      40,
-      36,
-      58
+      11,
+      39,
+      31,
+      53
      ],
-     "text": "新品!",
-     "fill": "ink:i8_40",
+     "text": "新品",
+     "fill": "#832c18",
      "hand": {
       "pen": "round",
       "weight": 0.18,
@@ -40013,7 +39988,10 @@
        5
       ]
      },
-     "angle": -10
+     "angle": -12,
+     "pad": 0,
+     "pixel_max": 10,
+     "bold": true
     },
     {
      "op": "capture",
@@ -40036,28 +40014,34 @@
       83
      ],
      "by": "bright",
-     "tol": 135,
-     "dilate": 1,
+     "tol": 100,
+     "dilate": 2,
      "grain": 0.4,
-     "margin": 2
+     "method": "smooth",
+     "plate": "rows",
+     "halo": 2,
+     "halo_tol": 25
     },
     {
      "op": "ctext",
      "box": [
-      24,
+      18,
       66,
       104,
-      83
+      84
      ],
-     "text": "牙　膏",
-     "fill": "ink:i10_69",
+     "text": "牙膏",
+     "fill": "#e6e0d4",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2,
-      "slant": 0.1
+      "weight": 0.075,
+      "slant": 0.18
      },
-     "tracking": 0.3
+     "tracking": 0.35,
+     "slant": 0.15,
+     "pad": 0,
+     "opacity": 0.95
     },
     {
      "op": "capture",
@@ -40083,15 +40067,15 @@
      "tol": 125,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "method": "smooth"
     },
     {
      "op": "ctext",
      "box": [
-      5,
-      112,
+      4,
+      113,
       40,
-      127
+      126
      ],
      "text": "微笑",
      "fill": "ink:i6_114",
@@ -40099,7 +40083,10 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.18
-     }
+     },
+     "size": 11,
+     "pixel_max": 12,
+     "pad": 0
     },
     {
      "op": "capture",
@@ -40116,24 +40103,24 @@
     {
      "op": "inpaint",
      "box": [
-      55,
+      58,
       112,
-      129,
-      126
+      127,
+      125
      ],
      "by": "bright",
-     "tol": 125,
+     "tol": 95,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "method": "smooth"
     },
     {
      "op": "ctext",
      "box": [
-      54,
-      112,
-      128,
-      127
+      56,
+      113,
+      127,
+      126
      ],
      "text": "忘掉烦恼！",
      "fill": "ink:i57_114",
@@ -40141,7 +40128,10 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.18
-     }
+     },
+     "pad": 0,
+     "size": 11,
+     "pixel_max": 12
     }
    ]
   },
@@ -40366,32 +40356,105 @@
      "op": "inpaint",
      "box": [
       1,
-      10,
-      73,
-      33
+      8,
+      74,
+      35
      ],
      "by": "dark",
      "tol": 40,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "median:62,36,72,42"
+     "dilate": 2,
+     "grain": 0.3,
+     "bg": "median:62,36,72,42",
+     "method": "lattice",
+     "poly": [
+      [
+       1,
+       8
+      ],
+      [
+       64,
+       8
+      ],
+      [
+       71,
+       13
+      ],
+      [
+       71,
+       35
+      ],
+      [
+       1,
+       35
+      ]
+     ],
+     "lattice": [
+      21,
+      23
+     ],
+     "area": [
+      2,
+      2,
+      125,
+      62
+     ],
+     "avoid": [
+      [
+       58,
+       0,
+       82,
+       14
+      ],
+      [
+       64,
+       8,
+       94,
+       30
+      ],
+      [
+       78,
+       20,
+       106,
+       46
+      ],
+      [
+       90,
+       36,
+       124,
+       64
+      ],
+      [
+       1,
+       8,
+       74,
+       35
+      ],
+      [
+       1,
+       41,
+       60,
+       64
+      ]
+     ]
     },
     {
      "op": "ctext",
      "box": [
-      2,
+      3,
       11,
       72,
-      32
+      34
      ],
-     "text": "畅　饮",
-     "fill": "ink:i2_11",
+     "text": "畅饮",
+     "fill": "#4a2410",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.22
-     }
+      "weight": 0.18
+     },
+     "pad": 0,
+     "tracking": 0.05,
+     "align": "left"
     },
     {
      "op": "capture",
@@ -40410,32 +40473,83 @@
      "op": "inpaint",
      "box": [
       1,
-      43,
-      59,
+      41,
+      60,
       64
      ],
      "by": "dark",
      "tol": 40,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "median:62,36,72,42"
+     "dilate": 2,
+     "grain": 0.3,
+     "bg": "median:62,36,72,42",
+     "method": "lattice",
+     "lattice": [
+      21,
+      23
+     ],
+     "area": [
+      2,
+      2,
+      125,
+      62
+     ],
+     "avoid": [
+      [
+       58,
+       0,
+       82,
+       14
+      ],
+      [
+       64,
+       8,
+       94,
+       30
+      ],
+      [
+       78,
+       20,
+       106,
+       46
+      ],
+      [
+       90,
+       36,
+       124,
+       64
+      ],
+      [
+       1,
+       8,
+       74,
+       35
+      ],
+      [
+       1,
+       41,
+       60,
+       64
+      ]
+     ]
     },
     {
      "op": "ctext",
      "box": [
-      2,
-      44,
+      3,
+      42,
       58,
-      63
+      64
      ],
      "text": "汽水",
-     "fill": "ink:i2_44",
+     "fill": "#4a2410",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.24
-     }
+      "weight": 0.18
+     },
+     "pad": 0,
+     "tracking": 0.05,
+     "align": "left"
     },
     {
      "op": "capture",
@@ -40466,20 +40580,21 @@
     {
      "op": "ctext",
      "box": [
-      5,
-      107,
-      123,
+      4,
+      106,
+      124,
       126
      ],
      "text": "温斯洛银行",
-     "fill": "ink:i5_107",
+     "fill": "#fff8e8",
      "hand": {
       "skeleton": "serif",
       "pen": "hbar",
       "contrast": 0.45,
       "weight": 0.18
      },
-     "tracking": 0.1
+     "tracking": 0.28,
+     "pad": 0
     }
    ]
   },
@@ -40506,7 +40621,7 @@
     {
      "op": "inpaint",
      "box": [
-      2,
+      1,
       0,
       127,
       27
@@ -40514,8 +40629,9 @@
      "by": "bright",
      "tol": 140,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.5
     },
     {
      "op": "ctext",
@@ -40533,7 +40649,7 @@
       "contrast": 0.45,
       "weight": 0.2
      },
-     "tracking": 0.4
+     "tracking": 0.25
     },
     {
      "op": "capture",
@@ -40565,7 +40681,9 @@
        128,
        126
       ]
-     ]
+     ],
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -40620,32 +40738,43 @@
      "tol": 180
     },
     {
-     "op": "fill",
+     "op": "inpaint",
      "box": [
       0,
       0,
       128,
-      21
+      26
      ],
-     "color": "#dec2a9"
+     "mask_box": [
+      [
+       0,
+       1,
+       128,
+       19
+      ]
+     ],
+     "method": "smooth",
+     "grain": 0.4
     },
     {
      "op": "ctext",
      "box": [
+      2,
       0,
-      1,
-      122,
+      126,
       19
      ],
-     "text": "总　统",
-     "fill": "ink:i0_1",
+     "text": "总统",
+     "fill": "#f6ece0",
      "hand": {
       "skeleton": "serif",
       "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.18
+      "contrast": 0.7,
+      "weight": 0.17
      },
-     "tracking": 0.3
+     "tracking": 0.9,
+     "size": 19,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -40656,7 +40785,7 @@
       128
      ],
      "dilate": 1,
-     "grain": 0.5,
+     "grain": 0.3,
      "margin": 3,
      "mask_box": [
       [
@@ -40665,7 +40794,8 @@
        128,
        128
       ]
-     ]
+     ],
+     "method": "smooth"
     },
     {
      "op": "ctext",
@@ -41098,27 +41228,31 @@
       23
      ],
      "by": "dark",
-     "tol": 50,
+     "tol": 25,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      124,
-      7,
-      229,
-      21
+      118,
+      5,
+      236,
+      23
      ],
      "text": "平　面　图",
-     "fill": "ink:i124_7",
+     "fill": "#1a1008",
      "hand": {
       "skeleton": "serif",
       "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.22
-     }
+      "contrast": 0.6,
+      "weight": 0.19
+     },
+     "size": 17,
+     "tracking": 0.35,
+     "pixel": false
     },
     {
      "op": "inpaint",
@@ -41129,26 +41263,30 @@
       58
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      157,
-      49,
-      174,
-      57
+      156,
+      48,
+      175,
+      58
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41159,56 +41297,64 @@
       58
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      190,
-      49,
-      207,
-      57
+      189,
+      48,
+      208,
+      58
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
      "box": [
       222,
       48,
-      241,
+      247,
       58
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      223,
-      49,
-      240,
-      57
+      222,
+      48,
+      244,
+      58
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41219,26 +41365,30 @@
       71
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      106,
-      62,
-      125,
-      70
+      105,
+      61,
+      126,
+      71
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41249,56 +41399,64 @@
       113
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      107,
-      104,
-      125,
-      112
+      106,
+      103,
+      126,
+      113
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
      "box": [
       229,
       93,
-      246,
+      251,
       102
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      230,
-      94,
-      245,
-      101
+      229,
+      93,
+      250,
+      102
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41309,26 +41467,30 @@
       195
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      155,
-      186,
-      173,
-      194
+      154,
+      185,
+      174,
+      195
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41339,26 +41501,30 @@
       195
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      189,
-      186,
-      207,
-      194
+      188,
+      185,
+      208,
+      195
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41369,26 +41535,30 @@
       195
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      222,
-      186,
-      240,
-      194
+      221,
+      185,
+      241,
+      195
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41399,26 +41569,30 @@
       233
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      154,
-      224,
-      172,
-      232
+      153,
+      223,
+      173,
+      233
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41429,26 +41603,30 @@
       233
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      186,
-      224,
-      205,
-      232
+      185,
+      223,
+      206,
+      233
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41459,26 +41637,30 @@
       233
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      222,
-      224,
-      240,
-      232
+      221,
+      223,
+      241,
+      233
      ],
      "text": "卧室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41489,26 +41671,30 @@
       39
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      69,
-      20,
-      100,
-      38
+      68,
+      19,
+      101,
+      39
      ],
      "text": "台球\n室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41519,26 +41705,30 @@
       112
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      147,
-      93,
-      185,
-      111
+      146,
+      92,
+      186,
+      112
      ],
      "text": "会议室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41549,26 +41739,30 @@
       112
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      188,
-      93,
-      226,
-      111
+      187,
+      92,
+      227,
+      112
      ],
      "text": "会议室",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41579,26 +41773,30 @@
       161
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      110,
-      152,
-      127,
-      160
+      109,
+      151,
+      128,
+      161
      ],
      "text": "大厅",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41609,26 +41807,30 @@
       161
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      180,
-      152,
-      213,
-      160
+      179,
+      151,
+      214,
+      161
      ],
      "text": "花园",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41639,26 +41841,31 @@
       156
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "#c53220",
+     "plate_grain": 10
     },
     {
      "op": "ctext",
      "box": [
-      56,
-      146,
-      70,
-      155
+      55,
+      145,
+      71,
+      156
      ],
      "text": "电梯",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 8,
+     "pixel_max": 8,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41669,26 +41876,31 @@
       175
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "#c53220",
+     "plate_grain": 10
     },
     {
      "op": "ctext",
      "box": [
-      56,
-      165,
-      70,
-      174
+      55,
+      164,
+      71,
+      175
      ],
      "text": "电梯",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 8,
+     "pixel_max": 8,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41699,26 +41911,31 @@
       236
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "#c53220",
+     "plate_grain": 10
     },
     {
      "op": "ctext",
      "box": [
-      40,
-      226,
-      54,
-      235
+      39,
+      225,
+      55,
+      236
      ],
      "text": "电梯",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 8,
+     "pixel_max": 8,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41729,26 +41946,31 @@
       206
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "#c53220",
+     "plate_grain": 10
     },
     {
      "op": "ctext",
      "box": [
-      79,
-      188,
-      105,
-      205
+      77,
+      190,
+      107,
+      202
      ],
-     "text": "衣帽\n间",
+     "text": "衣帽间",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 8,
+     "pixel_max": 8,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41759,26 +41981,31 @@
       233
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "#c53220",
+     "plate_grain": 10
     },
     {
      "op": "ctext",
      "box": [
-      75,
-      222,
-      109,
-      232
+      74,
+      221,
+      110,
+      233
      ],
      "text": "洗衣房",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     },
     {
      "op": "inpaint",
@@ -41789,26 +42016,29 @@
       252
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.05,
+     "method": "smooth"
     },
     {
      "op": "ctext",
      "box": [
-      117,
-      242,
-      134,
-      251
+      116,
+      241,
+      135,
+      252
      ],
      "text": "出口",
      "fill": "#f4f0f0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.18
-     }
+      "weight": 0.14
+     },
+     "size": 10,
+     "pixel_max": 10,
+     "pad": 0
     }
    ]
   },
@@ -41962,30 +42192,37 @@
       1,
       100,
       72,
-      125
+      126
      ],
-     "by": "dark",
-     "tol": 30,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "median:20,96,40,99"
+     "mask_box": [
+      [
+       4,
+       103,
+       69,
+       123
+      ]
+     ],
+     "method": "smooth",
+     "grain": 0.12
     },
     {
      "op": "ctext",
      "box": [
-      2,
-      101,
-      71,
+      4,
+      102,
+      70,
       124
      ],
      "text": "脱衣舞",
-     "fill": "ink:i2_101",
+     "fill": "#4a3040",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2
-     }
+      "weight": 0.13,
+      "slant": 0.2
+     },
+     "slant": 0.2,
+     "pad": 0
     },
     {
      "op": "capture",
@@ -42008,27 +42245,30 @@
       24
      ],
      "by": "dark",
-     "tol": 50,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "tol": 35,
+     "dilate": 2,
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      72,
-      7,
+      73,
+      6,
       126,
-      23
+      24
      ],
      "text": "凯特",
-     "fill": "ink:i72_7",
+     "fill": "#2a2024",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2
      },
-     "tracking": 0.3
+     "tracking": 0.6,
+     "size": 17,
+     "pad": 0
     }
    ]
   },
@@ -42063,8 +42303,8 @@
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth"
     },
     {
      "op": "capture",
@@ -42082,17 +42322,17 @@
     {
      "op": "inpaint",
      "box": [
-      22,
+      17,
       95,
       113,
-      113
+      115
      ],
      "by": "dark",
-     "tol": 40,
+     "tol": 30,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "median:20,113,110,116"
+     "grain": 0.12,
+     "bg": "median:20,113,110,116",
+     "method": "smooth"
     },
     {
      "op": "ctext",
@@ -42105,9 +42345,10 @@
      "text": "艾尔啤酒",
      "fill": "#6a4a3a",
      "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.22
+      "skeleton": "serif",
+      "pen": "hbar",
+      "contrast": 0.6,
+      "weight": 0.2
      }
     },
     {
@@ -42119,16 +42360,16 @@
       95
      ],
      "text": "德州佬",
-     "fill": "ink:i29_77",
+     "fill": "#efe4d6",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2,
+      "weight": 0.14,
       "slant": 0.2
      },
      "outline": {
-      "width": 1,
-      "color": "#e8d8c8"
+      "width": 0.8,
+      "color": "#1a1210"
      }
     }
    ]
@@ -42428,27 +42669,23 @@
     {
      "op": "inpaint",
      "box": [
+      8,
       10,
-      12,
-      85,
-      21
+      88,
+      23
      ],
-     "mask_box": [
-      [
-       10,
-       12,
-       85,
-       21
-      ]
-     ],
-     "margin": 1,
-     "grain": 0.6
+     "by": "red",
+     "tol": 30,
+     "dilate": 1,
+     "method": "smooth",
+     "plate": "rows",
+     "grain": 0.15
     },
     {
      "op": "ctext",
      "box": [
       10,
-      10,
+      11,
       84,
       22
      ],
@@ -42459,7 +42696,9 @@
       "pen": "square",
       "weight": 0.24
      },
-     "tracking": 1.2
+     "tracking": 1.0,
+     "bold": true,
+     "pad": 0
     },
     {
      "op": "capture",
@@ -42474,31 +42713,44 @@
      "tol": 150
     },
     {
-     "op": "fill",
+     "op": "inpaint",
      "box": [
       33,
       39,
       63,
       46
      ],
-     "color": "#7b3f29"
+     "mask_box": [
+      [
+       33,
+       39,
+       63,
+       46
+      ]
+     ],
+     "method": "smooth",
+     "plate": "#7b3f29",
+     "grain": 0.2
     },
     {
      "op": "ctext",
      "box": [
-      32,
-      37,
-      64,
-      48
+      33,
+      38,
+      63,
+      47
      ],
      "text": "区域",
-     "fill": "#d5beac",
+     "fill": "#dcc0b0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22
      },
-     "tracking": 0.4
+     "tracking": 0.6,
+     "size": 8,
+     "pixel_max": 8,
+     "pad": 0
     },
     {
      "op": "capture",
@@ -42523,8 +42775,9 @@
      "by": "dark",
      "tol": 30,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -42565,8 +42818,9 @@
      "by": "dark",
      "tol": 30,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -42607,24 +42861,31 @@
      "by": "light",
      "tol": 130,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      6,
+      14,
       99,
-      63,
-      121
+      50,
+      122
      ],
-     "text": "核　区",
-     "fill": "ink:i6_99",
+     "text": "核能\n区域",
+     "fill": "#f2e2da",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.15
-     }
+     },
+     "tracking": 0.1,
+     "size": 10,
+     "pixel_max": 10,
+     "line_gap": 0.1,
+     "pad": 0,
+     "bold": true
     },
     {
      "op": "capture",
@@ -42642,32 +42903,37 @@
      "op": "inpaint",
      "box": [
       66,
-      100,
-      127,
-      123
+      103,
+      126,
+      121
      ],
      "by": "dark",
      "tol": 30,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
      "box": [
-      67,
-      101,
+      68,
+      104,
       126,
-      122
+      120
      ],
-     "text": "导航\n控制",
+     "text": "导航控制",
      "fill": "ink:i67_101",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2
      },
-     "line_gap": 0.05
+     "line_gap": 0.15,
+     "size": 12,
+     "pixel_max": 12,
+     "pad": 0,
+     "tracking": 0.15
     }
    ]
   },
@@ -43853,32 +44119,36 @@
     {
      "op": "inpaint",
      "box": [
-      49,
-      0,
-      72,
-      19
+      44,
+      2,
+      64,
+      20
      ],
      "by": "light",
-     "tol": 140,
+     "tol": 150,
      "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.1
     },
     {
      "op": "ctext",
      "box": [
-      50,
-      1,
-      71,
+      44,
+      4,
+      64,
       18
      ],
      "text": "禁止",
-     "fill": "ink:i50_1",
+     "fill": "#f0ece0",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.22
-     }
+      "weight": 0.13
+     },
+     "pad": 0,
+     "size": 10,
+     "pixel_max": 10
     },
     {
      "op": "capture",
@@ -43895,32 +44165,34 @@
     {
      "op": "inpaint",
      "box": [
-      44,
-      20,
-      94,
-      37
+      43,
+      23,
+      85,
+      39
      ],
      "by": "sat",
-     "tol": 40,
-     "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "tol": 45,
+     "dilate": 1,
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.1
     },
     {
      "op": "ctext",
      "box": [
-      50,
-      22,
-      91,
-      36
+      44,
+      24,
+      84,
+      38
      ],
      "text": "停车",
-     "fill": "ink:i50_22",
+     "fill": "#8a3a30",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22
-     }
+     },
+     "pad": 0
     },
     {
      "op": "capture",
@@ -43937,32 +44209,35 @@
     {
      "op": "inpaint",
      "box": [
-      44,
-      38,
-      93,
-      55
+      43,
+      39,
+      85,
+      54
      ],
      "by": "sat",
-     "tol": 40,
-     "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "tol": 45,
+     "dilate": 1,
+     "method": "smooth",
+     "plate": "median",
+     "grain": 0.1
     },
     {
      "op": "ctext",
      "box": [
-      51,
-      39,
-      89,
+      44,
+      40,
+      84,
       53
      ],
-     "text": "2-6 点",
-     "fill": "ink:i51_39",
+     "text": "2-6点",
+     "fill": "#8a3a30",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2
-     }
+     },
+     "pad": 0,
+     "size": 12
     },
     {
      "op": "capture",
@@ -43987,8 +44262,9 @@
      "by": "dark",
      "tol": 30,
      "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44029,8 +44305,9 @@
      "by": "dark",
      "tol": 40,
      "dilate": 2,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44046,7 +44323,9 @@
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.2
-     }
+     },
+     "size": 12,
+     "pixel_max": 12
     }
    ]
   },
@@ -44583,26 +44862,36 @@
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#b4855a"
+     "grain": 0.08,
+     "bg": "#b4855a",
+     "method": "smooth",
+     "plate": "cols",
+     "cols_from": [
+      [
+       91,
+       94
+      ]
+     ]
     },
     {
      "op": "ctext",
      "box": [
       2,
-      2,
+      1,
       122,
       21
      ],
-     "text": "马　里　兰",
-     "fill": "ink:i2_2",
+     "text": "马里兰",
+     "fill": "#1e1208",
      "hand": {
       "skeleton": "serif",
-      "pen": "hbar",
-      "contrast": 0.45,
-      "weight": 0.22
-     }
+      "pen": "square",
+      "weight": 0.14,
+      "min_frac": 0.95
+     },
+     "tracking": 0.9,
+     "size": 19,
+     "pad": 0
     },
     {
      "op": "capture",
@@ -44628,9 +44917,16 @@
      "by": "dark",
      "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#b4895f"
+     "grain": 0.08,
+     "bg": "#b4895f",
+     "method": "smooth",
+     "plate": "cols",
+     "cols_from": [
+      [
+       91,
+       94
+      ]
+     ]
     },
     {
      "op": "ctext",
@@ -44641,7 +44937,7 @@
       91
      ],
      "text": "码　头",
-     "fill": "ink:i18_63",
+     "fill": "#1e1208",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -44682,8 +44978,9 @@
        37
       ]
      ],
-     "margin": 0,
-     "grain": 0.8
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44732,9 +45029,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#cda17b"
+     "grain": 0.12,
+     "bg": "#cda17b",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44778,9 +45076,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#cd9d73"
+     "grain": 0.12,
+     "bg": "#cd9d73",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44823,9 +45122,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#ffd2a4"
+     "grain": 0.12,
+     "bg": "#ffd2a4",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "capture",
@@ -44851,9 +45151,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#eec29c"
+     "grain": 0.12,
+     "bg": "#eec29c",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44895,8 +45196,9 @@
      "by": "bright",
      "tol": 125,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -44929,16 +45231,18 @@
     {
      "op": "inpaint",
      "box": [
-      136,
-      142,
-      206,
-      174
+      140,
+      146,
+      203,
+      170
      ],
-     "by": "sat",
-     "tol": 30,
+     "by": "dark",
+     "tol": 25,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median",
+     "bg": "#d8c8b0"
     },
     {
      "op": "ctext",
@@ -44980,9 +45284,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#f6c79c"
+     "grain": 0.12,
+     "bg": "#f6c79c",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45024,9 +45329,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 1,
-     "bg": "#f6c69c"
+     "grain": 0.12,
+     "bg": "#f6c69c",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45060,17 +45366,18 @@
     {
      "op": "inpaint",
      "box": [
-      215,
-      174,
-      246,
-      193
+      219,
+      175,
+      242,
+      192
      ],
      "by": "dark",
-     "tol": 60,
-     "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#ffdab4"
+     "tol": 40,
+     "dilate": 2,
+     "grain": 0.12,
+     "bg": "#ffdab4",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45112,8 +45419,9 @@
      "by": "bright",
      "tol": 77,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45146,27 +45454,29 @@
     {
      "op": "inpaint",
      "box": [
-      169,
+      171,
       188,
-      206,
+      205,
       204
      ],
-     "by": "bright",
-     "tol": 92,
+     "by": "dark",
+     "tol": 50,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median",
+     "bg": "#e8d0b0"
     },
     {
      "op": "ctext",
      "box": [
-      170,
-      189,
+      171,
+      190,
       205,
       203
      ],
      "text": "爱国者",
-     "fill": "ink:i170_189",
+     "fill": "#2a1a10",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
@@ -45196,8 +45506,9 @@
      "by": "bright",
      "tol": 120,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45240,9 +45551,10 @@
      "by": "dark",
      "tol": 60,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2,
-     "bg": "#eec29c"
+     "grain": 0.12,
+     "bg": "#eec29c",
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45283,8 +45595,9 @@
      "by": "bright",
      "tol": 100,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.12,
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45350,8 +45663,7 @@
       237,
       65
      ],
-     "grain": 0.6,
-     "margin": 3,
+     "grain": 0.12,
      "mask_box": [
       [
        18,
@@ -45359,7 +45671,9 @@
        234,
        62
       ]
-     ]
+     ],
+     "method": "smooth",
+     "plate": "median"
     },
     {
      "op": "ctext",
@@ -45392,56 +45706,60 @@
     {
      "op": "inpaint",
      "box": [
-      40,
-      78,
-      210,
-      118
+      30,
+      74,
+      234,
+      119
      ],
      "by": "lum",
-     "tol": 165,
+     "tol": 168,
      "dilate": 1,
-     "margin": 0,
-     "grain": 0.3,
      "poly": [
       [
-       42,
-       88
+       32,
+       94
       ],
       [
-       208,
-       79
+       232,
+       77
       ],
       [
-       208,
-       106
+       232,
+       99
       ],
       [
-       42,
-       116
+       32,
+       117
       ]
-     ]
+     ],
+     "method": "smooth",
+     "plate": "#c5b69e",
+     "grain": 0.1,
+     "plate_grain": 16
     },
     {
      "op": "ctext",
      "box": [
-      50,
-      80,
-      204,
-      114
+      36,
+      78,
+      220,
+      116
      ],
      "text": "诺塔尔",
-     "fill": "#6a9a98",
+     "fill": "#5e8a84",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.27
+      "weight": 0.22
      },
-     "angle": -4,
+     "angle": -4.6,
      "outline": {
-      "width": 1.3,
-      "color": "#2a3a3a"
+      "width": 1.0,
+      "color": "#2e403c"
      },
-     "tracking": 0.3
+     "tracking": 0.75,
+     "size": 30,
+     "opacity": 0.95
     },
     {
      "op": "capture",
@@ -45458,21 +45776,17 @@
     {
      "op": "inpaint",
      "box": [
-      19,
+      20,
       200,
-      231,
+      232,
       234
      ],
-     "grain": 0.6,
-     "margin": 3,
-     "mask_box": [
-      [
-       22,
-       203,
-       228,
-       231
-      ]
-     ]
+     "by": "lum",
+     "tol": 52,
+     "dilate": 1,
+     "method": "smooth",
+     "plate": "rows",
+     "grain": 0.15
     },
     {
      "op": "ctext",
@@ -45483,12 +45797,13 @@
       230
      ],
      "text": "美国陆军仓库",
-     "fill": "ink:i24_198",
+     "fill": "#161008",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.22
-     }
+     },
+     "opacity": 0.92
     }
    ]
   },
@@ -45504,28 +45819,32 @@
      "op": "inpaint",
      "alpha": true,
      "box": [
-      2,
-      2,
-      26,
-      124
+      1,
+      1,
+      29,
+      126
      ]
     },
     {
      "op": "ctext",
      "box": [
-      3,
-      4,
-      25,
+      2,
+      6,
+      27,
       122
      ],
      "text": "绘\n图\n仪",
-     "fill": "#8a5a30",
+     "fill": "#8a5a34",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.26
+      "weight": 0.15
      },
-     "line_gap": 0.3
+     "line_gap": 0.35,
+     "outline": {
+      "width": 1.0,
+      "color": "#3a2410"
+     }
     }
    ]
   },
@@ -45558,27 +45877,32 @@
       127
      ],
      "by": "light",
-     "tol": 160,
+     "tol": 150,
      "dilate": 1,
-     "grain": 0.4,
-     "margin": 2
+     "grain": 0.1,
+     "method": "smooth"
     },
     {
      "op": "ctext",
      "box": [
-      2,
-      78,
+      3,
+      76,
       126,
       126
      ],
      "text": "警报！",
-     "fill": "ink:i2_78",
+     "fill": "#fafafa",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.3
+      "weight": 0.2
      },
-     "slant": 0.15
+     "slant": 0.15,
+     "outline": {
+      "width": 1.5,
+      "color": "#000000"
+     },
+     "tracking": 0.05
     }
    ]
   },
@@ -46429,10 +46753,10 @@
     {
      "op": "ctext",
      "box": [
-      21,
-      23,
-      237,
-      108
+      18,
+      12,
+      240,
+      112
      ],
      "text": "嗡嗡嗡嗡",
      "fill": "#64ae4a",
@@ -46458,7 +46782,8 @@
      },
      "tracking": 0.0,
      "line_gap": -0.05,
-     "angle": -14
+     "angle": -14,
+     "size": 60
     }
    ]
   },
@@ -46483,10 +46808,10 @@
     {
      "op": "ctext",
      "box": [
-      21,
-      23,
-      237,
-      108
+      18,
+      12,
+      240,
+      112
      ],
      "text": "嗡嗡嗡嗡",
      "fill": "#64ae4a",
@@ -46512,7 +46837,8 @@
      },
      "tracking": 0.0,
      "line_gap": -0.05,
-     "angle": -14
+     "angle": -14,
+     "size": 60
     }
    ]
   },

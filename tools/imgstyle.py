@@ -227,7 +227,9 @@ def _pullpush(reg, keep):
     """Fill the holes (keep == 0) by multi-scale averaging of the kept pixels."""
     h, w = keep.shape
     levels = [(reg * keep[..., None], keep.copy())]
-    while min(levels[-1][1].shape) > 2:
+    # go coarse until every cell has some kept pixel (a wide, flat hole needs more
+    # levels than its short side gives, or its middle is left black)
+    while min(levels[-1][1].shape) > 2 or ((levels[-1][1] == 0).any() and max(levels[-1][1].shape) > 1):
         c, k = levels[-1]
         hh, ww = (c.shape[0] + 1) // 2 * 2, (c.shape[1] + 1) // 2 * 2
         c = np.pad(c, ((0, hh - c.shape[0]), (0, ww - c.shape[1]), (0, 0)))
@@ -305,6 +307,43 @@ def inpaint(img, op, store, rng):
         outside = np.asarray(om) > 127
         m &= ~outside[y0:y1, x0:x1]
     a = np.asarray(img).astype(np.float32).copy()
+    if op.get('method') == 'lattice':
+        # Wallpaper print on a regular grid (px, py): every hole pixel takes the median
+        # of all clean pixels at the same place in the grid cell, inside 'area'.
+        H, Wd = a.shape[:2]
+        px, py = op['lattice']
+        ox, oy = op.get('origin', [0, 0])
+        hole = np.zeros((H, Wd), bool)
+        hole[y0:y1, x0:x1] = m
+        ar = op.get('area', [0, 0, Wd, H])
+        ok = np.zeros((H, Wd), bool)
+        ok[ar[1]:ar[3], ar[0]:ar[2]] = True
+        ok &= ~hole
+        for b in op.get('avoid', []):
+            ok[b[1]:b[3], b[0]:b[2]] = False
+        yy, xx = np.mgrid[0:H, 0:Wd]
+        ph = ((xx - ox) % px) + px * ((yy - oy) % py)
+        C = a.shape[2]
+        tmpl = np.zeros((px * py, C), np.float32)
+        have = np.zeros(px * py, bool)
+        for k in range(px * py):
+            s = a[ok & (ph == k)]
+            if len(s):
+                tmpl[k] = np.median(s, 0)
+                have[k] = True
+        fill = hole & have[ph]
+        a[fill] = tmpl[ph[fill]]
+        rest = hole & ~fill
+        if rest.any():
+            rs = rest[y0:y1, x0:x1]
+            sub = a[y0:y1, x0:x1, :3]
+            sub[rs] = _pullpush(sub.copy(), ~rs)[rs]
+        if op.get('grain', 0):
+            rng = np.random.default_rng(op.get('seed', 1))
+            n = rng.normal(0, op['grain'] * 4, (H, Wd, 1))
+            a[..., :3] = np.where(hole[..., None], a[..., :3] + n, a[..., :3])
+        img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), img.mode))
+        return
     if op.get('method') == 'period':
         # Repeating background (a security print, tiles): fill each hole pixel with the
         # pixel one pattern period away, trying the given shifts in order and never
@@ -493,6 +532,21 @@ def inpaint(img, op, store, rng):
             vals = np.array([rows[r] for r in idx])
             col = np.stack([np.interp(np.arange(len(rows)), idx, vals[:, c]) for c in range(3)], 1)
             smooth = np.broadcast_to(col[:, None, :], smooth.shape).copy()
+    elif op.get('plate') == 'cols':
+        # vertical boards or stripes: each column takes the colour of the untouched
+        # pixels in that column, columns without any take their neighbours'
+        kp = ~m
+        reg0 = a[y0:y1, x0:x1, :3]
+        if op.get('cols_from'):
+            # take the columns from clean rows elsewhere (boards running past the text)
+            reg0 = np.concatenate([a[r0:r1, x0:x1, :3] for r0, r1 in op['cols_from']], 0)
+            kp = np.ones(reg0.shape[:2], bool)
+        cols = [np.median(reg0[:, c][kp[:, c]], 0) if kp[:, c].sum() >= 2 else None for c in range(reg0.shape[1])]
+        idx = [c for c, v in enumerate(cols) if v is not None]
+        if idx:
+            vals = np.array([cols[c] for c in idx])
+            row = np.stack([np.interp(np.arange(len(cols)), idx, vals[:, k]) for k in range(3)], 1)
+            smooth = np.broadcast_to(row[None, :, :], smooth.shape).copy()
     elif op.get('plate') == 'median':
         # a flat plate: the typical colour of its untouched pixels, grain added below
         kp = ~m
@@ -756,12 +810,15 @@ def _pixel_mask(op, style, lines, ch_h, aw, ah, al, va, bw, bh, px, py):
         cols = [np.nonzero(a.any(0))[0] for a in rows]
         ys_ = [np.nonzero(a.any(1))[0] for a in rows]
         crops = []
+        # one vertical frame for every line: the ink rows of a full square character,
+        # widened where a character reaches past it, so no stroke is cut off
+        f0 = min([size // 2 + t0] + [cy.min() for cy in ys_ if len(cy)])
+        f1 = max([size // 2 + t1] + [cy.max() + 1 for cy in ys_ if len(cy)])
         for a, cx, cy in zip(rows, cols, ys_):
             if not len(cx):
-                crops.append(np.zeros((size, 1), bool))
+                crops.append(np.zeros((f1 - f0, 1), bool))
                 continue
-            # one vertical frame for every line: the ink rows of a full square character
-            crops.append(a[size // 2 + t0:size // 2 + t1, cx.min():cx.max() + 1])
+            crops.append(a[f0:f1, cx.min():cx.max() + 1])
         lw = max(c.shape[1] for c in crops)
         lh = max(c.shape[0] for c in crops)
         H = lh * len(crops) + gap * (len(crops) - 1)

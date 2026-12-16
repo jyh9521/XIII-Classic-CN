@@ -399,7 +399,9 @@ def _skeleton(ch, face, px):
     W = int(px * 1.25)
     img = Image.new('L', (W, W), 0)
     asc, desc = font.getmetrics()
-    ImageDraw.Draw(img).text(((W - font.getlength(ch)) / 2, (W - (asc + desc)) / 2 + px * 0.06), ch, font=font, fill=255)
+    # CJK ink sits at about 0.17..1.06 of the em box from the font metrics alone, which
+    # cut the bottom strokes off; raise it so the ink is centred in the em box
+    ImageDraw.Draw(img).text(((W - font.getlength(ch)) / 2, (W - (asc + desc)) / 2 - px * 0.05), ch, font=font, fill=255)
     a = np.asarray(img) > 100
     sk = _zhang_suen(a)
     if out_px == px:
