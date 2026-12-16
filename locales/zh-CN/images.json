@@ -49641,6 +49641,137 @@
      }
     }
    ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "Halarm"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      54,
+      28,
+      62,
+      62
+     ],
+     "by": "dark",
+     "tol": 90,
+     "dilate": 1,
+     "method": "smooth",
+     "plate": "#96a052",
+     "plate_grain": 5,
+     "grain": 0,
+     "hd_method": "smooth",
+     "hd_ink": 60,
+     "hd_keep_clean": true,
+     "hd_src": [
+      53,
+      27,
+      63,
+      63
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      40,
+      40.5,
+      76,
+      50
+     ],
+     "text": "警报",
+     "fill": "#101010",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.11
+     },
+     "angle": 90,
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIIPrison",
+   "tiles": [
+    [
+     "pralarme"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      3,
+      61,
+      10
+     ],
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      3,
+      58,
+      10
+     ],
+     "text": "火灾警报",
+     "fill": "#f2e4dc",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "tracking": 0.3
+    }
+   ]
+  },
+  {
+   "package": "XIIIPlainRock03",
+   "tiles": [
+    [
+     "pralarme"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "box": [
+      5,
+      3,
+      61,
+      10
+     ],
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 2
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      3,
+      58,
+      10
+     ],
+     "text": "火灾警报",
+     "fill": "#f2e4dc",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.16
+     },
+     "tracking": 0.3
+    }
+   ]
   }
  ]
 }
