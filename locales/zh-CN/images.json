@@ -47842,7 +47842,7 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.14,
       "slant": 0.12,
       "jitter": [
        0,
@@ -47853,12 +47853,19 @@
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.3,
       "color": "#080c08"
      },
      "tracking": 0.0,
      "line_gap": -0.05,
-     "angle": -6
+     "angle": -6,
+     "cracks": {
+      "count": 12,
+      "segments": 3,
+      "width": 0.8,
+      "color": "#141414",
+      "shade": 0.1
+     }
     }
    ]
   },

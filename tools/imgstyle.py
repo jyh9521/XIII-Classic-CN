@@ -1075,6 +1075,33 @@ def ctext(img, op, fonts, store, rng):
         gy, gx = np.gradient(hm)
         light = (-gx - gy) * op['bevel'] * 400
         rgb = rgb + light[..., None]
+    if op.get('cracks'):
+        # shattered lettering (glass): thin dark cracks across the fill, broken
+        # lines that run from edge to edge of the strokes
+        ck = op['cracks']
+        cm = Image.new('L', (w * SS, h * SS), 0)
+        dr = ImageDraw.Draw(cm)
+        inside = np.argwhere(m > 0.5)
+        if len(inside):
+            for _ in range(int(ck.get('count', 14))):
+                y, x = inside[rng.integers(len(inside))] * SS + SS // 2
+                ang = rng.uniform(0, math.pi)
+                for sgn in (1, -1):
+                    px_, py_, a_ = float(x), float(y), ang
+                    pts = [(px_, py_)]
+                    for _k in range(int(ck.get('segments', 3))):
+                        a_ += rng.normal(0, 0.5)
+                        L = rng.uniform(0.06, 0.16) * max(w, h) * SS
+                        px_ += sgn * L * math.cos(a_); py_ += sgn * L * math.sin(a_)
+                        pts.append((px_, py_))
+                    dr.line(pts, fill=255, width=max(1, int(ck.get('width', 0.9) * SS)))
+        crack = _down(np.asarray(cm).astype(np.float32) / 255)
+        cc = np.array(_col(ck.get('color', '#101010'))[:3], np.float32)
+        rgb = rgb * (1 - crack[..., None]) + cc * crack[..., None]
+        if ck.get('shade'):
+            # the facets are not all equally lit
+            sh = _blurf(_noise((h, w), 6, rng), 1.0)
+            rgb = rgb * (1 - ck['shade'] * sh[..., None])
     alpha = m * dens
     layers = []  # (rgb, alpha) bottom to top
     if op.get('glow'):
