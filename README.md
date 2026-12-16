@@ -69,8 +69,3 @@ python tools\install.py install "C:\Program Files (x86)\Steam\steamapps\common\X
 - 游戏文本和贴图归原权利人所有。仓库里不包含游戏文件；发布的补丁包仅供已购买正版游戏的玩家使用
 
 详见 [LICENSING](LICENSING.md)。
-
----
-
-伯翎飞云
-https://blog.blfy.cc/
