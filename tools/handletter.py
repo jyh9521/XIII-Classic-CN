@@ -475,15 +475,18 @@ def _dilate(pts, W, pen):
     ky, kx = np.nonzero(pen)
     kx = kx - pen.shape[1] // 2
     ky = ky - pen.shape[0] // 2
-    px = np.clip(np.rint(pts[:, 0]).astype(int), 0, W - 1)
-    py = np.clip(np.rint(pts[:, 1]).astype(int), 0, W - 1)
+    # the canvas grows by the pen on every side, so a stroke that runs along
+    # the edge of the em box keeps its full width (the caller centres on the
+    # em box, which stays in the middle)
     pad = pen.shape[0]
+    px = np.clip(np.rint(pts[:, 0]).astype(int), -pad // 2, W - 1 + pad // 2)
+    py = np.clip(np.rint(pts[:, 1]).astype(int), -pad // 2, W - 1 + pad // 2)
     big = np.zeros((W + 2 * pad, W + 2 * pad), bool)
     big[py + pad, px + pad] = True
     acc = np.zeros_like(big)
     for oy, ox in zip(ky, kx):
         acc |= np.roll(np.roll(big, oy, 0), ox, 1)
-    return acc[pad:-pad, pad:-pad]
+    return acc
 
 
 def fit_weights(text, size, style, ss=3):
