@@ -42191,39 +42191,44 @@
     {
      "op": "inpaint",
      "box": [
-      1,
-      100,
-      72,
-      126
+      3,
+      103,
+      70,
+      123
      ],
-     "mask_box": [
-      [
-       4,
-       103,
-       69,
-       123
-      ]
-     ],
+     "by": "lum",
+     "tol": 90,
+     "dilate": 1,
      "method": "smooth",
-     "grain": 0.12
+     "plate": "#86646a",
+     "plate_grain": 0.5,
+     "grain": 0.15,
+     "keep": [
+      [
+       0,
+       122,
+       72,
+       128
+      ]
+     ]
     },
     {
      "op": "ctext",
      "box": [
-      4,
-      102,
-      70,
-      124
+      5,
+      104,
+      69,
+      122
      ],
      "text": "脱衣舞",
-     "fill": "#4a3040",
+     "fill": "#3e2224",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.13,
-      "slant": 0.2
+      "weight": 0.15,
+      "condense": 0.85
      },
-     "slant": 0.2,
+     "tracking": 0.25,
      "pad": 0
     },
     {
