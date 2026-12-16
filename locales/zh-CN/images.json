@@ -46588,25 +46588,25 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
-      "slant": 0.45,
+      "weight": 0.125,
+      "slant": 0.4,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
-      "condense": 0.75,
+      "condense": 0.85,
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.7,
       "color": "#080800"
      },
-     "tracking": 0.0,
+     "tracking": 0.04,
      "line_gap": -0.05,
      "angle": -4,
-     "slant": 0.3
+     "slant": 0.15
     }
    ]
   },
@@ -46967,25 +46967,25 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
-      "slant": 0.45,
+      "weight": 0.125,
+      "slant": 0.4,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
-      "condense": 0.75,
+      "condense": 0.85,
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.7,
       "color": "#080800"
      },
-     "tracking": 0.0,
+     "tracking": 0.04,
      "line_gap": -0.05,
      "angle": 0,
-     "slant": 0.3
+     "slant": 0.15
     }
    ]
   },
