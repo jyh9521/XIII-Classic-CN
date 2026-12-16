@@ -40118,7 +40118,25 @@
      "hd_method": "lama",
      "hd_trust": true,
      "hd_wgrow": 1.5,
-     "hd_lama_grow": 5
+     "hd_lama_grow": 3,
+     "hd_whiteink_zones": [
+      [
+       34,
+       67,
+       84,
+       84,
+       195,
+       38
+      ],
+      [
+       22,
+       67,
+       34,
+       84,
+       165,
+       50
+      ]
+     ]
     },
     {
      "op": "ctext",
