@@ -48741,6 +48741,414 @@
      "line_gap": -0.05
     }
    ]
+  },
+  {
+   "package": "XIIIMenu",
+   "tiles": [
+    [
+     "SFX.sonvisual"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      64,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      2,
+      3,
+      62,
+      62
+     ],
+     "text": "嗒",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 1.6,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -5
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.Alert"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      22,
+      124,
+      96
+     ],
+     "text": "危险！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -8
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death2"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      8,
+      128,
+      112
+     ],
+     "text": "啊！",
+     "fill": "#a43231",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 1.6,
+      "color": "#4a0c0c"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death2_2"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      34,
+      125,
+      94
+     ],
+     "text": "和平",
+     "fill": "#d50008",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 0
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death3"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      6,
+      38,
+      124,
+      124
+     ],
+     "text": "砰",
+     "fill": "#942410",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 1.6,
+      "color": "#4a1008"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -6
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death3_2"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      20,
+      126,
+      118
+     ],
+     "text": "谢谢！",
+     "fill": "#ffdbb2",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 2.0,
+      "color": "#f08a00"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 0
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death4"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      0,
+      26,
+      128,
+      124
+     ],
+     "text": "不！",
+     "fill": "#940605",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 1.6,
+      "color": "#3a0000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "package": "XIIICine",
+   "tiles": [
+    [
+     "effets.death4_2"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      8,
+      12,
+      120,
+      112
+     ],
+     "text": "爱",
+     "fill": "#e610de",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 2.5,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": 0
+    }
+   ]
   }
  ]
 }
