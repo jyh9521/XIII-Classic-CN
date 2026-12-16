@@ -464,10 +464,11 @@ def _lama_window(hole, size, op, s):
     ys, xs = np.nonzero(hole)
     cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
     side = max(np.ptp(xs), np.ptp(ys)) * op.get('hd_lama_ctx', 1.8) + 32 * s
-    side = int(min(side, size[0], size[1]))
-    x0 = int(min(max(0, cx - side / 2), size[0] - side))
-    y0 = int(min(max(0, cy - side / 2), size[1] - side))
-    return x0, y0, x0 + side, y0 + side
+    # square where the picture allows, else as much of it as there is
+    sw, sh = int(min(side, size[0])), int(min(side, size[1]))
+    x0 = int(min(max(0, cx - sw / 2), size[0] - sw))
+    y0 = int(min(max(0, cy - sh / 2), size[1] - sh))
+    return x0, y0, x0 + sw, y0 + sh
 
 
 def _lama(img, mask):
@@ -752,8 +753,34 @@ def _apply_ops(img, ops, fonts, store, rng):
         _apply_one(img, op, fonts, store, rng)
 
 
+def _lama_inpaint(img, op):
+    """Original-size inpaint by the network: the lettering mask as the other inpaint steps make
+    it, limited to the polygon when one is given, filled from the whole picture around."""
+    # mask_ref: the lettering as it shows on another copy of the picture (a grey one)
+    mimg = imgstyle.REF_LOADER(op['mask_ref']).convert(img.mode) if op.get('mask_ref') else img
+    m, _ = imgstyle.ink_mask(mimg, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'), op.get('ink'))
+    x0, y0, x1, y1 = op['box']
+    hole = np.zeros((img.height, img.width), bool)
+    hole[y0:y1, x0:x1] = m
+    if op.get('poly'):
+        pm = Image.new('L', img.size, 0)
+        ImageDraw.Draw(pm).polygon([tuple(v) for v in op['poly']], fill=255)
+        hole &= np.asarray(pm) > 0
+    if not hole.any():
+        return
+    a = np.asarray(img).astype(np.float32).copy()
+    X0, Y0, X1, Y1 = _lama_window(hole, img.size, op, 1)
+    sub = a[Y0:Y1, X0:X1, :3]
+    hb = hole[Y0:Y1, X0:X1]
+    sub[hb] = _lama(sub, hb)[hb]
+    img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+
+
 def _apply_one(img, op, fonts, store, rng):
     for op in [op]:
+        if op['op'] == 'inpaint' and op.get('method') == 'lama' and _lama_ok():
+            _lama_inpaint(img, op)
+            continue
         if imgstyle.run(img, op, fonts, store, rng):
             continue
         if op['op'] == 'fill':

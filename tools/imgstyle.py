@@ -92,6 +92,9 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None, ink=None):
     elif by == 'red':
         # red ink: red channel well above green and blue
         m = (reg[..., 0] - reg[..., 1:].max(2)) > tol
+    elif by == 'redratio':
+        # red ink on paper with a warm tint: green well under red, tol in percent
+        m = reg[..., 1] < reg[..., 0] * tol / 100
     elif by == 'lum':
         # darker than an absolute level (lettering on a patterned plate)
         m = reg.mean(2) < tol

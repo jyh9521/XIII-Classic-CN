@@ -917,6 +917,59 @@ static int NeutraliseLinePitch(uint8_t* pScript, int nSize)
 using GetFullName_t = const char* (__thiscall*)(const void* pThis, char* szBuffer);
 
 static GetFullName_t pGetFullName = nullptr;
+// The skill page wraps its caption with WrapStringToArray and steps each line by the
+// height it just measured:
+//
+//   C.TextSize(MsgArray[V], W, H);
+//   C.SetPos(50*fRatioX, 360*fRatioY*fScaleTo + H*V*fRatioY*fScaleTo);
+//
+// H is screen pixels, so the ratio lands twice and at 2880x1800 line two starts near the bottom of
+// the screen. A caption that wraps once, as most translations do, leaves the panel. The single
+// line branch, 350*fRatioY*fScaleTo + H*fRatioY*fScaleTo, has the same shape. Same repair as the
+// title boxes, a float 1 in place of the ratio:
+//
+//   AB AB AB <H> <39 3F> <V> 16 <fRatioY> 16 <fScaleTo> 16     28 bytes
+//   AB AB    <H>              <fRatioY> 16 <fScaleTo> 16     19 bytes
+static constexpr auto nCaptionStepLength = 28;
+static constexpr auto nCaptionFirstLength = 19;
+
+static int NeutraliseCaptionStep(uint8_t* pScript, int nSize)
+{
+    const auto cOne = FloatConst(1.0f);
+    auto nCount = 0;
+
+    for (auto i = 0; i + nCaptionFirstLength <= nSize; i++)
+    {
+        auto p = pScript + i;
+
+        if (i + nCaptionStepLength <= nSize
+            && p[0] == nMultiplyFloat && p[1] == nMultiplyFloat && p[2] == nMultiplyFloat
+            && p[3] == nLocalVariable && Measured(p + 4)
+            && std::memcmp(p + 8, nCastIntToFloat, sizeof(nCastIntToFloat)) == 0
+            && p[10] == nLocalVariable && p[15] == nEndFunctionParms
+            && p[16] == nInstanceVariable && p[21] == nEndFunctionParms
+            && p[22] == nInstanceVariable && p[27] == nEndFunctionParms)
+        {
+            injector::WriteMemoryRaw(p + 16, const_cast<uint8_t*>(cOne.aBytes), nConstSize, true);
+            i += nCaptionStepLength - 1;
+            nCount++;
+            continue;
+        }
+
+        if (p[0] == nMultiplyFloat && p[1] == nMultiplyFloat
+            && p[2] == nLocalVariable && Measured(p + 3)
+            && p[7] == nInstanceVariable && p[12] == nEndFunctionParms
+            && p[13] == nInstanceVariable && p[18] == nEndFunctionParms)
+        {
+            injector::WriteMemoryRaw(p + 7, const_cast<uint8_t*>(cOne.aBytes), nConstSize, true);
+            i += nCaptionFirstLength - 1;
+            nCount++;
+        }
+    }
+
+    return nCount;
+}
+
 static SafetyHookInline shFunctionPostLoad{};
 
 static bool OwnedByAny(const char* szFullName, std::initializer_list<const char*> aOwners)
@@ -1472,6 +1525,9 @@ static void __fastcall FunctionPostLoad(uint8_t* pFunction, void*)
             nTotal += NeutraliseMeasuredRatio(pScript, nSize)
                 + FoldMeasuredCentre(pScript, nSize)
                 + SwapMeasuredCentre(pScript, nSize);
+
+            if (std::strstr(szFullName, ".XIIIMenuSkill.Paint"))
+                nTotal += NeutraliseCaptionStep(pScript, nSize);
 
             if (std::strstr(szFullName, ".XIIIWindow.DrawLabel"))
                 nTotal += FixLabelWiden(pScript, nSize);
