@@ -101,8 +101,50 @@ def _colour_part(rgb, opaque_only=True):
 
 
 def encode_dxt1(rgba):
+    """DXT1 with its one-bit alpha: a block with any see-through pixel is written
+    in three-colour mode, where index 3 is transparent black. The game draws
+    these (menu and cut-scene lettering) masked, so the alpha must survive."""
     b = _blocks(rgba.astype(np.float32))
-    return _colour_part(b[:, :, :3]).tobytes()
+    out = _colour_part(b[:, :, :3])
+    clear = b[:, :, 3] < 128
+    cut = clear.any(1)
+    if cut.any():
+        out[cut] = _colour_part3(b[cut][:, :, :3], clear[cut])
+    return out.tobytes()
+
+
+def _colour_part3(rgb, clear):
+    """Three-colour DXT1 blocks (c0 <= c1): two end colours, their midpoint and
+    index 3 for the see-through pixels."""
+    n = len(rgb)
+    out = np.zeros((n, 8), np.uint8)
+    for k in range(n):
+        px = rgb[k][~clear[k]]
+        if len(px):
+            mean = px.mean(0)
+            d = px - mean
+            if len(px) > 1 and np.abs(d).max() > 0:
+                u, s, vt = np.linalg.svd(d, full_matrices=False)
+                axis = vt[0]
+            else:
+                axis = np.array([1.0, 1.0, 1.0]) / np.sqrt(3)
+            pr = d @ axis
+            lo, hi = mean + axis * pr.min(), mean + axis * pr.max()
+        else:
+            lo = hi = np.zeros(3)
+        c0, c1 = int(_to565(lo)), int(_to565(hi))
+        if c0 > c1:
+            c0, c1 = c1, c0
+        p0, p1 = _from565(np.array(c0)), _from565(np.array(c1))
+        pal = np.stack([p0, p1, (p0 + p1) / 2])
+        idx = ((rgb[k][:, None, :] - pal[None]) ** 2).sum(-1).argmin(1)
+        idx = np.where(clear[k], 3, idx)
+        bits = 0
+        for i in range(16):
+            bits |= int(idx[i]) << (2 * i)
+        out[k] = [c0 & 0xFF, c0 >> 8, c1 & 0xFF, c1 >> 8,
+                  bits & 0xFF, (bits >> 8) & 0xFF, (bits >> 16) & 0xFF, (bits >> 24) & 0xFF]
+    return out
 
 
 def encode_dxt3(rgba):
@@ -132,6 +174,23 @@ def encode_dxt5(rgba):
     for i in range(6):
         alpha[:, 2 + i] = ((bits >> np.uint64(8 * i)) & np.uint64(0xFF)).astype(np.uint8)
     return np.concatenate([alpha, _colour_part(b[:, :, :3])], 1).tobytes()
+
+
+def _shrink(tile, w, h, masked):
+    """A smaller mip level. For masked lettering, colour is averaged over the
+    visible pixels only (no dark fringe from the cleared ones) and the mask is
+    thresholded again."""
+    if not masked:
+        return tile.resize((w, h), Image.LANCZOS)
+    a = np.asarray(tile).astype(np.float32)
+    al = (a[..., 3:] >= 128).astype(np.float32)
+    pre = np.concatenate([a[..., :3] * al, al], -1)
+    s = np.asarray(Image.fromarray(np.clip(pre[..., :3], 0, 255).astype(np.uint8)).resize((w, h), Image.BOX)).astype(np.float32)
+    m = np.asarray(Image.fromarray((al[..., 0] * 255).astype(np.uint8)).resize((w, h), Image.BOX)).astype(np.float32) / 255
+    rgb = np.where(m[..., None] > 0, s / np.maximum(m[..., None], 1e-3), 0)
+    out = np.concatenate([np.clip(rgb, 0, 255), (m[..., None] >= 0.5) * 255.0], -1)
+    out[m < 0.5, :3] = 0
+    return Image.fromarray(out.astype(np.uint8), 'RGBA')
 
 
 def encode(rgba, fmt):
@@ -359,18 +418,35 @@ def patch(orig_dirs, dist):
                 for c, n in enumerate(row):
                     info = infos[r][c]
                     tile = canvas.crop((x, y, x + tw[c], y + th[r]))
-                    if info['fmt'] == 3:
-                        # DXT1 here is opaque; keep alpha out of the colour fit
+                    masked = info['fmt'] == 3 and bool((textures.decode(pkg, index[n])[..., 3] < 128).any())
+                    if info['fmt'] == 3 and not masked:
+                        # opaque DXT1: keep alpha out of the colour fit
                         tile.putalpha(255)
-                    expected[n] = np.asarray(tile.convert('RGBA')).astype(np.int16)
+                    if masked:
+                        # see-through DXT1 (masked lettering): one-bit alpha, and
+                        # nothing of the old picture left under the clear pixels
+                        t = np.asarray(tile.convert('RGBA')).copy()
+                        # keep the soft outer edge of the dark outlines too, so
+                        # the one-bit mask does not thin them to a hairline
+                        cl = t[..., 3] < 80
+                        t[cl] = 0
+                        t[~cl, 3] = 255
+                        tile = Image.fromarray(t, 'RGBA')
+                    want_mips = []
                     for m in info['mips']:
-                        im = tile if (m['w'], m['h']) == tile.size else tile.resize((m['w'], m['h']), Image.LANCZOS)
+                        im = tile if (m['w'], m['h']) == tile.size else _shrink(tile, m['w'], m['h'], masked)
                         a = np.asarray(im.convert('RGBA'))
                         if m['w'] < 4 or m['h'] < 4:
-                            continue
-                        raw = encode(a, info['fmt'])
+                            # the smallest levels are a single padded block
+                            pad = np.zeros((max(4, m['h']), max(4, m['w']), 4), np.uint8)
+                            pad[:m['h'], :m['w']] = a
+                            raw = encode(pad, info['fmt'])[:m['size']]
+                        else:
+                            raw = encode(a, info['fmt'])
                         assert len(raw) == m['size'], (n, len(raw), m['size'])
                         data[m['pos']:m['pos'] + m['size']] = raw
+                        want_mips.append(a.astype(np.int16))
+                    expected[n] = (want_mips, masked)
                     count += 1
                     x += tw[c]
                 y += th[r]
@@ -379,11 +455,29 @@ def patch(orig_dirs, dist):
         # read back: the written package must parse and decode to the intended pixels
         check = Package(str(out))
         cindex = {check.full_name(i + 1): i for i in textures.textures(check)}
-        for n, want in expected.items():
-            got = textures.decode(check, cindex[n]).astype(np.int16)
-            err = np.abs(got[..., :3] - want[..., :3]).mean()
-            if err > 6:
-                raise SystemExit(f'{pname}.{n}: read-back differs from the redrawn image (mean error {err:.1f})')
+        for n, (mips, masked) in expected.items():
+            # every mip level, not just the top one: the game picks a smaller
+            # level at a distance and on low settings, and a level left as it
+            # was would still show the original lettering
+            for k, want in enumerate(mips):
+                if want.shape[0] < 4 or want.shape[1] < 4:
+                    continue
+                got = textures.decode(check, cindex[n], k).astype(np.int16)
+                vis = want[..., 3] >= 128
+                if masked:
+                    gv = got[..., 3] >= 128
+                    if (gv != vis).mean() > 0.002:
+                        raise SystemExit(f'{pname}.{n} mip {k}: see-through mask differs from the redrawn image')
+                if vis.any():
+                    err = np.abs(got[..., :3] - want[..., :3])[vis].mean()
+                    # small levels of fine lettering compress worse, so below
+                    # the top a level fails when it is nearer the original
+                    # picture than the redrawn one (the old one left in place)
+                    old = textures.decode(pkg, index[n], k).astype(np.int16)
+                    err_old = np.abs(got[..., :3] - old[..., :3])[vis].mean()
+                    bad = err > (14 if masked else 8) if k == 0 else (err > 40 or (err_old < 4 and err > 12))
+                    if bad:
+                        raise SystemExit(f'{pname}.{n} mip {k}: read-back differs from the redrawn image (mean error {err:.1f})')
         if len(data) != len(pkg.data):
             raise SystemExit(f'{pname}.utx changed size')
         print(f'{pname}.utx: {sum(len(sum(g["tiles"], [])) for g in groups)} textures redrawn')

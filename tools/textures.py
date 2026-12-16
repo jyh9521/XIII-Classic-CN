@@ -53,9 +53,9 @@ def palette(pkg, ref):
     return np.frombuffer(pkg.data[r.p:r.p + n * 4], np.uint8).reshape(n, 4)
 
 
-def decode(pkg, i):
+def decode(pkg, i, mip=0):
     t = texture_info(pkg, i)
-    m = t['mips'][0]
+    m = t['mips'][mip]
     raw = pkg.data[m['pos']:m['pos'] + m['size']]
     fmt, w, h = t['fmt'], m['w'], m['h']
     if fmt in (3, 7, 8):
