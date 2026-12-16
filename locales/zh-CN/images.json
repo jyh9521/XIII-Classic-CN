@@ -47663,36 +47663,39 @@
     {
      "op": "ctext",
      "box": [
-      12,
-      63,
-      248,
-      183
+      4,
+      14,
+      252,
+      150
      ],
-     "text": "嗖嗖",
+     "text": "嗖嗖嗖",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
-      "slant": 0.12,
+      "weight": 0.13,
+      "slant": 0.08,
+      "condense": 0.78,
       "jitter": [
        0,
-       0.05,
-       6
-      ],
-      "bounce": 0.03,
-      "ramp": [
-       1.15,
-       0.8
+       0.03,
+       5
       ]
      },
      "outline": {
-      "width": 4.6,
+      "width": 2.6,
       "color": "#000000"
      },
-     "tracking": 0.0,
-     "line_gap": -0.05,
-     "angle": -8
+     "tracking": -0.04,
+     "pad": 6,
+     "arc": {
+      "cx": 128,
+      "cy": 280,
+      "r": 170,
+      "a0": -42,
+      "a1": 42
+     },
+     "size": 84
     }
    ]
   },
