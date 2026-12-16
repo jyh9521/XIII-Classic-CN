@@ -85,3 +85,5 @@ Chopper	直升机
 Bateau	船
 Pilote_bateau	船长
 MilitaryTruck	军用卡车
+# 狙击镜倍率 "zoom x2.50"，脚本里写死的英文前缀
+zoom	缩放

@@ -292,6 +292,14 @@ namespace
         if (aPawnNames.empty() || !szText[0] || static_cast<uint8_t>(szText[0]) >= nLead0)
             return {};
         const std::string_view text(szText);
+        // The sniper scope's "zoom x2.50", a literal in XIIIWeapon.DrawZoomedCrosshair.
+        if (text.starts_with("zoom x"))
+        {
+            const auto it = aPawnNames.find("zoom");
+            if (it == aPawnNames.end())
+                return {};
+            return it->second + "\xBF\xC0" + std::string(text.substr(5));
+        }
         auto nName = text.size();
         if (text.size() > 4 && text.back() == ')' && text[text.size() - 2] == '%')
         {
