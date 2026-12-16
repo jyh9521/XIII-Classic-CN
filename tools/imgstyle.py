@@ -687,12 +687,13 @@ def _glyph_mask(op, fonts, box, rng):
         top, bottom = int(N * 0.2 - N * 0.02), int(N * 0.2 + N * 1.04)
         if op.get('ink_height', True):
             top, bottom = bb[1], bb[3]
+        else:
+            # the em box, widened where ink reaches past it so nothing is cut
+            top, bottom = min(top, bb[1]), max(bottom, bb[3])
         line_imgs.append(im.crop((bb[0], top, bb[2], bottom)))
         line_dens.append(dn.crop((bb[0], top, bb[2], bottom)))
     lw = max(i.width for i in line_imgs)
     lh = max(i.height for i in line_imgs)
-    if not op.get('ink_height', True):
-        lh = line_imgs[0].height
     H = int(lh * len(lines) + gap * (len(lines) - 1))
     M = Image.new('L', (lw, H), 0)
     D = Image.new('L', (lw, H), 255)
@@ -907,14 +908,18 @@ def _hand_mask(op, box, rng, lines):
         lh = int(ch_h * SS)
         gap = int(gap_f * ch_h * SS)
         lw = max([i.width for i in imgs if i is not None] or [1])
-        H = lh * len(ls) + gap * (len(ls) - 1)
+        # a line drawn taller than the nominal line (bigger first character, slant,
+        # tilt) keeps all of its ink: its slot grows instead of cutting it off
+        rows = [max(lh, im.height) if im is not None else lh for im in imgs]
+        H = sum(rows) + gap * (len(ls) - 1)
         M = Image.new('L', (max(lw, 1), max(H, 1)), 0)
         al = op.get('align', 'center')
+        yk = 0
         for k, im in enumerate(imgs):
-            if im is None:
-                continue
-            xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
-            M.paste(im, (xo, k * (lh + gap) + (lh - im.height) // 2))
+            if im is not None:
+                xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
+                M.paste(im, (xo, yk + (rows[k] - im.height) // 2))
+            yk += rows[k] + gap
         if op.get('scale_x'):
             # expanded or condensed lettering, as the original's
             M = M.resize((max(1, int(M.width * op['scale_x'])), M.height), Image.LANCZOS)
@@ -932,13 +937,25 @@ def _hand_mask(op, box, rng, lines):
         mask = Image.new('L', (bw, bh), 0)
         mask.paste(M, (int(ox), int(oy)))
         m = np.asarray(mask).astype(np.float32) / 255
+        _check_loss(op, float(np.asarray(M).astype(np.float32).sum() / 255), float(m.sum()), 'outside the box')
         crisp = op.get('crisp', 16)
         if crisp and ch_h * s < crisp and m.shape[0] % SS == 0 and m.shape[1] % SS == 0:
             # small lettering is drawn pixel by pixel, the way the originals were:
             # whole pixels on or off, so thin strokes do not turn into grey mush
             h_, w_ = m.shape[0] // SS, m.shape[1] // SS
             cov = m.reshape(h_, SS, w_, SS).mean((1, 3))
-            m = np.kron((cov > op.get('crisp_cut', 0.38)).astype(np.float32), np.ones((SS, SS), np.float32))
+            on = cov > op.get('crisp_cut', 0.38)
+            # a thin stroke that falls between pixels: keep its strongest pixel in
+            # each row and column it crosses, so it never drops out of the character
+            weak = (cov > 0.12) & ~on
+            if weak.any():
+                lab, n = _label8(cov > 0.12)
+                for k in range(1, n + 1):
+                    comp = lab == k
+                    if not (on & comp).any():
+                        c = np.where(comp, cov, 0)
+                        on |= (c >= c.max(1, keepdims=True)) & comp & (c > 0.2)
+            m = np.kron(on.astype(np.float32), np.ones((SS, SS), np.float32))
     if op.get('stencil'):
         m = _stencil(m, op['stencil'] * SS, op.get('stencil_every', 0.5), rng)
     if op.get('distress'):
@@ -1092,11 +1109,15 @@ def ctext(img, op, fonts, store, rng):
     layer = Image.fromarray(np.dstack([np.clip(out_rgb, 0, 255), np.clip(out_a * 255, 0, 255)]).astype(np.uint8), 'RGBA')
     full = Image.new('RGBA', img.size, (0, 0, 0, 0))
     full.paste(layer, (int(x0), int(y0)))
+    ink0 = float(np.asarray(layer)[..., 3].astype(np.float64).sum() / 255)
+    _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'past the picture edge')
     if op.get('angle'):
         full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
+        _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'turned past the picture edge')
     if op.get('quad'):
         full = _warp(full, op['box'], op['quad'])
     if op.get('arc'):
+        _arc_check(op, np.asarray(layer)[..., 3] > 127, int(x0), int(y0), img.size)
         full = _arcwarp(full, op['box'], op['arc'])
     if op.get('blend') == 'multiply':
         base = np.asarray(img).astype(np.float32)
@@ -1107,6 +1128,63 @@ def ctext(img, op, fonts, store, rng):
         img.paste(Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGBA'))
     else:
         img.alpha_composite(full)
+    fa = np.asarray(full)[..., 3] > 127
+    if fa.any() and not op.get('under_text'):
+        # (a faint watermark meant to lie under the writing is left out)
+        TEXT_DRAWN.append((op.get('text', ''), fa, np.asarray(img)[fa].astype(np.int16)))
+
+
+# text laid in the current picture: (text, mask, pixels), so a later step that paints
+# over it can be caught
+TEXT_DRAWN = []
+
+
+# strokes the lettering lost on the way into the picture: (text, share lost, where)
+GLYPH_LOSS = []
+
+
+def _label8(b):
+    """Connected parts of a bool array (8-neighbour): (labels, count)."""
+    lab = np.zeros(b.shape, np.int32)
+    n = 0
+    h, w = b.shape
+    for y0, x0 in zip(*np.nonzero(b)):
+        if lab[y0, x0]:
+            continue
+        n += 1
+        st = [(y0, x0)]
+        lab[y0, x0] = n
+        while st:
+            y, x = st.pop()
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    yy, xx = y + dy, x + dx
+                    if 0 <= yy < h and 0 <= xx < w and b[yy, xx] and not lab[yy, xx]:
+                        lab[yy, xx] = n
+                        st.append((yy, xx))
+    return lab, n
+
+
+def _check_loss(op, before, after, why, tol=0.01):
+    if before > 0 and after < before * (1 - tol) - 2:
+        GLYPH_LOSS.append((op.get('text', ''), round(1 - after / before, 3), why))
+
+
+def _arc_check(op, ink, lx, ly, size):
+    """Ink of the straight text that the arc would place outside its band or
+    outside the picture: the arc warp drops it."""
+    x0, y0, x1, y1 = op['box']
+    arc = op['arc']
+    ys, xs = np.nonzero(ink)
+    if not len(ys):
+        return
+    sx, sy = xs + lx, ys + ly
+    inband = (sx >= x0) & (sx < x1 - 1) & (sy >= y0) & (sy < y1 - 1)
+    ang = np.radians(arc['a0'] + (sx - x0) / (x1 - x0) * (arc['a1'] - arc['a0']))
+    rad = arc['r'] + ((y0 + y1) / 2 - sy) * (-1 if arc.get('inner') else 1)
+    dx, dy = arc['cx'] + rad * np.sin(ang), arc['cy'] - rad * np.cos(ang)
+    inpic = (dx >= 0) & (dx < size[0]) & (dy >= 0) & (dy < size[1])
+    _check_loss(op, float(len(ys)), float((inband & inpic).sum()), 'outside the arc band or picture')
 
 
 def _arcwarp(full, box, arc):

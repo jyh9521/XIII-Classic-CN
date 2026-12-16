@@ -262,7 +262,31 @@ def erase(img, op):
 def apply_ops(img, ops, fonts):
     store = {}
     rng = np.random.default_rng(7)
+    imgstyle.TEXT_DRAWN.clear()
+    try:
+        _apply_ops(img, ops, fonts, store, rng)
+    finally:
+        # the new lettering must come out whole: nothing drawn later may cover it
+        fin = np.asarray(img).astype(np.int16)
+        for text, m, px in imgstyle.TEXT_DRAWN:
+            changed = (np.abs(fin[m] - px).max(1) > 40).mean()
+            if changed > 0.03:
+                imgstyle.GLYPH_LOSS.append((text, round(float(changed), 3), 'painted over by a later step'))
+
+
+def _apply_ops(img, ops, fonts, store, rng):
     for op in ops:
+        if op.get('covers_text'):
+            # a stamp meant to lie over the lettering, as in the original
+            _apply_one(img, op, fonts, store, rng)
+            now = np.asarray(img).astype(np.int16)
+            imgstyle.TEXT_DRAWN[:] = [(t, m, now[m]) for t, m, _ in imgstyle.TEXT_DRAWN]
+            continue
+        _apply_one(img, op, fonts, store, rng)
+
+
+def _apply_one(img, op, fonts, store, rng):
+    for op in [op]:
         if imgstyle.run(img, op, fonts, store, rng):
             continue
         if op['op'] == 'fill':
@@ -303,6 +327,7 @@ def patch(orig_dirs, dist):
     out_dir = Path(dist) / 'TexturesPC'
     out_dir.mkdir(parents=True, exist_ok=True)
     count = 0
+    losses = []
     for pname, groups in sorted(by_pkg.items()):
         src = find_package(orig_dirs, pname)
         pkg = Package(str(src))
@@ -324,7 +349,10 @@ def patch(orig_dirs, dist):
                     x += tw[c]
                 y += th[r]
             imgstyle.REF_LOADER = lambda n: Image.fromarray(textures.decode(pkg, index[n]), 'RGBA')
+            imgstyle.GLYPH_LOSS.clear()
             apply_ops(canvas, g['ops'], fonts)
+            for text, share, why in imgstyle.GLYPH_LOSS:
+                losses.append(f'{pname}/{g["tiles"][0][0]}: "{text}" lost {share:.1%} of its strokes ({why})')
             y = 0
             for r, row in enumerate(tiles):
                 x = 0
@@ -359,6 +387,9 @@ def patch(orig_dirs, dist):
         if len(data) != len(pkg.data):
             raise SystemExit(f'{pname}.utx changed size')
         print(f'{pname}.utx: {sum(len(sum(g["tiles"], [])) for g in groups)} textures redrawn')
+    if losses:
+        # a character with strokes missing is a broken translation: stop the build
+        raise SystemExit('lettering with missing strokes:\n  ' + '\n  '.join(losses))
     return count
 
 

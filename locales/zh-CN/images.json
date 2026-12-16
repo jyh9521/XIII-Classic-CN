@@ -2801,7 +2801,8 @@
       "gap_fill": 1.5
      },
      "distress": 0.3,
-     "ink_var": 0.4
+     "ink_var": 0.4,
+     "under_text": true
     },
     {
      "op": "ctext",
@@ -2918,9 +2919,9 @@
      "op": "ctext",
      "box": [
       20,
-      0,
+      5,
       250,
-      60
+      65
      ],
      "text": "绝密",
      "align": "center",
@@ -2937,7 +2938,8 @@
       "gap_fill": 1.5
      },
      "distress": 0.3,
-     "ink_var": 0.4
+     "ink_var": 0.4,
+     "under_text": true
     },
     {
      "op": "ctext",
@@ -3049,7 +3051,8 @@
       "gap_fill": 1.5
      },
      "distress": 0.3,
-     "ink_var": 0.4
+     "ink_var": 0.4,
+     "under_text": true
     },
     {
      "op": "ctext",
@@ -8913,22 +8916,6 @@
     {
      "op": "ctext",
      "box": [
-      218,
-      1,
-      248,
-      10
-     ],
-     "text": "今晚",
-     "fill": "#7a2a1a",
-     "hand": {
-      "skeleton": "sans",
-      "pen": "square",
-      "weight": 0.15
-     }
-    },
-    {
-     "op": "ctext",
-     "box": [
       134,
       4,
       246,
@@ -8952,6 +8939,22 @@
       "weight": 0.22
      },
      "tracking": 0.02
+    },
+    {
+     "op": "ctext",
+     "box": [
+      218,
+      1,
+      248,
+      10
+     ],
+     "text": "今晚",
+     "fill": "#7a2a1a",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15
+     }
     }
    ]
   },
@@ -32921,7 +32924,8 @@
      "color": "#d42828",
      "distress": 0.25,
      "opacity": 0.85,
-     "blend": "multiply"
+     "blend": "multiply",
+     "covers_text": true
     },
     {
      "op": "ctext",
@@ -32942,7 +32946,8 @@
      "distress": 0.25,
      "opacity": 0.85,
      "blend": "multiply",
-     "tracking": 0.15
+     "tracking": 0.15,
+     "covers_text": true
     }
    ]
   },
