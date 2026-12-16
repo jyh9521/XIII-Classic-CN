@@ -48043,37 +48043,37 @@
     {
      "op": "ctext",
      "box": [
-      10,
-      21,
-      117,
-      106
+      3,
+      14,
+      125,
+      112
      ],
      "text": "嘎啊",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.1,
       "slant": 0.12,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
       "ramp": [
-       1.1,
-       0.85
+       1.08,
+       0.9
       ],
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.5,
       "color": "#080408"
      },
-     "tracking": 0.0,
+     "tracking": 0.04,
      "line_gap": -0.05,
-     "angle": 14
+     "angle": 10
     }
    ]
   },
