@@ -13,7 +13,7 @@
   - 内置 XIII: Mongoose Fix 插件：宽屏、高帧率、高分辨率下的菜单和界面缩放修正
 
 高清材质
-  补丁自带完整的社区高清材质包（Upscaled Textures for XIII - Classic 1.2.2），
+  补丁自带完整的社区高清材质包（AI Upscaled Textures for XIII - Classic v1.2.2），
   并在高清贴图上重绘了中文，不需要另外安装高清材质包。
   已经装过这个高清材质包的，直接覆盖即可。
 
@@ -37,8 +37,8 @@
 
 致谢与许可
   - XIII: Mongoose Fix（MIT 许可）https://github.com/TGP482/XIII-MongooseFix
-  - 字体：霞鹜漫黑 LXGW Marker Gothic（SIL OFL 1.1）
-  - 高清贴图来自社区高清材质包 Upscaled Textures for XIII - Classic
+  - 字体：霞鹜漫黑、霞鹜文楷（LXGW）、Noto Serif SC、Noto Sans SC、Fusion Pixel Font（均为 SIL OFL 1.1）
+  - 高清贴图来自社区高清材质包 AI Upscaled Textures for XIII - Classic
   - 各组件许可证见 system\plugins\XIIIChinese\licenses
   - 汉化源码与问题反馈：https://github.com/jyh9521/XIII-Classic-CN
   本补丁为爱好者免费制作，仅供已购买正版游戏的玩家使用，请勿用于商业用途。
