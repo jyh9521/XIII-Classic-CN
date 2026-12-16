@@ -295,6 +295,11 @@ def inpaint(img, op, store, rng):
         pm = Image.new('L', (x1 - x0, y1 - y0), 0)
         ImageDraw.Draw(pm).polygon([(px - x0, py - y0) for px, py in op['poly']], fill=255)
         m &= np.asarray(pm) > 127
+    if op.get('max_sat') is not None:
+        # grey lettering over coloured picture (hair, lips): never take the
+        # coloured pixels, only the grey ones of the print
+        sa = np.asarray(img.convert('RGB'))[y0:y1, x0:x1].astype(np.int16)
+        m &= (sa.max(2) - sa.min(2)) <= op['max_sat']
     for b in op.get('keep', []):
         # parts of the picture that overlap the lettering and must stay
         m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False

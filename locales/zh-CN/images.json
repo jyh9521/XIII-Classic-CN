@@ -40010,16 +40010,16 @@
      "box": [
       8,
       67,
-      113,
-      83
+      111,
+      84
      ],
      "by": "bright",
-     "tol": 100,
-     "dilate": 2,
-     "grain": 0.4,
+     "tol": 125,
+     "dilate": 1,
+     "max_sat": 60,
      "method": "smooth",
-     "plate": "rows",
-     "halo": 2,
+     "grain": 0.1,
+     "halo": 1,
      "halo_tol": 25
     },
     {
@@ -40064,10 +40064,11 @@
       126
      ],
      "by": "bright",
-     "tol": 125,
+     "tol": 135,
      "dilate": 1,
-     "grain": 0.4,
-     "method": "smooth"
+     "max_sat": 82,
+     "method": "smooth",
+     "grain": 0.15
     },
     {
      "op": "ctext",
@@ -40103,16 +40104,17 @@
     {
      "op": "inpaint",
      "box": [
-      58,
+      56,
       112,
       127,
-      125
+      126
      ],
      "by": "bright",
-     "tol": 95,
+     "tol": 105,
      "dilate": 1,
-     "grain": 0.4,
-     "method": "smooth"
+     "max_sat": 54,
+     "method": "smooth",
+     "grain": 0.15
     },
     {
      "op": "ctext",
