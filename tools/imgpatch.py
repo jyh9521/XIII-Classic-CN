@@ -335,6 +335,8 @@ def apply_ops(img, ops, fonts):
 
 
 DRAW_OPS = ('ctext', 'text', 'fill', 'frame')
+# drawn again at the larger size; everything else (fill included) is a removal
+HD_DRAW = ('ctext', 'text', 'frame', 'fill')
 
 
 def _sc(v, s):
@@ -392,19 +394,78 @@ def scale_op(op, s):
     return o
 
 
+def _removal_masks(lo, ops, fonts, s, size):
+    lo = lo.copy()
+    store = {}
+    rng = np.random.default_rng(7)
+    out = []
+    saved = list(imgstyle.TEXT_DRAWN), list(imgstyle.GLYPH_LOSS)
+    for op in ops:
+        before = np.asarray(lo).astype(np.int16)
+        _apply_one(lo, op, fonts, store, rng)
+        if op['op'] in HD_DRAW:
+            continue
+        d = np.abs(np.asarray(lo).astype(np.int16) - before).max(2) > 0
+        d = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * op.get('hd_grow', 1) + 1)))
+        out.append(np.asarray(Image.fromarray(d).resize(size, Image.NEAREST)) > 0)
+    imgstyle.TEXT_DRAWN[:], imgstyle.GLYPH_LOSS[:] = saved
+    return out
+
+
+def _foreign(h, hole, avoid, win, s, tol, rows=False, scratch=True):
+    """Pixels near a hole that are not the plate it sits on: a frame, bolt, stripe or
+    picture part, whose colour none of the plate's own colours around the hole is
+    close to. The fill never copies those onto the plate."""
+    x0, y0, x1, y1 = win
+    hb = hole[y0:y1, x0:x1]
+    r = max(2, int(round(s)))
+    # a band a little off the hole: right at its edge sit the old letters' soft halo
+    hm = Image.fromarray((hb * 255).astype(np.uint8))
+    ring = (np.asarray(hm.filter(ImageFilter.MaxFilter(6 * r + 1))) > 0) & ~(np.asarray(hm.filter(ImageFilter.MaxFilter(2 * r + 1))) > 0) & ~avoid[y0:y1, x0:x1] & (h[y0:y1, x0:x1, 3] >= 128)
+    if rows:
+        # a band: its colours are those beside the hole along it, not above or below
+        ring &= hb.any(1)[:, None]
+    out = np.zeros(hole.shape, bool)
+    if ring.sum() < 20:
+        return out
+    # smoothed, so the plate's own grain is not taken for something else
+    rgb = np.asarray(Image.fromarray(np.clip(h[y0:y1, x0:x1, :3], 0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(max(1, r // 2)))).astype(np.float32)
+    rc = rgb[ring]
+    q = (rc // 24).astype(np.int32)
+    key = q[:, 0] * 10000 + q[:, 1] * 100 + q[:, 2]
+    u, inv, cnt = np.unique(key, return_inverse=True, return_counts=True)
+    cent = [rc[inv == k].mean(0) for k in range(len(u)) if cnt[k] >= 0.25 * len(rc)]
+    if not cent:
+        cent = [np.median(rc, 0)]
+    dist = np.min([np.abs(rgb - c).mean(2) for c in cent], 0)
+    # nor a scratch, speck or edge much stronger than the plate's own grain: copied
+    # into the hole it is drawn out into a streak
+    raw = h[y0:y1, x0:x1, :3]
+    soft = np.asarray(Image.fromarray(np.clip(raw, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5 * s))).astype(np.float32)
+    res = np.abs(raw - soft).mean(2)
+    lim = max(9.0, 6 * float(np.percentile(res[ring], 50)))
+    res = np.asarray(Image.fromarray(((res > lim) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 0
+    out[y0:y1, x0:x1] = (dist > tol) | (res if scratch else False)
+    return out
+
+
 def apply_ops_hd(lo, hi, ops, fonts):
     """Run the steps on the original-size picture lo (as always, with all its
     checks) and carry them to the larger picture hi: lettering is drawn again
     at the larger size, and what a removal step changed in lo is scaled up and
     laid into hi, so the old lettering goes from both."""
     s = hi.width / lo.width
+    # what each removal step will clear, known ahead: a later hole is still old
+    # lettering, so the larger picture's fill never copies from it
+    holes = _removal_masks(lo, ops, fonts, s, hi.size)
     store = {}
     rng = np.random.default_rng(7)
     imgstyle.TEXT_DRAWN.clear()
     drawn_hi = []
+    k_rm = 0
     try:
         for op in ops:
-            if op['op'] in DRAW_OPS:
+            if op['op'] in HD_DRAW:
                 imgstyle.LAST_HAND.clear()
                 _apply_one(lo, op, fonts, store, rng)
                 n = len(imgstyle.TEXT_DRAWN)
@@ -431,10 +492,124 @@ def apply_ops_hd(lo, hi, ops, fonts):
                 _apply_one(lo, op, fonts, store, rng)
                 after = np.asarray(lo)
                 d = (np.abs(after.astype(np.int16) - before).max(2) > 0)
+                k_rm += 1
                 if d.any():
                     # one original pixel more all round: the larger picture's
                     # lettering has softer, wider edges than the small one's mask
                     d = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * op.get('hd_grow', 1) + 1))) > 0
+                    if s > 1 and op['op'] in ('inpaint', 'fill', 'erase') and not op.get('alpha') and not op.get('hd_upscale'):
+                        # rebuild the plate at the larger size from its own clean
+                        # surroundings, patch by patch, so its grain and lines stay
+                        # sharp instead of a blurred copy of the small picture
+                        hole = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)) > 0
+                        h = np.asarray(hi).astype(np.float32).copy()
+                        hole &= h[..., 3] >= 128
+                        if op.get('hd_ink') and hole.any():
+                            # only the old letters as the larger picture has them
+                            # (darker than the surface they sit on by this much),
+                            # not the whole area the small fill repainted
+                            g = h[..., :3].mean(2)
+                            if op.get('poly'):
+                                # inside the band only, clear of its own edge line
+                                pm = Image.new('L', hi.size, 0)
+                                ImageDraw.Draw(pm).polygon([(x * s, y * s) for x, y in op['poly']], fill=255)
+                                pm = np.asarray(pm.filter(ImageFilter.MinFilter(2 * int(round(op.get('hd_inset', 1.5) * s)) + 1))) > 0
+                                hole &= pm
+                            # negative: the old letters are the lighter ones
+                            # against the surface right around each stroke: a light
+                            # opening (or dark closing) wider than the strokes takes
+                            # them away and leaves what lies under them
+                            k = 2 * int(round(op.get('hd_stroke', 2.5) * s)) + 1
+                            gi = Image.fromarray(np.clip(g, 0, 255).astype(np.uint8))
+                            if op['hd_ink'] > 0:
+                                bgg = np.asarray(gi.filter(ImageFilter.MaxFilter(k)).filter(ImageFilter.MinFilter(k))).astype(np.float32)
+                                ink = hole & (g < bgg - op['hd_ink'])
+                            else:
+                                bgg = np.asarray(gi.filter(ImageFilter.MinFilter(k)).filter(ImageFilter.MaxFilter(k))).astype(np.float32)
+                                ink = hole & (g > bgg - op['hd_ink'])
+                            if op.get('hd_max_sat') is not None:
+                                # white print over coloured art (blond hair under
+                                # white letters): only the colourless pixels
+                                sat = h[..., :3].max(2) - h[..., :3].min(2)
+                                ink &= sat < op['hd_max_sat']
+                            # letters are compact; a long thin part is the band's own
+                            # edge line or a fold, which stays
+                            lab, n = imgstyle._label8(ink)
+                            for k in range(1, n + 1):
+                                yy, xx = np.nonzero(lab == k)
+                                if max(np.ptp(yy), np.ptp(xx)) > op.get('hd_letter', 16) * s and len(yy) < 2.5 * s * max(np.ptp(yy), np.ptp(xx)):
+                                    ink[yy, xx] = False
+                            ink = np.asarray(Image.fromarray((ink * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(s)) + 1))) > 0
+                            hole &= ink
+                        later = np.zeros(hole.shape, bool)
+                        for m in holes[k_rm:]:
+                            later |= m
+                        drawn = np.zeros(hole.shape, bool)
+                        for _, m, _ in drawn_hi:
+                            drawn |= m
+                        avoid = later | np.asarray(Image.fromarray((drawn * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 0
+                        ys, xs = np.nonzero(hole)
+                        if len(ys):
+                            mg = int(max(24, 8 * s))
+                            win = (max(0, xs.min() - mg), max(0, ys.min() - mg), min(hi.width, xs.max() + 1 + mg), min(hi.height, ys.max() + 1 + mg))
+                            if op.get('hd_src'):
+                                # the plate's own extent: nothing outside it is copied
+                                sx0, sy0, sx1, sy1 = [int(round(v * s)) for v in op['hd_src']]
+                                win = (max(win[0], sx0), max(win[1], sy0), min(win[2], sx1), min(win[3], sy1))
+                            avoid |= _foreign(h, hole, avoid, win, s, op.get('hd_tol', 24), bool(op.get('hd_rows')), op.get('hd_scratch', True))
+                            if op.get('hd_method') == 'smooth':
+                                # a shaded surface with no grain to copy (a curved
+                                # ribbon): spread its own larger-size shading over
+                                # the letters only, its edges stay as they are
+                                X0, Y0, X1, Y1 = win
+                                keep = (~hole & ~later & (h[..., 3] >= 128))[Y0:Y1, X0:X1].astype(np.float32)
+                                pp = imgstyle._pullpush(h[Y0:Y1, X0:X1, :3], keep)
+                                sub = h[Y0:Y1, X0:X1, :3]
+                                hb_ = hole[Y0:Y1, X0:X1]
+                                sub[hb_] = pp[hb_]
+                                ok = True
+                            else:
+                              ok = imgstyle._patchfill(h, hole, avoid & ~hole, win, np.random.default_rng(11),
+                                                     half=int(op.get('hd_half', max(3, round(s)))), near=0.004 / s / s, stride=2,
+                                                     near_y=(op['hd_rows'] / s / s) if op.get('hd_rows') else None,
+                                                     near_x=(op['hd_cols'] / s / s) if op.get('hd_cols') else None)
+                            if ok:
+                                # the rebuilt plate must agree with the checked small
+                                # one; where the patches brought in something else
+                                # (a picture part next to the plate) keep the scaled copy
+                                hs = np.asarray(Image.fromarray(np.clip(h, 0, 255).astype(np.uint8), 'RGBA').resize(lo.size, Image.BOX)).astype(np.float32)
+                                dd = d & (after[..., 3] >= 128)
+                                e1 = np.abs(hs[..., :3] - after[..., :3].astype(np.float32)).mean(2)
+                                # the small picture's own fill may be off too (a flat
+                                # median lighter than the plate): what matches the
+                                # clean surroundings, spread smoothly into the hole,
+                                # is just as right; far off the checked fill is wrong
+                                # whatever the surroundings say (a bolt or frame piece
+                                # copied onto the plate)
+                                bg = imgstyle._pullpush(before[..., :3].astype(np.float32), (~d & (before[..., 3] >= 128)).astype(np.float32))
+                                e2 = np.abs(hs[..., :3] - bg).mean(2)
+                                bl = lambda e: np.asarray(Image.fromarray(np.clip(e, 0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))).astype(np.float32)
+                                b1, b2 = bl(e1), bl(e2)
+                                bad = dd & (((b1 > 28) & (b2 > 28)) | (b1 > 55))
+                                if dd.any() and (bad.sum() <= op.get('hd_accept', 0.25) * dd.sum() or op.get('hd_ink') or os.environ.get('HD_FORCE_PF')):
+                                    hi.paste(Image.fromarray(np.clip(h, 0, 255).astype(np.uint8), 'RGBA'))
+                                    # the few wrong patches: the checked small fill there
+                                    if op.get('hd_ink'):
+                                        # the small fill repainted more than the
+                                        # letters; the larger picture keeps the rest
+                                        bad = np.zeros_like(bad)
+                                    d = (d & (after[..., 3] < 128)) | (np.asarray(Image.fromarray((bad * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 0)
+                                    # and of the checked fill and the smooth surroundings,
+                                    # the one nearer what the patches gave
+                                    fix = after.copy()
+                                    use_bg = np.abs(bg - hs[..., :3]).mean(2) < e1
+                                    fix[..., :3][use_bg] = np.clip(bg[use_bg], 0, 255).astype(np.uint8)
+                                    after = fix
+                                    if bad.any():
+                                        PF_FALLBACK.append((op.get('box'), -int(bad.sum()), int(dd.sum())))
+                                else:
+                                    PF_FALLBACK.append((op.get('box'), int(bad.sum()), int(dd.sum())))
+                if d.any():
                     w = Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)
                     w = w.filter(ImageFilter.GaussianBlur(max(0.5, s / 2)))
                     w = np.clip(np.asarray(w).astype(np.float32) / 255 * 2, 0, 1)[..., None]
@@ -508,6 +683,7 @@ def find_package(dirs, name):
 
 
 HD_REPORT = []
+PF_FALLBACK = []
 HD_FAIL = []
 
 

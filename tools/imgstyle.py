@@ -156,7 +156,7 @@ def _halo(a, m, box, tol, steps):
     return m
 
 
-def _patchfill(a, hole, avoid, win, rng, half=3, near=0.004):
+def _patchfill(a, hole, avoid, win, rng, half=3, near=0.004, stride=1, near_y=None, near_x=None):
     """Exemplar inpainting: fill the hole patch by patch, onion-peel order,
     copying the best matching clean patch of the same picture (texture, grain
     and lines continue instead of being smeared). a: HxWx4 float, hole/avoid:
@@ -175,9 +175,15 @@ def _patchfill(a, hole, avoid, win, rng, half=3, near=0.004):
     from numpy.lib.stride_tricks import sliding_window_view as swv
     badw = swv(bad, (p, p)).any((2, 3))
     cy, cx = np.nonzero(~badw)
+    if stride > 1 and len(cy) > 4000:
+        # many candidates (a large picture): a sparser grid is enough to find good
+        # patches and keeps the search affordable
+        st = stride + (1 if len(cy) > 60000 else 0)
+        keep = (cy % st == 0) & (cx % st == 0)
+        cy, cx = cy[keep], cx[keep]
     if len(cy) < 40:
         if half > 1:
-            return _patchfill(a, hole_full, avoid, win, rng, half - 1, near)
+            return _patchfill(a, hole_full, avoid, win, rng, half - 1, near, stride, near_y, near_x)
         return False
     cand = swv(A, (p, p), axis=(0, 1))[cy, cx]          # N, 4, p, p
     C = cand[:, :3].transpose(0, 2, 3, 1).reshape(len(cy), -1).astype(np.float32)
@@ -207,7 +213,9 @@ def _patchfill(a, hole, avoid, win, rng, half=3, near=0.004):
         km = np.repeat(cue[y - half:y + half + 1, x - half:x + half + 1].reshape(-1), 3).astype(np.float32)
         d = C2 @ km - 2 * (C @ (km * tp))
         oy, ox = y - half, x - half
-        d = d / max(1.0, km.sum()) + near * ((cyc - oy) ** 2 + (cxc - ox) ** 2)
+        # near_y: a plate with lines along it (a band, a border) is continued from
+        # its own row, not from above or below
+        d = d / max(1.0, km.sum()) + (near if near_x is None else near_x) * (cxc - ox) ** 2 + (near if near_y is None else near_y) * (cyc - oy) ** 2
         j = int(np.argmin(d))
         src = cand[j].transpose(1, 2, 0)                  # p, p, 4
         sl = (slice(y - half, y + half + 1), slice(x - half, x + half + 1))
@@ -1142,13 +1150,23 @@ def ctext(img, op, fonts, store, rng):
         out_a = _blurf(out_a, r)
     out_a *= op.get('opacity', 1.0)
     layer = Image.fromarray(np.dstack([np.clip(out_rgb, 0, 255), np.clip(out_a * 255, 0, 255)]).astype(np.uint8), 'RGBA')
-    full = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    full.paste(layer, (int(x0), int(y0)))
     ink0 = float(np.asarray(layer)[..., 3].astype(np.float64).sum() / 255)
-    _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'past the picture edge')
-    if op.get('angle'):
-        full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
+    if op.get('angle') and not op.get('quad') and not op.get('arc'):
+        # turned text (a sign read sideways) may be laid out in a box that only fits
+        # the picture once turned: turn it on a canvas with room all round first
+        M = int(max(layer.size)) + 4
+        big = Image.new('RGBA', (img.width + 2 * M, img.height + 2 * M), (0, 0, 0, 0))
+        big.paste(layer, (int(x0) + M, int(y0) + M))
+        big = big.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2 + M, (y0 + y1) / 2 + M))
+        full = big.crop((M, M, M + img.width, M + img.height))
         _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'turned past the picture edge')
+    else:
+        full = Image.new('RGBA', img.size, (0, 0, 0, 0))
+        full.paste(layer, (int(x0), int(y0)))
+        _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'past the picture edge')
+        if op.get('angle'):
+            full = full.rotate(op['angle'], resample=Image.BICUBIC, center=((x0 + x1) / 2, (y0 + y1) / 2))
+            _check_loss(op, ink0, float(np.asarray(full)[..., 3].astype(np.float64).sum() / 255), 'turned past the picture edge')
     if op.get('quad'):
         full = _warp(full, op['box'], op['quad'])
     if op.get('arc'):

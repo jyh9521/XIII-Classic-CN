@@ -2040,6 +2040,23 @@
      "outline": {
       "width": 3,
       "color": "#000000"
+     },
+     "hd_hand": {
+      "skeleton": "sans",
+      "pen": "round",
+      "weight": 0.18,
+      "wobble": 0.01,
+      "jitter": [
+       0,
+       0.02,
+       2
+      ],
+      "gap_fill": 0.8,
+      "min_frac": 0.45
+     },
+     "hd_outline": {
+      "width": 2.0,
+      "color": "#000000"
      }
     }
    ]
@@ -9532,12 +9549,12 @@
     {
      "op": "ctext",
      "box": [
-      102,
-      2,
-      127,
-      62
+      84,
+      22,
+      144,
+      45
      ],
-     "text": "靴\n子",
+     "text": "靴子",
      "fill": "#ffc0a0",
      "glow": {
       "color": "#e02000",
@@ -9548,7 +9565,8 @@
       "cap": "round",
       "weight": 0.11
      },
-     "line_gap": 0.2
+     "angle": -90,
+     "tracking": 0.15
     }
    ]
   },
@@ -11815,9 +11833,9 @@
     {
      "op": "ctext",
      "box": [
-      4,
+      5,
       27,
-      94,
+      90,
       46
      ],
      "text": "缆车",
@@ -11863,9 +11881,9 @@
     {
      "op": "ctext",
      "box": [
-      8,
+      5,
       57,
-      86,
+      90,
       75
      ],
      "text": "车站",
@@ -11912,9 +11930,9 @@
     {
      "op": "ctext",
      "box": [
-      10,
+      5,
       87,
-      84,
+      90,
       106
      ],
      "text": "入口",
@@ -12118,16 +12136,25 @@
      "op": "inpaint",
      "box": [
       127,
-      123,
-      254,
-      139
+      124,
+      256,
+      138
      ],
      "tol": 30,
      "dilate": 2,
      "grain": 0.5,
      "bg": "#623408",
      "method": "smooth",
-     "plate": "median"
+     "plate": "median",
+     "hd_rows": 2.0,
+     "hd_tol": 60,
+     "hd_scratch": false,
+     "hd_src": [
+      127,
+      116,
+      256,
+      139
+     ]
     },
     {
      "op": "ctext",
@@ -12231,14 +12258,16 @@
       208,
       163,
       255,
-      176
+      175
      ],
      "tol": 45,
      "dilate": 2,
      "grain": 0.5,
      "bg": "#8b9d6a",
      "method": "smooth",
-     "plate": "median"
+     "plate": "median",
+     "hd_grow": 0,
+     "hd_tol": 16
     },
     {
      "op": "ctext",
@@ -12860,7 +12889,10 @@
        110.4,
        62.4
       ]
-     ]
+     ],
+     "hd_method": "smooth",
+     "hd_ink": 60,
+     "hd_inset": 0.5
     },
     {
      "op": "ctext",
@@ -13169,7 +13201,10 @@
        110.4,
        62.4
       ]
-     ]
+     ],
+     "hd_method": "smooth",
+     "hd_ink": 60,
+     "hd_inset": 0.5
     },
     {
      "op": "ctext",
@@ -39520,7 +39555,7 @@
      "op": "inpaint",
      "box": [
       1,
-      64,
+      65,
       127,
       92
      ],
@@ -39529,7 +39564,9 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2,
-     "bg": "#e4e0c4"
+     "bg": "#e4e0c4",
+     "hd_grow": 0,
+     "hd_cols": 2.0
     },
     {
      "op": "ctext",
@@ -39996,7 +40033,8 @@
      "dilate": 2,
      "method": "smooth",
      "plate": "#dcdad0",
-     "grain": 0.3
+     "grain": 0.3,
+     "hd_accept": 0.5
     },
     {
      "op": "ctext",
@@ -40049,7 +40087,9 @@
      "method": "smooth",
      "grain": 0.1,
      "halo": 1,
-     "halo_tol": 25
+     "halo_tol": 25,
+     "hd_accept": 0.6,
+     "hd_half": 8
     },
     {
      "op": "ctext",
