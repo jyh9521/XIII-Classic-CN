@@ -101,6 +101,8 @@ def main():
     ap.add_argument('--game', required=True)
     ap.add_argument('--font', default=str(ROOT / 'deps' / 'fonts' / 'LXGWMarkerGothic-Regular.ttf'))
     ap.add_argument('--strict', action='store_true', help='fail on any untranslated entry')
+    ap.add_argument('--hd', help='folder of a high-resolution texture pack (with Textures/ and System/); '
+                    'its textures become the base of the redrawn ones and the rest of it is installed alongside')
     ap.add_argument('--allow-unknown-input', action='store_true',
                     help='build even when the originals do not match manifests/inputs-steam.json (unsupported)')
     args = ap.parse_args()
@@ -234,7 +236,26 @@ def main():
     if (LOCALE / 'images.json').exists():
         subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'imgpatch.py'),
                                str(Path(args.game) / BACKUP_DIR / 'TexturesPC'),
-                               str(Path(args.game) / 'TexturesPC'), str(DIST)])
+                               str(Path(args.game) / 'TexturesPC')]
+                              + (['--hd', str(Path(args.hd) / 'Textures')] if args.hd else []) + [str(DIST)])
+    if args.hd:
+        # the rest of the high-resolution pack goes in as it is, under the names and
+        # folders this edition of the game reads (TexturesPC, system/PC), so the
+        # pack and the redrawn textures never overwrite each other
+        hd = Path(args.hd)
+        tex = {p.name.lower(): p.name for p in (Path(args.game) / 'TexturesPC').glob('*.utx')}
+        for p in sorted((hd / 'Textures').glob('*.utx')):
+            name = tex.get(p.name.lower(), p.name)
+            out = DIST / 'TexturesPC' / name
+            if not out.exists():
+                out.parent.mkdir(exist_ok=True)
+                shutil.copy2(p, out)
+        pcdir = Path(args.game) / 'system' / 'PC'
+        pc = {p.name.lower(): p.name for p in pcdir.glob('*.u')}
+        for p in sorted((hd / 'System').glob('*.u')):
+            out = DIST / 'system' / 'PC' / pc.get(p.name.lower(), p.name)
+            out.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(p, out)
     for extra in sorted((ROOT / 'assets' / 'textures').glob('*.utx')) if (ROOT / 'assets' / 'textures').exists() else []:
         (DIST / 'TexturesPC').mkdir(exist_ok=True)
         shutil.copy2(extra, DIST / 'TexturesPC')

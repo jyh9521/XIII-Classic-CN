@@ -27,12 +27,13 @@ Spec format (images.json):
 coordinates of the assembled picture. Operations run in order.
 """
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -333,6 +334,135 @@ def apply_ops(img, ops, fonts):
                 imgstyle.GLYPH_LOSS.append((text, round(float(changed), 3), 'painted over by a later step'))
 
 
+DRAW_OPS = ('ctext', 'text', 'fill', 'frame')
+
+
+def _sc(v, s):
+    if isinstance(v, list):
+        return [_sc(x, s) for x in v]
+    return v * s if isinstance(v, (int, float)) and not isinstance(v, bool) else v
+
+
+def scale_op(op, s):
+    """The same drawing step for a picture s times larger: every length in
+    pixels grows by s; ratios, colours and seeds stay."""
+    o = json.loads(json.dumps(op))
+    # "hd_<key>" replaces <key> for the larger picture (still in original-size
+    # coordinates), where its artist laid a sign out differently
+    for k in [k for k in o if k.startswith('hd_')]:
+        o[k[3:]] = o.pop(k)
+    for k in ('color', 'bg'):
+        v = o.get(k)
+        if isinstance(v, str) and v.startswith('pixel:'):
+            px, py = (float(q) for q in v[6:].split(','))
+            o[k] = f'pixel:{min(int(px * s + s / 2), 10**6)},{int(py * s + s / 2)}'
+    if s == 1:
+        return o
+    for k in ('box', 'quad', 'center', 'size', 'bold', 'stencil', 'blur', 'spacing', 'stroke', 'radius', 'width'):
+        if k in o:
+            o[k] = _sc(o[k], s)
+    if 'pad' in o:
+        o['pad'] = _sc(o['pad'], s)
+    if o['op'] == 'text' and 'size' in o:
+        o['size'] = int(round(o['size']))
+    if not o.get('hand'):
+        for k in ('tracking', 'line_gap'):
+            if k in o:
+                o[k] = _sc(o[k], s)
+        if 'jitter' in o:
+            j = o['jitter']
+            o['jitter'] = [j[0] * s, j[1] * s] + j[2:]
+    if isinstance(o.get('outline'), dict):
+        o['outline']['width'] *= s
+    if isinstance(o.get('glow'), dict):
+        o['glow']['radius'] = o['glow'].get('radius', 3) * s
+    if isinstance(o.get('shadow'), dict):
+        sh = o['shadow']
+        sh['dx'] = int(round(sh.get('dx', 1) * s))
+        sh['dy'] = int(round(sh.get('dy', 1) * s))
+        sh['blur'] = sh.get('blur', 0) * s
+    if isinstance(o.get('cracks'), dict):
+        o['cracks']['width'] = o['cracks'].get('width', 0.9) * s
+    if isinstance(o.get('arc'), dict):
+        for k in ('cx', 'cy', 'r'):
+            o['arc'][k] *= s
+    if o['op'] == 'frame':
+        o.setdefault('width', 2 * s)
+        o.setdefault('radius', 3 * s)
+    return o
+
+
+def apply_ops_hd(lo, hi, ops, fonts):
+    """Run the steps on the original-size picture lo (as always, with all its
+    checks) and carry them to the larger picture hi: lettering is drawn again
+    at the larger size, and what a removal step changed in lo is scaled up and
+    laid into hi, so the old lettering goes from both."""
+    s = hi.width / lo.width
+    store = {}
+    rng = np.random.default_rng(7)
+    imgstyle.TEXT_DRAWN.clear()
+    drawn_hi = []
+    try:
+        for op in ops:
+            if op['op'] in DRAW_OPS:
+                imgstyle.LAST_HAND.clear()
+                _apply_one(lo, op, fonts, store, rng)
+                n = len(imgstyle.TEXT_DRAWN)
+                hop = scale_op(op, s)
+                if op.get('hand') and imgstyle.LAST_HAND and 'hd_hand' not in op:
+                    # the same pen as the checked small drawing (thinned for small
+                    # lettering), so the larger one reads and looks the same
+                    pen = dict(imgstyle.LAST_HAND)
+                    if '_distress' in pen:
+                        hop['distress'] = pen.pop('_distress')
+                    hop['hand'] = dict(hop['hand'], **pen)
+                if op.get('hand') and s > 1 and 'hd_hand' not in op:
+                    # at the larger size a dense character shows its fused strokes
+                    # that the small one hid in its pixels: let the pen thin
+                    # further where the gaps between strokes are narrow
+                    hh = hop['hand']
+                    hh['min_frac'] = min(hh.get('min_frac', 0.7), 0.5)
+                    hh['gap_fill'] = min(hh.get('gap_fill', 0.95), 0.9)
+                _apply_one(hi, hop, fonts, store, rng)
+                drawn_hi += imgstyle.TEXT_DRAWN[n:]
+                del imgstyle.TEXT_DRAWN[n:]
+            else:
+                before = np.asarray(lo).astype(np.int16)
+                _apply_one(lo, op, fonts, store, rng)
+                after = np.asarray(lo)
+                d = (np.abs(after.astype(np.int16) - before).max(2) > 0)
+                if d.any():
+                    # one original pixel more all round: the larger picture's
+                    # lettering has softer, wider edges than the small one's mask
+                    d = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * op.get('hd_grow', 1) + 1))) > 0
+                    w = Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)
+                    w = w.filter(ImageFilter.GaussianBlur(max(0.5, s / 2)))
+                    w = np.clip(np.asarray(w).astype(np.float32) / 255 * 2, 0, 1)[..., None]
+                    up = np.asarray(Image.fromarray(after, 'RGBA').resize(hi.size, Image.LANCZOS)).astype(np.float32)
+                    h = np.asarray(hi).astype(np.float32)
+                    hi.paste(Image.fromarray(np.clip(h * (1 - w) + up * w, 0, 255).astype(np.uint8), 'RGBA'))
+            if op.get('covers_text'):
+                now = np.asarray(lo).astype(np.int16)
+                imgstyle.TEXT_DRAWN[:] = [(t_, m, now[m]) for t_, m, _ in imgstyle.TEXT_DRAWN]
+                now = np.asarray(hi).astype(np.int16)
+                drawn_hi[:] = [(t_, m, now[m]) for t_, m, _ in drawn_hi]
+        ink = np.zeros((lo.height, lo.width), bool)
+        for _, m, _ in imgstyle.TEXT_DRAWN:
+            ink |= m
+        hink = np.zeros((hi.height, hi.width), np.uint8)
+        for _, m, _ in drawn_hi:
+            hink[m] = 255
+        ink |= np.asarray(Image.fromarray(hink).resize(lo.size, Image.BOX)) > 0
+        return ink
+    finally:
+        for img, drawn in ((lo, imgstyle.TEXT_DRAWN), (hi, drawn_hi)):
+            fin = np.asarray(img).astype(np.int16)
+            for text, m, px in drawn:
+                changed = (np.abs(fin[m] - px).max(1) > 40).mean()
+                if changed > 0.03:
+                    imgstyle.GLYPH_LOSS.append((text, round(float(changed), 3), 'painted over by a later step'))
+
+
 def _apply_ops(img, ops, fonts, store, rng):
     for op in ops:
         if op.get('covers_text'):
@@ -377,7 +507,20 @@ def find_package(dirs, name):
     raise FileNotFoundError(name)
 
 
-def patch(orig_dirs, dist):
+HD_REPORT = []
+HD_FAIL = []
+
+
+def hd_package(hd_dir, name):
+    if not hd_dir:
+        return None
+    for p in Path(hd_dir).glob('*.utx'):
+        if p.name.lower() == f'{name}.utx'.lower():
+            return p
+    return None
+
+
+def patch(orig_dirs, dist, hd_dir=None):
     spec = json.loads(SPEC.read_text(encoding='utf-8'))
     fonts = {k: str((ROOT / v) if not Path(v).is_absolute() else v) for k, v in spec['fonts'].items()}
     by_pkg = {}
@@ -387,15 +530,25 @@ def patch(orig_dirs, dist):
     out_dir.mkdir(parents=True, exist_ok=True)
     count = 0
     losses = []
+    only = [q for q in os.environ.get('IMGPATCH_ONLY', '').split(',') if q]
     for pname, groups in sorted(by_pkg.items()):
+        if only and pname not in only:
+            continue
         src = find_package(orig_dirs, pname)
-        pkg = Package(str(src))
+        lo_pkg = Package(str(src))
+        lo_index = {lo_pkg.full_name(i + 1): i for i in textures.textures(lo_pkg)}
+        hd = hd_package(hd_dir, pname)
+        # the high-resolution package, when there is one, is the base that is written
+        pkg = Package(str(hd)) if hd else lo_pkg
         data = bytearray(pkg.data)
         index = {pkg.full_name(i + 1): i for i in textures.textures(pkg)}
         expected = {}
         for g in groups:
             tiles = g['tiles']
             infos = [[textures.texture_info(pkg, index[n]) for n in row] for row in tiles]
+            lo_infos = [[textures.texture_info(lo_pkg, lo_index[n]) for n in row] for row in tiles]
+            ltw = [lo_infos[0][c]['mips'][0]['w'] for c in range(len(tiles[0]))]
+            lth = [lo_infos[r][0]['mips'][0]['h'] for r in range(len(tiles))]
             tw = [infos[0][c]['mips'][0]['w'] for c in range(len(tiles[0]))]
             th = [infos[r][0]['mips'][0]['h'] for r in range(len(tiles))]
             canvas = Image.new('RGBA', (sum(tw), sum(th)))
@@ -407,9 +560,47 @@ def patch(orig_dirs, dist):
                     canvas.paste(Image.fromarray(a, 'RGBA'), (x, y))
                     x += tw[c]
                 y += th[r]
-            imgstyle.REF_LOADER = lambda n: Image.fromarray(textures.decode(pkg, index[n]), 'RGBA')
+            imgstyle.REF_LOADER = lambda n: Image.fromarray(textures.decode(lo_pkg, lo_index[n]), 'RGBA')
             imgstyle.GLYPH_LOSS.clear()
-            apply_ops(canvas, g['ops'], fonts)
+            if pkg is lo_pkg:
+                apply_ops(canvas, g['ops'], fonts)
+            else:
+                s = canvas.width / sum(ltw)
+                if any(abs(tw[c] / ltw[c] - s) > 1e-6 for c in range(len(tw))) or any(abs(th[r] / lth[r] - s) > 1e-6 for r in range(len(th))):
+                    raise SystemExit(f'{pname}/{tiles[0][0]}: high-resolution tiles are not one uniform scale of the originals')
+                lo = Image.new('RGBA', (sum(ltw), sum(lth)))
+                y = 0
+                for r, row in enumerate(tiles):
+                    x = 0
+                    for c, n in enumerate(row):
+                        lo.paste(Image.fromarray(textures.decode(lo_pkg, lo_index[n]), 'RGBA'), (x, y))
+                        x += ltw[c]
+                    y += lth[r]
+                lo0 = np.asarray(lo).astype(np.int16)
+                hi0 = np.asarray(canvas.resize(lo.size, Image.BOX)).astype(np.int16)
+                ink = apply_ops_hd(lo, canvas, g['ops'], fonts)
+                # the new lettering itself is drawn at each size on its own and may differ
+                # by a pixel; only what lies away from it counts
+                near_ink = np.asarray(Image.fromarray((ink * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 0
+                # left-over check: where the original-size redraw changed the picture,
+                # the larger one must have changed too. A spot the redraw cleared but
+                # the larger picture still shows as it was is old lettering that its
+                # artist placed differently
+                small = np.asarray(canvas.resize(lo.size, Image.BOX)).astype(np.int16)
+                ref = np.asarray(lo).astype(np.int16)
+                vis = (ref[..., 3] >= 128) | (small[..., 3] >= 128)
+                diff = np.abs(small[..., :3] - ref[..., :3]).max(2) * vis
+                changed_lo = np.abs(ref[..., :3] - lo0[..., :3]).max(2) > 40
+                same_hi = np.abs(small[..., :3] - hi0[..., :3]).max(2) < 24
+                left = changed_lo & same_hi & (diff > 50) & ~near_ink
+                big = np.asarray(Image.fromarray((left * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3))) > 0
+                big = big | (left & (np.asarray(Image.fromarray((left * 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))) > 110))
+                HD_REPORT.append((f'{pname}/{tiles[0][0]}', s, float(diff[vis].mean()) if vis.any() else 0.0, int(big.sum())))
+                if big.sum() > 3:
+                    mark = small.copy(); mark[..., 3] = 255
+                    mark[big] = [255, 0, 255, 255]
+                    Image.fromarray(np.concatenate([ref.astype(np.uint8), small.astype(np.uint8), mark.astype(np.uint8)], 1), 'RGBA').save(Path(dist).parent / f'hdcheck_{pname}_{tiles[0][0]}.png')
+                    HD_FAIL.append(f'{pname}/{tiles[0][0]}: high-resolution result differs from the checked redraw in {int(big.sum())} pixels: old lettering left in the high-resolution picture')
             for text, share, why in imgstyle.GLYPH_LOSS:
                 losses.append(f'{pname}/{g["tiles"][0][0]}: "{text}" lost {share:.1%} of its strokes ({why})')
             y = 0
@@ -481,6 +672,10 @@ def patch(orig_dirs, dist):
         if len(data) != len(pkg.data):
             raise SystemExit(f'{pname}.utx changed size')
         print(f'{pname}.utx: {sum(len(sum(g["tiles"], [])) for g in groups)} textures redrawn')
+    if HD_REPORT:
+        (Path(dist).parent / 'hd-report.json').write_text(json.dumps(HD_REPORT, indent=0) + '\n', encoding='utf-8')
+    if HD_FAIL:
+        raise SystemExit('high-resolution redraw:\n  ' + '\n  '.join(HD_FAIL))
     if losses:
         # a character with strokes missing is a broken translation: stop the build
         raise SystemExit('lettering with missing strokes:\n  ' + '\n  '.join(losses))
@@ -515,4 +710,10 @@ if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == '--preview':
         preview(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)
     else:
-        patch(sys.argv[1:-1], sys.argv[-1])
+        args = sys.argv[1:]
+        hd = None
+        if '--hd' in args:
+            k = args.index('--hd')
+            hd = args[k + 1]
+            del args[k:k + 2]
+        patch(args[:-1], args[-1], hd)

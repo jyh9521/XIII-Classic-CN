@@ -854,6 +854,11 @@ def _pixel_mask(op, style, lines, ch_h, aw, ah, al, va, bw, bh, px, py):
     return None
 
 
+# the pen settings the last hand-lettered text was drawn with, after the
+# adjustments for small lettering; a larger copy of the same picture reuses them
+LAST_HAND = {}
+
+
 def _hand_mask(op, box, rng, lines):
     """Text drawn stroke by stroke (handletter.py), fitted into the box."""
     global _LAST_CH_H
@@ -903,6 +908,8 @@ def _hand_mask(op, box, rng, lines):
             style['weight'] = min(style.get('weight', 0.1), px_w / (ch_h * c))
             style['min_frac'] = max(style.get('min_frac', 0.7), 0.85)
             style['wobble'] = style.get('wobble', 0) * (1 - 0.6 * f)
+        LAST_HAND.clear()
+        LAST_HAND.update({k: style[k] for k in ('weight', 'min_frac', 'wobble', 'contrast') if k in style})
         style['_w'] = handletter.fit_weights(''.join(ls), max(6, int(round(ch_h))), style)
         imgs = [handletter.render_line(l, max(6, int(round(ch_h))), style, rng, SS)[0] if l.strip() else None for l in ls]
         lh = int(ch_h * SS)
@@ -960,6 +967,7 @@ def _hand_mask(op, box, rng, lines):
         m = _stencil(m, op['stencil'] * SS, op.get('stencil_every', 0.5), rng)
     if op.get('distress'):
         small = min(1.0, max(0.0, (18 - ch_h) / 8))
+        LAST_HAND['_distress'] = op['distress'] * (1 - 0.7 * small)
         m = _distress(m, op['distress'] * (1 - 0.7 * small), op.get('distress_scale', 2.0), rng)
     dens = np.ones_like(m)
     if op.get('ink_var'):

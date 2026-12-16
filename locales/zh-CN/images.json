@@ -6623,7 +6623,18 @@
       "pen": "square",
       "weight": 0.19
      },
-     "tracking": 0.15
+     "tracking": 0.15,
+     "hd_hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.17
+     },
+     "hd_box": [
+      15,
+      11,
+      65,
+      31
+     ]
     },
     {
      "op": "ctext",
@@ -6733,7 +6744,13 @@
       59,
       28
      ],
-     "color": "pixel:6,5"
+     "color": "pixel:6,5",
+     "hd_box": [
+      1.75,
+      1.75,
+      62.25,
+      30.25
+     ]
     },
     {
      "op": "ctext",
@@ -7964,7 +7981,13 @@
       62,
       30
      ],
-     "color": "pixel:2,2"
+     "color": "pixel:2,2",
+     "hd_box": [
+      1.75,
+      1.75,
+      62.25,
+      30.25
+     ]
     },
     {
      "op": "ctext",
@@ -11857,7 +11880,8 @@
      "size": 20,
      "bold": true,
      "fit": false,
-     "pad": 0
+     "pad": 0,
+     "hd_size": 19.3
     },
     {
      "op": "capture",
@@ -39543,7 +39567,7 @@
       1,
       95,
       83,
-      117
+      124
      ],
      "by": "dark",
      "tol": 20,
