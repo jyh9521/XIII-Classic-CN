@@ -47555,17 +47555,17 @@
     {
      "op": "ctext",
      "box": [
-      3,
-      36,
+      4,
+      28,
       124,
-      89
+      98
      ],
      "text": "轰轰",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.09,
       "slant": 0.12,
       "jitter": [
        0,
@@ -47574,12 +47574,12 @@
       ],
       "bounce": 0.03,
       "ramp": [
-       1.1,
-       0.85
+       1.08,
+       0.9
       ]
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.6,
       "color": "#080408"
      },
      "tracking": 0.0,
