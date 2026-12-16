@@ -257,7 +257,13 @@ def render_line(text, height, style, rng, ss=4):
         x0 = bb[0] if bb else 0
         x1 = bb[2] if bb else W
         off = (W - H) / 2
-        img = img.crop((x0, int(off), x1, int(off + H)))
+        # keep the em box, but never cut ink that reaches past it (heavy pens,
+        # wobble): the strokes outside stay and the em box still sets the place
+        e0, e1 = int(off), int(off + H)
+        t0 = min(e0, bb[1]) if bb else e0
+        t1 = max(e1, bb[3]) if bb else e1
+        img = img.crop((x0, t0, x1, t1))
+        eo, eh = e0 - t0, e1 - e0
         if cond != 1.0 and not style.get('skeleton'):
             img = img.resize((max(1, int(img.width * cond)), img.height), Image.LANCZOS)
         ramp = style.get('ramp')
@@ -265,6 +271,7 @@ def render_line(text, height, style, rng, ss=4):
             # comic lettering that grows or shrinks along the word
             k = ramp[0] + (ramp[1] - ramp[0]) * i / (len(text) - 1)
             img = img.resize((max(1, int(img.width * k)), max(1, int(img.height * k))), Image.LANCZOS)
+            eo, eh = eo * k, eh * k
         rot = 0
         dy = 0
         if jit:
@@ -273,14 +280,16 @@ def render_line(text, height, style, rng, ss=4):
         if bounce:
             dy += (bounce if i % 2 else -bounce) * H
         if rot:
+            h0 = img.height
             img = img.rotate(rot, resample=Image.BICUBIC, expand=True)
-        glyphs.append((img, dy))
+            eo += (img.height - h0) / 2
+        glyphs.append((img, dy + (img.height - eh) / 2 - eo))
     gap = track * H
     space = 0.4 * H
     total = sum((g[0].width if g else space) for g in glyphs) + gap * (len(glyphs) - 1)
-    pad = int(H * 0.5)
-    canvas = Image.new('L', (int(total + 2 * pad + abs(slant) * H), int(H + 2 * pad)), 0)
-    x = pad
+    pad = int(H * 1.0)
+    canvas = Image.new('L', (int(total + 2 * pad + abs(slant) * (H + 2 * pad)), int(H + 2 * pad)), 0)
+    x = pad + abs(slant) * (H + 2 * pad) / 2
     for g in glyphs:
         if g is None:
             x += space + gap
@@ -291,7 +300,7 @@ def render_line(text, height, style, rng, ss=4):
         x += img.width + gap
     if slant:
         k = slant
-        canvas = canvas.transform(canvas.size, Image.AFFINE, (1, k, -k * canvas.height / 2 - (abs(k) * H / 2 if k < 0 else 0), 0, 1, 0), Image.BICUBIC)
+        canvas = canvas.transform(canvas.size, Image.AFFINE, (1, k, -k * canvas.height / 2, 0, 1, 0), Image.BICUBIC)
     bb = canvas.getbbox()
     return canvas.crop(bb) if bb else canvas, ss
 
