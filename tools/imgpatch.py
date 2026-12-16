@@ -452,6 +452,33 @@ def _foreign(h, hole, avoid, win, s, tol, rows=False, scratch=True):
 HD_KEPT = []
 
 
+LAMA_PY = Path(os.environ.get('LAMA_PYTHON', ROOT.parent / 'lamaenv' / 'Scripts' / 'python.exe'))
+
+
+def _lama_ok():
+    return LAMA_PY.exists() and (ROOT / 'work' / 'models' / 'lama_fp32.onnx').exists()
+
+
+def _lama_window(hole, size, op, s):
+    """A square around the hole with room for the network to see the surface."""
+    ys, xs = np.nonzero(hole)
+    cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
+    side = max(np.ptp(xs), np.ptp(ys)) * op.get('hd_lama_ctx', 1.8) + 32 * s
+    side = int(min(side, size[0], size[1]))
+    x0 = int(min(max(0, cx - side / 2), size[0] - side))
+    y0 = int(min(max(0, cy - side / 2), size[1] - side))
+    return x0, y0, x0 + side, y0 + side
+
+
+def _lama(img, mask):
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        np.savez(Path(td) / 'in.npz', img=img, mask=mask)
+        subprocess.run([str(LAMA_PY), str(ROOT / 'tools' / 'lama_fill.py'), str(Path(td) / 'in.npz'), str(Path(td) / 'out.npy')], check=True)
+        return np.load(Path(td) / 'out.npy')
+
+
 def apply_ops_hd(lo, hi, ops, fonts):
     """Run the steps on the original-size picture lo (as always, with all its
     checks) and carry them to the larger picture hi: lettering is drawn again
@@ -602,7 +629,20 @@ def apply_ops_hd(lo, hi, ops, fonts):
                                 sx0, sy0, sx1, sy1 = [int(round(v * s)) for v in op['hd_src']]
                                 win = (max(win[0], sx0), max(win[1], sy0), min(win[2], sx1), min(win[3], sy1))
                             avoid |= _foreign(h, hole, avoid, win, s, op.get('hd_tol', 24), bool(op.get('hd_rows')), op.get('hd_scratch', True))
-                            if op.get('hd_method') == 'smooth':
+                            if op.get('hd_method') == 'lama' and _lama_ok():
+                                # a painted surface with folds or hair under the
+                                # letters: a trained inpainting network draws what
+                                # lay under them from the whole picture around
+                                X0, Y0, X1, Y1 = _lama_window(hole, hi.size, op, s)
+                                sub = h[Y0:Y1, X0:X1, :3]
+                                hb_ = hole[Y0:Y1, X0:X1]
+                                if op.get('hd_lama_grow'):
+                                    hb_ = np.asarray(Image.fromarray((hb_ * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(op['hd_lama_grow']) + 1))) > 0
+                                    hb_ &= h[Y0:Y1, X0:X1, 3] >= 128
+                                    hole[Y0:Y1, X0:X1] |= hb_
+                                sub[hb_] = _lama(sub, hb_)[hb_]
+                                ok = True
+                            elif op.get('hd_method') == 'smooth':
                                 # a shaded surface with no grain to copy (a curved
                                 # ribbon): spread its own larger-size shading over
                                 # the letters only, its edges stay as they are

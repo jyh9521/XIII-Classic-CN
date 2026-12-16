@@ -58,3 +58,17 @@
 | 贴花 | `XIII_SSH1/SHdecalcoM` | 纯装饰，看不出完整文字 |
 | FBI 文件夹 | `Doc.dossierFBI1` | 缩写在中文里通用 |
 | 视频 | `.bik` 过场里的章节标题、地点、文件、拟声词 | 不改视频，改用插件叠加中文字幕，见 `locales/zh-CN/subtitles.json` |
+
+## 补底：图像修复模型
+
+旧字压在有褶皱、头发等画面细节的地方时（如海滩救护旗、牙膏海报），步骤写 `"hd_method": "lama"`，高清图的补底交给 LaMa 图像修复模型（Apache-2.0）按周围画面补画；`hd_lama_grow` 把擦字范围再放宽几个像素，免得留下字边。
+
+需要另备一个装了 onnxruntime 的 Python（3.12 可用）和模型文件：
+
+```
+py -3.12 -m venv ../lamaenv
+../lamaenv/Scripts/python -m pip install onnxruntime numpy pillow
+curl -L -o work/models/lama_fp32.onnx https://huggingface.co/Carve/LaMa-ONNX/resolve/main/lama_fp32.onnx
+```
+
+别的位置的 Python 用环境变量 `LAMA_PYTHON` 指定。两样缺一，这些步骤退回平滑补底。

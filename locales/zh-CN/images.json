@@ -38621,8 +38621,9 @@
      "grain": 0.12,
      "hd_trust": true,
      "hd_tol": 40,
-     "hd_redink": 32,
-     "hd_method": "smooth"
+     "hd_redink": 10,
+     "hd_method": "lama",
+     "hd_lama_grow": 10
     },
     {
      "op": "inpaint",
@@ -38790,8 +38791,9 @@
      ],
      "hd_trust": true,
      "hd_tol": 40,
-     "hd_redink": 32,
-     "hd_method": "smooth"
+     "hd_redink": 10,
+     "hd_method": "lama",
+     "hd_lama_grow": 10
     },
     {
      "op": "ctext",
@@ -40111,29 +40113,12 @@
      "halo_tol": 25,
      "hd_whiteink": [
       135,
-      58
+      62
      ],
-     "hd_method": "smooth",
+     "hd_method": "lama",
      "hd_trust": true,
      "hd_wgrow": 1.5,
-     "hd_whiteink_zones": [
-      [
-       34,
-       67,
-       84,
-       84,
-       195,
-       38
-      ],
-      [
-       22,
-       67,
-       34,
-       84,
-       150,
-       55
-      ]
-     ]
+     "hd_lama_grow": 5
     },
     {
      "op": "ctext",
@@ -40183,12 +40168,13 @@
      "method": "smooth",
      "grain": 0.15,
      "hd_whiteink": [
-      125,
+      135,
       62
      ],
-     "hd_method": "smooth",
+     "hd_method": "lama",
      "hd_trust": true,
-     "hd_wgrow": 1.5
+     "hd_wgrow": 1.5,
+     "hd_lama_grow": 5
     },
     {
      "op": "ctext",
@@ -40236,12 +40222,13 @@
      "method": "smooth",
      "grain": 0.15,
      "hd_whiteink": [
-      125,
-      62
+      115,
+      70
      ],
-     "hd_method": "smooth",
+     "hd_method": "lama",
      "hd_trust": true,
-     "hd_wgrow": 1.5
+     "hd_wgrow": 1.5,
+     "hd_lama_grow": 5
     },
     {
      "op": "ctext",
