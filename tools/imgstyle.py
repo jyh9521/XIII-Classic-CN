@@ -43,6 +43,7 @@ import numpy as np
 from PIL import ImageDraw, Image, ImageDraw, ImageFilter, ImageFont
 
 SS = 4  # supersampling factor for the glyph masks
+DEBUG_HOLES = None  # set to a list to collect the erase masks
 
 
 def _col(c):
@@ -70,12 +71,16 @@ def _bg_colour(a, box, spec):
     return edge[k == vals[counts.argmax()]].mean(0).astype(np.float32)
 
 
-def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
+def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None, ink=None):
     a = np.asarray(img).astype(np.float32)
     x0, y0, x1, y1 = box
     ref = _bg_colour(a, box, bg)
     reg = a[y0:y1, x0:x1, :3]
-    if by == 'sat':
+    if by == 'near':
+        # the lettering's own colour: pixels close to it (ink as #hex or [r,g,b])
+        c = np.array(_col(ink)[:3] if not isinstance(ink, np.ndarray) else ink, np.float32)
+        m = np.sqrt(((reg - c) ** 2).sum(2)) < tol
+    elif by == 'sat':
         m = (reg.max(2) - reg.min(2)) > tol
     elif by == 'dark':
         m = reg.mean(2) < ref.mean() - tol
@@ -99,7 +104,7 @@ def ink_mask(img, box, bg=None, tol=40, dilate=0, by=None):
 
 
 def capture(img, op, store):
-    m, ref = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), 0, op.get('by'))
+    m, ref = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), 0, op.get('by'), op.get('ink'))
     x0, y0, x1, y1 = op['box']
     if op.get('alpha'):
         m = np.asarray(img)[y0:y1, x0:x1, 3] > 128
@@ -119,6 +124,103 @@ def capture(img, op, store):
     resid = px - A @ coef
     store[op['name']] = {'top': coef[0], 'bottom': coef[0] + coef[1], 'std': resid.std(0),
                          'pixels': px, 'bg': ref}
+
+
+# mask_ref names another texture of the same package; the caller sets how to load it
+REF_LOADER = None
+
+
+def _grow(m, n=1):
+    for _ in range(n):
+        m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 127
+    return m
+
+
+def _halo(a, m, box, tol, steps):
+    """Take in the soft edges of the lettering: anti-aliased rims, outlines and
+    drop shadows, pixel rings next to the mask that still differ from the plate."""
+    x0, y0, x1, y1 = box
+    reg = a[y0:y1, x0:x1, :3]
+    for _ in range(steps):
+        ring = _grow(m) & ~m
+        far = _grow(m, 4) & ~_grow(m, 2)
+        if not far.any() or not ring.any():
+            break
+        plate = np.median(reg[far], 0)
+        spread = np.percentile(np.sqrt(((reg[far] - plate) ** 2).sum(1)), 80)
+        d = np.sqrt(((reg - plate) ** 2).sum(2))
+        add = ring & (d > max(tol, spread * 1.1))
+        if not add.any():
+            break
+        m = m | add
+    return m
+
+
+def _patchfill(a, hole, avoid, win, rng, half=3, near=0.004):
+    """Exemplar inpainting: fill the hole patch by patch, onion-peel order,
+    copying the best matching clean patch of the same picture (texture, grain
+    and lines continue instead of being smeared). a: HxWx4 float, hole/avoid:
+    HxW bool over the whole image, win: search window box."""
+    X0, Y0, X1, Y1 = win
+    A = a[Y0:Y1, X0:X1].copy()
+    H, W = A.shape[:2]
+    hole_full = hole
+    hole = hole[Y0:Y1, X0:X1].copy()
+    # see-through pixels of a decal are not paint: never copy them
+    bad = hole | avoid[Y0:Y1, X0:X1] | (A[..., 3] < 128)
+    p = 2 * half + 1
+    if H < p + 1 or W < p + 1:
+        return False
+    # candidate source patches: whole patch inside, nothing to fill or avoid in it
+    from numpy.lib.stride_tricks import sliding_window_view as swv
+    badw = swv(bad, (p, p)).any((2, 3))
+    cy, cx = np.nonzero(~badw)
+    if len(cy) < 40:
+        if half > 1:
+            return _patchfill(a, hole_full, avoid, win, rng, half - 1, near)
+        return False
+    cand = swv(A, (p, p), axis=(0, 1))[cy, cx]          # N, 4, p, p
+    C = cand[:, :3].transpose(0, 2, 3, 1).reshape(len(cy), -1).astype(np.float32)
+    C2 = C * C
+    cyc, cxc = cy + half, cx + half
+    Ap = np.pad(A, ((half, half), (half, half), (0, 0)), mode='edge')
+    known = np.pad(~hole, half, constant_values=False)
+    # pixels to avoid (other print) may border the hole: never match against them,
+    # so their strokes are not carried into it
+    cue = np.pad(~hole & ~avoid[Y0:Y1, X0:X1], half, constant_values=False)
+    holep = np.pad(hole, half, constant_values=False)
+    left = int(hole.sum())
+    guard = left * 2 + 10
+    while left > 0 and guard:
+        guard -= 1
+        hy, hx = np.nonzero(holep)
+        # pixels on the front: count of known pixels in their patch
+        kf = swv(known, (p, p)).sum((2, 3))
+        sc = kf[hy - half, hx - half]
+        best = sc.max()
+        if best == 0:
+            break
+        pick = np.nonzero(sc >= best * 0.85)[0]
+        k = pick[rng.integers(0, len(pick))]
+        y, x = hy[k], hx[k]
+        tp = Ap[y - half:y + half + 1, x - half:x + half + 1, :3].reshape(-1).astype(np.float32)
+        km = np.repeat(cue[y - half:y + half + 1, x - half:x + half + 1].reshape(-1), 3).astype(np.float32)
+        d = C2 @ km - 2 * (C @ (km * tp))
+        oy, ox = y - half, x - half
+        d = d / max(1.0, km.sum()) + near * ((cyc - oy) ** 2 + (cxc - ox) ** 2)
+        j = int(np.argmin(d))
+        src = cand[j].transpose(1, 2, 0)                  # p, p, 4
+        sl = (slice(y - half, y + half + 1), slice(x - half, x + half + 1))
+        fill = holep[sl].copy()
+        Ap[sl][fill] = src[fill]
+        known[sl][fill] = True
+        cue[sl][fill] = True
+        holep[sl][fill] = False
+        left -= int(fill.sum())
+    A = Ap[half:-half, half:-half]
+    # colour only: the decal's outline (alpha) stays as it was
+    a[Y0:Y1, X0:X1, :3] = np.where(hole[..., None], A[..., :3], a[Y0:Y1, X0:X1, :3])
+    return True
 
 
 def _pullpush(reg, keep):
@@ -173,12 +275,18 @@ def inpaint(img, op, store, rng):
         for b in op['mask_box']:
             m[b[1] - y0:b[3] - y0, b[0] - x0:b[2] - x0] = True
     else:
-        m, _ = ink_mask(img, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'))
+        ink = op.get('ink')
+        if isinstance(ink, str) and ink in store:
+            ink = np.median(store[ink]['pixels'], 0)
+        # mask_ref: find the lettering on another copy of the same picture (a grey
+        # variant whose ink no longer stands out by colour), then erase it here
+        mimg = REF_LOADER(op['mask_ref']).convert(img.mode) if op.get('mask_ref') else img
+        m, _ = ink_mask(mimg, op['box'], op.get('bg'), op.get('tol', 40), op.get('dilate', 1), op.get('by'), ink)
     if op.get('ring'):
         # only inside an annulus (lettering along a circle)
         rg = op['ring']
         yy, xx = np.mgrid[y0:y1, x0:x1]
-        rr = np.sqrt((xx - rg['cx']) ** 2 + (yy - rg['cy']) ** 2)
+        rr = np.sqrt(((xx - rg['cx']) / rg.get('sx', 1.0)) ** 2 + (yy - rg['cy']) ** 2)
         m &= (rr >= rg['r0']) & (rr <= rg['r1'])
     if op.get('poly'):
         # only inside a polygon (lettering on a slanted band)
@@ -188,7 +296,163 @@ def inpaint(img, op, store, rng):
     for b in op.get('keep', []):
         # parts of the picture that overlap the lettering and must stay
         m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
+    outside = None
+    if op.get('outside'):
+        # only outside these shapes (another op rebuilds what is inside them)
+        om = Image.new('L', img.size, 0)
+        for q in op['outside']:
+            ImageDraw.Draw(om).polygon([tuple(v) for v in q], fill=255)
+        outside = np.asarray(om) > 127
+        m &= ~outside[y0:y1, x0:x1]
     a = np.asarray(img).astype(np.float32).copy()
+    if op.get('method') == 'period':
+        # Repeating background (a security print, tiles): fill each hole pixel with the
+        # pixel one pattern period away, trying the given shifts in order and never
+        # copying from a hole or from other print (too dark / too light).
+        H, Wd = a.shape[:2]
+        hole = np.zeros((H, Wd), bool)
+        hole[y0:y1, x0:x1] = m
+        L = a[..., :3].mean(2)
+        bad = hole | (L < op.get('src_dark', 115)) | (L > op.get('src_light', 214))
+        for b in op.get('avoid', []):
+            bad[b[1]:b[3], b[0]:b[2]] = True
+        # Strip by strip, pick the shift (with a little jitter, the print is hand-made
+        # and not exactly regular) whose copy best continues what borders the strip.
+        sw, jit, rpad = op.get('strip', 12), op.get('jitter', 2), 3
+        cands = [(dx + jx, dy + jy) for dx, dy in op['shifts']
+                 for jx in range(-jit, jit + 1) for jy in range(-jit, jit + 1)]
+        for sx0 in (range(x0, x1, sw) if sw else ()):
+            sx1 = min(x1, sx0 + sw)
+            hy, hx = np.nonzero(hole[y0:y1, sx0:sx1])
+            if not len(hy):
+                continue
+            hy += y0
+            hx += sx0
+            ry0, ry1 = max(0, y0 - rpad), min(H, y1 + rpad)
+            rx0, rx1 = max(0, sx0 - rpad), min(Wd, sx1 + rpad)
+            ry, rx = np.nonzero(~bad[ry0:ry1, rx0:rx1])
+            ry += ry0
+            rx += rx0
+            best = None
+            for dx, dy in cands:
+                qx, qy = hx + dx, hy + dy
+                if qx.min() < 0 or qy.min() < 0 or qx.max() >= Wd or qy.max() >= H:
+                    continue
+                if bad[qy, qx].any():
+                    continue
+                px, py = rx + dx, ry + dy
+                inb = (px >= 0) & (py >= 0) & (px < Wd) & (py < H)
+                if inb.sum() < 8:
+                    continue
+                cost = np.abs(a[ry[inb], rx[inb], :3] - a[py[inb], px[inb], :3]).mean()
+                if best is None or cost < best[0]:
+                    best = (cost, dx, dy)
+            if best is not None:
+                _, dx, dy = best
+                a[hy, hx, :3] = a[hy + dy, hx + dx, :3]
+                hole[hy, hx] = False
+        ys, xs = np.nonzero(hole)
+        left = np.ones(len(ys), bool)
+        for dx, dy in op['shifts']:
+            sx, sy = xs + dx, ys + dy
+            ok = left & (sx >= 0) & (sx < Wd) & (sy >= 0) & (sy < H)
+            ok[ok] &= ~bad[sy[ok], sx[ok]]
+            a[ys[ok], xs[ok], :3] = a[sy[ok], sx[ok], :3]
+            left &= ~ok
+        if left.any():
+            print('period fill left', int(left.sum()), 'pixels to smooth:', op['box'])
+            rest = np.zeros((H, Wd), bool)
+            rest[ys[left], xs[left]] = True
+            rs = rest[y0:y1, x0:x1]
+            sub = a[y0:y1, x0:x1, :3]
+            sub[rs] = _pullpush(sub.copy(), ~rs)[rs]
+        img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), img.mode))
+        return
+    if op.get('method') == 'deink':
+        # Lift a coloured stamp off a toned picture: the ink lets one channel through
+        # (red ink keeps red), so that channel still shows what lies under it. Rebuild
+        # the other channels from how the unstamped part of the box maps that channel.
+        k = op.get('key', 0)
+        sub = a[y0:y1, x0:x1]
+        src = sub[~m]
+        keyv = np.clip(src[:, k], 0, 255).astype(int)
+        lut = np.zeros((256, 3), np.float32)
+        have = np.zeros(256, bool)
+        for v in np.unique(keyv):
+            sel = src[keyv == v, :3]
+            lut[v] = np.median(sel, 0)
+            have[v] = True
+        idx = np.nonzero(have)[0]
+        for c in range(3):
+            lut[:, c] = np.interp(np.arange(256), idx, lut[idx, c])
+        kv = np.clip(sub[..., k] * op.get('gain', 1.0) + op.get('lift', 0), 0, 255).astype(int)
+        new = lut[kv]
+        sub[..., :3] = np.where(m[..., None], new, sub[..., :3])
+        a[y0:y1, x0:x1] = sub
+        img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), img.mode))
+        return
+    if op.get('method', 'patch') == 'patch':
+        if op.get('halo', 2) and 'mask_box' not in op:
+            m = _halo(a, m, op['box'], op.get('halo_tol', 22), op.get('halo', 2))
+            if op.get('poly'):
+                m &= np.asarray(pm) > 127
+            if op.get('ring'):
+                m &= (rr >= rg['r0']) & (rr <= rg['r1'])
+            if outside is not None:
+                m &= ~outside[y0:y1, x0:x1]
+            for b in op.get('keep', []):
+                m[max(0, b[1] - y0):b[3] - y0, max(0, b[0] - x0):b[2] - x0] = False
+        H, Wd = a.shape[:2]
+        hole = np.zeros((H, Wd), bool)
+        hole[y0:y1, x0:x1] = m
+        R0 = op.get('search', 24)
+        for R in (R0, R0 * 2, R0 * 4):
+            win = (max(0, x0 - R), max(0, y0 - R), min(Wd, x1 + R), min(H, y1 + R))
+            avoid = np.zeros_like(hole)
+            if 'mask_box' not in op and op.get('by') != 'alpha':
+                wm, _ = ink_mask(img, list(win), op.get('bg'), op.get('tol', 40), 2, op.get('by'), ink)
+                avoid[win[1]:win[3], win[0]:win[2]] = wm
+            for b in op.get('avoid', []):
+                avoid[b[1]:b[3], b[0]:b[2]] = True
+            if op.get('odd', True):
+                # never copy from things that stand out of the plate: frames, screws,
+                # pictures, other print. The plate is what the hole's surroundings look like.
+                wx0, wy0, wx1, wy1 = win
+                W_ = a[wy0:wy1, wx0:wx1, :3]
+                ringm = _grow(hole[wy0:wy1, wx0:wx1], 3) & ~hole[wy0:wy1, wx0:wx1]
+                if ringm.sum() > 8:
+                    plate = np.median(W_[ringm], 0)
+                    dev = np.sqrt(((W_ - plate) ** 2).sum(2))
+                    cut = max(op.get('odd_min', 22), np.percentile(dev[ringm], 75) * 1.6)
+                    avoid[wy0:wy1, wx0:wx1] |= _grow(dev > cut, 1)
+            if op.get('poly') and op.get('poly_source', True):
+                # lettering on a shaped plate: take texture only from that plate
+                sp = Image.new('L', (Wd, H), 0)
+                ImageDraw.Draw(sp).polygon([tuple(q) for q in op['poly']], fill=255)
+                avoid |= np.asarray(sp) < 128
+            if outside is not None:
+                avoid |= outside
+            if op.get('source'):
+                inside = np.zeros_like(avoid)
+                for b in op['source']:
+                    inside[b[1]:b[3], b[0]:b[2]] = True
+                avoid |= ~inside
+            if op.get('keep_source'):
+                for b in op.get('keep', []):
+                    avoid[b[1]:b[3], b[0]:b[2]] = False
+            else:
+                for b in op.get('keep', []):
+                    avoid[b[1]:b[3], b[0]:b[2]] = True
+            if DEBUG_HOLES is not None:
+                DEBUG_HOLES.append(hole.copy())
+            ok = _patchfill(a, hole, avoid, win, rng, op.get('patch', 2), op.get('near', 0.004))
+            if ok:
+                img.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'))
+                return
+        print('patch fill failed, smooth fallback:', op['box'])
+        m = hole[y0:y1, x0:x1]
+    if DEBUG_HOLES is not None and op.get('method', 'patch') != 'patch':
+        _h = np.zeros(a.shape[:2], bool); _h[y0:y1, x0:x1] = m; DEBUG_HOLES.append(_h)
     # fill from a margin around the box too, so a box that is almost all
     # lettering still has clean plate to pull from
     pad = op.get('margin', 0)
@@ -209,11 +473,41 @@ def inpaint(img, op, store, rng):
             big_keep = ~big
     else:
         big_keep = ~big
+    if op.get('poly'):
+        sp = Image.new('L', (X1 - X0, Y1 - Y0), 0)
+        ImageDraw.Draw(sp).polygon([(q[0] - X0, q[1] - Y0) for q in op['poly']], fill=255)
+        big_keep &= np.asarray(sp) > 127
     full = _pullpush(a[Y0:Y1, X0:X1, :3], big_keep.astype(np.float32))
     reg = a[y0:y1, x0:x1, :3]
     keep = (~m).astype(np.float32)
     smooth = full[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0]
-    grain = op.get('grain', 1.0)
+    if op.get('plate') == 'rows':
+        # paint that shades from top to bottom: each row takes the colour of the
+        # untouched plate pixels in that row (inside the shape), rows without any
+        # take their neighbours'
+        kp = big_keep[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0] & ~m
+        reg0 = a[y0:y1, x0:x1, :3]
+        rows = [np.median(reg0[r][kp[r]], 0) if kp[r].sum() >= 2 else None for r in range(reg0.shape[0])]
+        idx = [r for r, v in enumerate(rows) if v is not None]
+        if idx:
+            vals = np.array([rows[r] for r in idx])
+            col = np.stack([np.interp(np.arange(len(rows)), idx, vals[:, c]) for c in range(3)], 1)
+            smooth = np.broadcast_to(col[:, None, :], smooth.shape).copy()
+    elif op.get('plate') == 'median':
+        # a flat plate: the typical colour of its untouched pixels, grain added below
+        kp = ~m
+        if kp.sum() > 8:
+            smooth = np.broadcast_to(np.median(a[y0:y1, x0:x1, :3][kp], 0), smooth.shape).copy()
+    elif op.get('plate'):
+        # a plate colour given outright, with a little paint grain
+        c = np.array(_col(op['plate'])[:3], np.float32)
+        smooth = c + (rng.random(smooth.shape[:2] + (1,)) - 0.5) * op.get('plate_grain', 14)
+    elif op.get('poly'):
+        # a small shaped plate: its own typical colour, grain added below
+        kp = big_keep[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0]
+        if kp.sum() > 8:
+            smooth = np.broadcast_to(np.median(a[y0:y1, x0:x1, :3][kp], 0), smooth.shape).copy()
+    grain = op.get('grain', 1.0 if op.get('method') else 0.3)
     if grain and keep.sum() > 16:
         # high-pass of the plate, copied from random kept pixels into the holes
         low = np.asarray(Image.fromarray(np.clip(reg, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32)
@@ -434,6 +728,8 @@ def _pixel_mask(op, style, lines, ch_h, aw, ah, al, va, bw, bh, px, py):
     heavy = style.get('weight', 0.1) >= 0.2
     slant = style.get('slant', 0.0)
     for size in (12, 10, 8):
+        if size > op.get('pixel_max', 12):
+            continue
         if size > ch_h + 0.8 + (min(op.get('_slack', 0), 1) * 2 if len(lines) == 1 else 0) or not PIXEL_FONTS[size].exists():
             continue
         font = ImageFont.truetype(str(PIXEL_FONTS[size]), size)
@@ -536,7 +832,7 @@ def _hand_mask(op, box, rng, lines):
                 c = style.get('contrast', 0.6)
                 style['contrast'] = c + (1 - c) * f
             c = style.get('contrast', 1.0) if style.get('pen') == 'hbar' else 1.0
-        if ch_h < 18:
+        if ch_h < 18 and not op.get('bold'):
             # strokes of about a pixel at 11 px, growing slowly with the size:
             # thicker strokes fill a small character in
             c = style.get('contrast', 1.0) if style.get('pen') == 'hbar' else 1.0
@@ -557,6 +853,9 @@ def _hand_mask(op, box, rng, lines):
                 continue
             xo = 0 if al == 'left' else (lw - im.width if al == 'right' else (lw - im.width) // 2)
             M.paste(im, (xo, k * (lh + gap) + (lh - im.height) // 2))
+        if op.get('scale_x'):
+            # expanded or condensed lettering, as the original's
+            M = M.resize((max(1, int(M.width * op['scale_x'])), M.height), Image.LANCZOS)
         if M.width > aw and op.get('squeeze', True):
             # too wide: narrow it, as a letterer would condense, before shrinking
             sx = max(op.get('min_scale_x', 0.7), aw / M.width)

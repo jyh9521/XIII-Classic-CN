@@ -323,6 +323,7 @@ def patch(orig_dirs, dist):
                     canvas.paste(Image.fromarray(a, 'RGBA'), (x, y))
                     x += tw[c]
                 y += th[r]
+            imgstyle.REF_LOADER = lambda n: Image.fromarray(textures.decode(pkg, index[n]), 'RGBA')
             apply_ops(canvas, g['ops'], fonts)
             y = 0
             for r, row in enumerate(tiles):
