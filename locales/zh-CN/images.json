@@ -47150,32 +47150,60 @@
     {
      "op": "ctext",
      "box": [
-      5,
-      5,
-      123,
-      123
+      6,
+      8,
+      70,
+      72
      ],
-     "text": "啪\n啪",
+     "text": "啪",
      "fill": "#eed673",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
-      "slant": 0.12,
+      "weight": 0.12,
+      "slant": 0.2,
       "jitter": [
        0,
-       0.05,
-       6
+       0,
+       0
       ],
-      "bounce": 0.03
+      "bounce": 0
      },
      "outline": {
       "width": 2.3,
       "color": "#080808"
      },
      "tracking": 0.0,
-     "line_gap": -0.05,
-     "angle": -8
+     "angle": -22
+    },
+    {
+     "op": "ctext",
+     "box": [
+      56,
+      58,
+      122,
+      124
+     ],
+     "text": "啪",
+     "fill": "#eed673",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.12,
+      "slant": 0.2,
+      "jitter": [
+       0,
+       0,
+       0
+      ],
+      "bounce": 0
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#080808"
+     },
+     "tracking": 0.0,
+     "angle": -22
     }
    ]
   },
