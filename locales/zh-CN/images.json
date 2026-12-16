@@ -45882,29 +45882,34 @@
      "tol": 150,
      "dilate": 1,
      "grain": 0.1,
-     "method": "smooth"
+     "method": "smooth",
+     "plate": "rows"
     },
     {
      "op": "ctext",
      "box": [
-      3,
-      76,
-      126,
-      126
+      1,
+      74,
+      127,
+      127
      ],
      "text": "警报！",
      "fill": "#fafafa",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.2
+      "weight": 0.18,
+      "min_frac": 0.45,
+      "gap_fill": 0.75
      },
      "slant": 0.15,
      "outline": {
-      "width": 1.5,
+      "width": 1.6,
       "color": "#000000"
      },
-     "tracking": 0.05
+     "tracking": 0.0,
+     "size": 46,
+     "pad": 1
     }
    ]
   },
