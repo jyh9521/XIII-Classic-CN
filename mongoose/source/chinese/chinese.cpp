@@ -260,6 +260,62 @@ namespace
         LogInfo("Chinese: {} save names", aSaveNames.size());
     }
 
+    // Character names the HUD prints from Pawn.PawnName: the boss bar, and "Jones (100%)" when the
+    // crosshair rests on a boss or ally. Dialogue looks speakers up by that same English name, so it
+    // can only change on screen.
+    std::unordered_map<std::string, std::string> aPawnNames;
+
+    void LoadPawnNames()
+    {
+        std::ifstream file(PluginDir() / L"pawnnames.txt", std::ios::binary);
+        std::string line;
+        while (std::getline(file, line))
+        {
+            if (!line.empty() && line.back() == '\r')
+                line.pop_back();
+            if (line.size() >= 3 && static_cast<uint8_t>(line[0]) == 0xEF)
+                line.erase(0, 3);
+            const auto nTab = line.find('\t');
+            if (line.empty() || line[0] == '#' || nTab == std::string::npos)
+                continue;
+            auto sZh = Encode(line.substr(nTab + 1));
+            while (!sZh.empty() && sZh.back() == ' ')
+                sZh.pop_back();
+            aPawnNames.emplace(line.substr(0, nTab), sZh);
+        }
+        LogInfo("Chinese: {} character names", aPawnNames.size());
+    }
+
+    // "Name" or "Name (NN%)" with the name in Chinese, or empty.
+    std::string TranslatePawnName(const char* szText)
+    {
+        if (aPawnNames.empty() || !szText[0] || static_cast<uint8_t>(szText[0]) >= nLead0)
+            return {};
+        const std::string_view text(szText);
+        auto nName = text.size();
+        if (text.size() > 4 && text.back() == ')' && text[text.size() - 2] == '%')
+        {
+            const auto nOpen = text.rfind(" (");
+            if (nOpen == std::string_view::npos)
+                return {};
+            for (auto i = nOpen + 2; i < text.size() - 2; i++)
+                if (text[i] < '0' || text[i] > '9')
+                    return {};
+            nName = nOpen;
+        }
+        const auto it = aPawnNames.find(std::string(text.substr(0, nName)));
+        if (it == aPawnNames.end())
+            return {};
+        auto out = it->second;
+        if (nName < text.size())
+        {
+            // A space right after a glyph has no width: a narrow blank before the bracket.
+            out += "\xBF\xC0";
+            out += text.substr(nName + 1);
+        }
+        return out;
+    }
+
     // The caption with its level name in Chinese, or empty when it holds none.
     std::string TranslateSaveName(const char* szText)
     {
@@ -502,6 +558,9 @@ namespace
         if (!bReady || !pCanvas || !pFont || !szText)
             return Original(nX, szText);
 
+        if (auto sName = TranslatePawnName(szText); !sName.empty())
+            return DrawString(pCanvas, pFont, nX, nY, sName.c_str(), nColour, bClip, bAmpersand);
+
         // A save slot caption: draw its level name in Chinese, centred where the English was.
         if (auto sSave = TranslateSaveName(szText); !sSave.empty())
         {
@@ -603,6 +662,7 @@ namespace
 
         LoadMenu();
         LoadSaveNames();
+        LoadPawnNames();
         nMainThread = GetCurrentThreadId();
 
         auto hCore = GetModuleHandleW(L"Core.dll");

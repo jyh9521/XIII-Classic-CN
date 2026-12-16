@@ -201,12 +201,18 @@ def main():
         for line in sn_path.read_text(encoding='utf-8').splitlines():
             if line and not line.startswith('#') and '\t' in line:
                 savenames.append(line.split('\t', 1))
+    pawnnames = []
+    pn_path = LOCALE / 'pawnnames.tsv'
+    if pn_path.exists():
+        for line in pn_path.read_text(encoding='utf-8').splitlines():
+            if line and not line.startswith('#') and '\t' in line:
+                pawnnames.append(line.split('\t', 1))
     chars = set()
     for entries in catalogs.values():
         for e in entries:
             text = e['target'] if e['target'] is not None else e['source']
             chars.update(c for c in text if ord(c) >= 0x80 and c != THIN)
-    for _, zh in menu + savenames:
+    for _, zh in menu + savenames + pawnnames:
         chars.update(c for c in zh if ord(c) >= 0x80 and c != THIN)
     gpath = LOCALE / 'glyphs.json'
     table = GlyphTable.load(gpath) if gpath.exists() else GlyphTable([])
@@ -238,6 +244,9 @@ def main():
             m.write(f'{en}\t{with_breaks(zh)}\n')
     with open(DIST / 'system' / 'plugins' / 'XIIIChinese' / 'savenames.txt', 'w', encoding='utf-8', newline='\n') as m:
         for en, zh in savenames:
+            m.write(f'{en}\t{with_breaks(zh)}\n')
+    with open(DIST / 'system' / 'plugins' / 'XIIIChinese' / 'pawnnames.txt', 'w', encoding='utf-8', newline='\n') as m:
+        for en, zh in pawnnames:
             m.write(f'{en}\t{with_breaks(zh)}\n')
 
     subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'build_font.py'), str(gpath), args.font, str(DIST)])

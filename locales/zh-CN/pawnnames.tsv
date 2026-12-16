@@ -1,0 +1,87 @@
+# 角色名（PawnName）：准星对准首领和队友时的“名字 (100%)”、首领血条上的名字。
+# 游戏内部用英文名匹配对话，所以只在显示时替换。大小写不同的写法分别列出。
+Jones	琼斯
+Carrington	卡林顿
+carrington	卡林顿
+Amos	阿莫斯
+amos	阿莫斯
+McCall	麦考尔
+Mac Call	麦考尔
+MacCall	麦考尔
+Mc Call	麦考尔
+Mangoose	猫鼬
+Mangouste	猫鼬
+mangouste	猫鼬
+Edelbright	埃德尔布莱特
+Galbrain	加尔布雷恩
+Johansson	约翰森
+Kim	金
+KimF	金
+Rowland	罗兰
+Sheridan	谢里丹
+sheridan	谢里丹
+Standwell	斯坦德威尔
+Wax	瓦克斯
+wax	瓦克斯
+Willard	威拉德
+willard	威拉德
+Winslow	温斯洛
+winslow	温斯洛
+Cooper	库珀
+Bastian Sekhner	巴斯蒂安·塞克纳
+Billy Snow	比利·斯诺
+Duke Fate	杜克·费特
+Frankel Keystone	弗兰克尔·基斯通
+George Bedford	乔治·贝德福德
+John Bill	约翰·比尔
+Matt Riddle	马特·里德尔
+Willburn Wilder	威尔伯恩·怀尔德
+LeBoeuf	勒伯夫
+Pacha	帕夏
+Pam	帕姆
+Raoul	拉乌尔
+Maton	马通
+A guard	守卫
+Killer	杀手
+Tueur	杀手
+Tueur1	杀手
+Tueur3	杀手
+Someone	某人
+Vigile	保安
+Vigile1a	保安
+Vigile2a	保安
+gardien_lostpass	守卫
+Medecin	医生
+doc	医生
+Infirmiere1	护士
+Infirmiere2	护士
+infirmiere2	护士
+Employee1	职员
+Employee2	职员
+employee1	职员
+employee2	职员
+Bank1	银行职员
+Bank2	银行职员
+FBI	FBI 探员
+FBI1	FBI 探员
+Fbi	FBI 探员
+fbi2	FBI 探员
+GI	士兵
+GI2	士兵
+GI2d	士兵
+SPADS1	SPADS 队员
+SPADS1b	SPADS 队员
+SPADS2	SPADS 队员
+SPADS3	SPADS 队员
+SPADS4	SPADS 队员
+Spads1a	SPADS 队员
+Spads3	SPADS 队员
+SM1	水兵
+SM2	水兵
+Hom	男人
+Fem	女人
+Helico	直升机
+Chopper	直升机
+Bateau	船
+Pilote_bateau	船长
+MilitaryTruck	军用卡车
