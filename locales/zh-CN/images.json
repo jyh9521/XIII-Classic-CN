@@ -48098,35 +48098,35 @@
     {
      "op": "ctext",
      "box": [
-      6,
-      40,
-      121,
-      76
+      3,
+      24,
+      125,
+      100
      ],
-     "text": "嘶嘶嘶",
+     "text": "嘶嘶",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.09,
       "slant": 0.12,
       "jitter": [
        0,
-       0.05,
-       6
+       0.03,
+       4
       ],
       "bounce": 0.03,
       "ramp": [
-       1.0,
-       0.85
+       1.05,
+       0.92
       ],
       "cover_max": 0.5
      },
      "outline": {
-      "width": 2.3,
+      "width": 1.4,
       "color": "#080808"
      },
-     "tracking": 0.0,
+     "tracking": 0.03,
      "line_gap": -0.05
     }
    ]
