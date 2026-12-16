@@ -644,6 +644,10 @@ def apply_ops_hd(lo, hi, ops, fonts):
                                 # letters: a trained inpainting network draws what
                                 # lay under them from the whole picture around
                                 X0, Y0, X1, Y1 = _lama_window(hole, hi.size, op, s)
+                                if op.get('hd_src'):
+                                    # the plate's own extent: the network sees nothing past it
+                                    sx0, sy0, sx1, sy1 = [int(round(v * s)) for v in op['hd_src']]
+                                    X0, Y0, X1, Y1 = max(X0, sx0), max(Y0, sy0), min(X1, sx1), min(Y1, sy1)
                                 sub = h[Y0:Y1, X0:X1, :3]
                                 hb_ = hole[Y0:Y1, X0:X1]
                                 if op.get('hd_lama_grow'):
@@ -719,7 +723,16 @@ def apply_ops_hd(lo, hi, ops, fonts):
                         w = w * cut
                     up = np.asarray(Image.fromarray(after, 'RGBA').resize(hi.size, Image.LANCZOS)).astype(np.float32)
                     h = np.asarray(hi).astype(np.float32)
-                    hi.paste(Image.fromarray(np.clip(h * (1 - w) + up * w, 0, 255).astype(np.uint8), 'RGBA'))
+                    res = np.clip(h * (1 - w) + up * w, 0, 255).astype(np.uint8)
+                    if alpha_box:
+                        # what the erase left see-through is wholly see-through: a soft
+                        # edge would leave a faint ghost of the box on the wall
+                        x0, y0, x1, y1 = (int(round(v * s)) for v in alpha_box)
+                        clear = np.asarray(Image.fromarray(((after[..., 3] < 128) * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)) > 0
+                        inb = np.zeros(clear.shape, bool)
+                        inb[y0:y1, x0:x1] = True
+                        res[clear & inb, 3] = 0
+                    hi.paste(Image.fromarray(res, 'RGBA'))
             if op.get('covers_text'):
                 now = np.asarray(lo).astype(np.int16)
                 imgstyle.TEXT_DRAWN[:] = [(t_, m, now[m]) for t_, m, _ in imgstyle.TEXT_DRAWN]

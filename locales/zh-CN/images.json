@@ -5719,7 +5719,10 @@
        38
       ]
      ],
-     "grain": 0.25
+     "grain": 0.25,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
@@ -5798,7 +5801,9 @@
       125,
       85
      ],
-     "hd_tol": 20
+     "hd_tol": 20,
+     "hd_method": "smooth",
+     "hd_trust": true
     },
     {
      "op": "ctext",
@@ -7092,9 +7097,9 @@
     {
      "op": "inpaint",
      "box": [
-      4,
+      3,
       25,
-      60,
+      61,
       61
      ],
      "alpha": true
@@ -9046,7 +9051,10 @@
      "dilate": 1,
      "halo": 2,
      "search": 14,
-     "halo_tol": 40
+     "halo_tol": 40,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
@@ -9079,7 +9087,10 @@
      "tol": 34,
      "dilate": 0,
      "halo": 1,
-     "search": 10
+     "search": 10,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
@@ -9110,7 +9121,10 @@
      "tol": 34,
      "dilate": 0,
      "halo": 1,
-     "search": 10
+     "search": 10,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
@@ -9184,7 +9198,10 @@
        109,
        36
       ]
-     ]
+     ],
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
