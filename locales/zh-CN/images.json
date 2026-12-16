@@ -42241,17 +42241,30 @@
     {
      "op": "inpaint",
      "box": [
-      71,
+      73,
       6,
-      127,
-      24
+      126,
+      25
      ],
      "by": "dark",
-     "tol": 35,
+     "tol": 24,
      "dilate": 2,
-     "grain": 0.1,
+     "grain": 0.06,
      "method": "smooth",
-     "plate": "median"
+     "keep": [
+      [
+       71,
+       0,
+       74,
+       30
+      ],
+      [
+       125,
+       0,
+       128,
+       30
+      ]
+     ]
     },
     {
      "op": "ctext",
