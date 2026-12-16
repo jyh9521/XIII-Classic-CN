@@ -8523,17 +8523,14 @@
      "bg": "median:1,1,63,3"
     },
     {
-     "op": "inpaint",
+     "op": "fill",
      "box": [
-      1,
-      5,
-      63,
-      61
+      0,
+      4,
+      64,
+      62
      ],
-     "by": "dark",
-     "tol": 45,
-     "bg": "median:1,1,63,3",
-     "dilate": 1
+     "color": "#7b8983"
     },
     {
      "op": "ctext",
