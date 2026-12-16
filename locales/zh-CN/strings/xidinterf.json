@@ -761,7 +761,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "07928ba8a49c517c84208340c76e2d46e54963b38e09e9ece177454dd438a5e2",
-  "target": "你恢复了第六感，只要站着不动，就能通过“TAP TAP”看出敌人的位置。",
+  "target": "你恢复了第六感，只要站着不动，就能通过“嗒嗒”看出敌人的位置。",
   "text_role": "other"
  },
  "xidinterf.int:XIIIMenuCompetencesIngame:Doc6LabText#0": {

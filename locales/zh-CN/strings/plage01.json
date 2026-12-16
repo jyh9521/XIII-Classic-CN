@@ -59,7 +59,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "cbe8e4adc9ca52df78d99c8e95c7e65eb0e64fcf764f58a7f0c05a496442d3c8",
-  "target": "那是谁？",
+  "target": "谁在那？",
   "text_role": "dialogue"
  },
  "plage01.int:DialogueManager1:Speakers#0/Sentences.4": {

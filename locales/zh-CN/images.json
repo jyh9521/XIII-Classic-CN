@@ -48724,12 +48724,12 @@
     {
      "op": "ctext",
      "box": [
-      31,
-      11,
+      19,
+      12,
       98,
-      121
+      111
      ],
-     "text": "！",
+     "text": "啊",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
@@ -48749,7 +48749,8 @@
       "color": "#000000"
      },
      "tracking": 0.0,
-     "line_gap": -0.05
+     "line_gap": -0.05,
+     "angle": 4
     }
    ]
   },

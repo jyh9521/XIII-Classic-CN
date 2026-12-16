@@ -959,7 +959,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "7c1d0f5f7a814ed3e9acc3c720ce6ab4786571a163cf396f17074d1764f11a43",
-  "target": "要找出敌人的位置，请慢慢前进，不要开枪，你会看到他的脚步以“TAP, TAP”的形式出现",
+  "target": "要找出敌人的位置，请慢慢前进，不要开枪，你会看到他的脚步以“嗒，嗒”的形式出现",
   "text_role": "other"
  },
  "banque01.int:MessageTrigger4:TriggeredMsg#0": {

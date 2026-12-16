@@ -29,6 +29,7 @@
 #include <safetyhook.hpp>
 #include "Hooking.Patterns.h"
 #include <algorithm>
+#include <cmath>
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
@@ -518,7 +519,12 @@ namespace
                 nPrevMeasured = nKeep;
                 return nTotal;
             };
-            const auto nShift = (Measure(szText) - Measure(sSave)) / 2;
+            // CharSize answers in scaled pixels, DrawString places in unscaled ones.
+            int w = 0, h = 0;
+            CallCharSize(pFont, 'A', &w, &h);
+            const auto nBase = FontHeight(pFont);
+            const float fScale = (nBase > 0 && h > 0) ? static_cast<float>(h) / nBase : 1.0f;
+            const auto nShift = static_cast<int>(std::lround((Measure(szText) - Measure(sSave)) / 2.0f / fScale));
             return DrawString(pCanvas, pFont, nX + nShift, nY, sSave.c_str(), nColour, bClip, bAmpersand) + nShift;
         }
 
