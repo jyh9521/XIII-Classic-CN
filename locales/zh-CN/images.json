@@ -48228,37 +48228,66 @@
     {
      "op": "ctext",
      "box": [
-      3,
+      8,
       14,
-      125,
-      112
+      90,
+      114
      ],
-     "text": "嘎啊",
+     "text": "嘎",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.1,
-      "slant": 0.12,
+      "weight": 0.095,
+      "slant": 0.1,
       "jitter": [
        0,
-       0.03,
+       0.02,
        4
       ],
       "bounce": 0.03,
-      "ramp": [
-       1.08,
-       0.9
-      ],
-      "cover_max": 0.5
+      "cover_max": 0.5,
+      "gap_fill": 0.75,
+      "min_frac": 0.5
      },
      "outline": {
-      "width": 1.5,
+      "width": 1.8,
       "color": "#080408"
      },
-     "tracking": 0.04,
      "line_gap": -0.05,
-     "angle": 10
+     "angle": -8
+    },
+    {
+     "op": "ctext",
+     "box": [
+      97,
+      18,
+      124,
+      100
+     ],
+     "text": "！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.13,
+      "slant": 0.1,
+      "jitter": [
+       0,
+       0.02,
+       4
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5,
+      "gap_fill": 0.75,
+      "min_frac": 0.5
+     },
+     "outline": {
+      "width": 1.8,
+      "color": "#080408"
+     },
+     "line_gap": -0.05,
+     "angle": -8
     }
    ]
   },
