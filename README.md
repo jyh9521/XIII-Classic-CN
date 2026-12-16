@@ -4,7 +4,7 @@ Steam 版《XIII - Classic》（2003）的简体中文汉化补丁。界面、�
 
 ## 下载和安装
 
-到 [Releases](https://github.com/jyh9521/XIII-Classic-CN/releases) 下载最新的 `XIII-Classic-简体中文汉化补丁.zip`，这是覆盖版，不需要安装器：
+到 [Releases](https://github.com/jyh9521/XIII-Classic-CN/releases) 下载最新的 `XIII-Classic-zh-CN-v*.zip`，这是覆盖版，不需要安装器：
 
 1. 在 Steam 库里右键 XIII - Classic → 管理 → 浏览本地文件，打开游戏目录。
 2. 建议先备份游戏目录里的 `system` 和 `TexturesPC` 两个文件夹。
