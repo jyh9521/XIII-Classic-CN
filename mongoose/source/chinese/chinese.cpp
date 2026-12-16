@@ -28,6 +28,7 @@
 #include <Windows.h>
 #include <safetyhook.hpp>
 #include "Hooking.Patterns.h"
+#include <algorithm>
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
@@ -35,6 +36,7 @@
 #include <fstream>
 #include <mutex>
 #include <string>
+#include <string_view>
 #include <unordered_map>
 #include <vector>
 
@@ -226,6 +228,85 @@ namespace
             mMenu[line.substr(0, nTab)] = Encode(line.substr(nTab + 1));
         }
         LogInfo("Chinese: {} menu strings", mMenu.size());
+    }
+
+    // Level names in save slot captions. The save keeps the English name, because the story menus
+    // compare it against English literals to tell how far the player got, so it is only swapped
+    // on screen: "Winslow Bank 2  1:56 12/17/2026" draws as the Chinese name, the number and the
+    // date. Longest name first, so "Cable car station" wins over "Cable car".
+    std::vector<std::pair<std::string, std::string>> aSaveNames;
+
+    void LoadSaveNames()
+    {
+        std::ifstream file(PluginDir() / L"savenames.txt", std::ios::binary);
+        std::string line;
+        while (std::getline(file, line))
+        {
+            if (!line.empty() && line.back() == '\r')
+                line.pop_back();
+            if (line.size() >= 3 && static_cast<uint8_t>(line[0]) == 0xEF)
+                line.erase(0, 3);
+            const auto nTab = line.find('\t');
+            if (line.empty() || line[0] == '#' || nTab == std::string::npos)
+                continue;
+            auto sZh = Encode(line.substr(nTab + 1));
+            while (!sZh.empty() && sZh.back() == ' ')
+                sZh.pop_back();
+            aSaveNames.emplace_back(line.substr(0, nTab), sZh);
+        }
+        std::sort(aSaveNames.begin(), aSaveNames.end(),
+            [](const auto& a, const auto& b) { return a.first.size() > b.first.size(); });
+        LogInfo("Chinese: {} save names", aSaveNames.size());
+    }
+
+    // The caption with its level name in Chinese, or empty when it holds none.
+    std::string TranslateSaveName(const char* szText)
+    {
+        const std::string_view text(szText);
+        auto TryAt = [&](size_t nStart) -> std::string
+        {
+            for (const auto& [en, zh] : aSaveNames)
+            {
+                if (text.compare(nStart, en.size(), en) != 0)
+                    continue;
+                auto i = nStart + en.size();
+                // An optional number: " 2", "-1".
+                auto j = i;
+                if (j < text.size() && (text[j] == ' ' || text[j] == '-'))
+                    j++;
+                auto k = j;
+                while (k < text.size() && text[k] >= '0' && text[k] <= '9')
+                    k++;
+                if (k > j)
+                    i = k;
+                // Then the end, or the gap before the time.
+                const auto bEnd = i == text.size() || (i + 1 == text.size() && text[i] == ' ');
+                if (!bEnd && text.compare(i, 2, "  ") != 0)
+                    continue;
+
+                std::string out(text.substr(0, nStart));
+                out += zh;
+                auto rest = text.substr(nStart + en.size());
+                // A space right after a glyph has no width: give the number a narrow blank.
+                if (!rest.empty() && rest[0] == ' ')
+                {
+                    out += "\xBF\xC0";
+                    rest.remove_prefix(1);
+                }
+                out += rest;
+                return out;
+            }
+            return {};
+        };
+
+        if (aSaveNames.empty() || !szText[0] || static_cast<uint8_t>(szText[0]) >= nLead0)
+            return {};
+        if (auto s = TryAt(0); !s.empty())
+            return s;
+        // The quick save slot: "QS : name  time".
+        if (auto n = text.find(": "); n != std::string_view::npos && n < 8)
+            return TryAt(n + 2);
+        return {};
     }
 
     bool LoadTextures()
@@ -420,6 +501,27 @@ namespace
         if (!bReady || !pCanvas || !pFont || !szText)
             return Original(nX, szText);
 
+        // A save slot caption: draw its level name in Chinese, centred where the English was.
+        if (auto sSave = TranslateSaveName(szText); !sSave.empty())
+        {
+            auto Measure = [&](const std::string& s)
+            {
+                const auto nKeep = nPrevMeasured;
+                nPrevMeasured = 0;
+                int nTotal = 0;
+                for (auto c : s)
+                {
+                    int w = 0, h = 0;
+                    CharSize(pFont, static_cast<uint8_t>(c), &w, &h);
+                    nTotal += w;
+                }
+                nPrevMeasured = nKeep;
+                return nTotal;
+            };
+            const auto nShift = (Measure(szText) - Measure(sSave)) / 2;
+            return DrawString(pCanvas, pFont, nX + nShift, nY, sSave.c_str(), nColour, bClip, bAmpersand) + nShift;
+        }
+
         auto pText = reinterpret_cast<const uint8_t*>(szText);
         bool bWide = false;
         for (auto p = pText; *p; p++)
@@ -494,6 +596,7 @@ namespace
         }
 
         LoadMenu();
+        LoadSaveNames();
         nMainThread = GetCurrentThreadId();
 
         auto hCore = GetModuleHandleW(L"Core.dll");

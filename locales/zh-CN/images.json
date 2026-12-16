@@ -38117,9 +38117,9 @@
     {
      "op": "inpaint",
      "box": [
-      9,
-      1,
-      52,
+      10,
+      2,
+      51,
       10
      ],
      "by": "dark",
@@ -38128,15 +38128,20 @@
      "grain": 0.12,
      "bg": "#e6e6e6",
      "method": "smooth",
-     "plate": "median"
+     "plate": "median",
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3,
+     "hd_ink": 28,
+     "hd_stroke": 3
     },
     {
      "op": "ctext",
      "box": [
       10,
-      0,
+      2,
       46,
-      10
+      11
      ],
      "text": "医用",
      "fill": "ink:i10_1",
@@ -38166,7 +38171,7 @@
       11,
       12,
       47,
-      23
+      26
      ],
      "by": "dark",
      "tol": 50,
@@ -38174,7 +38179,12 @@
      "grain": 0.12,
      "bg": "#e6e6e6",
      "method": "smooth",
-     "plate": "median"
+     "plate": "median",
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3,
+     "hd_ink": 28,
+     "hd_stroke": 3
     },
     {
      "op": "ctext",
@@ -39499,14 +39509,17 @@
      "box": [
       57,
       3,
-      127,
+      124,
       27
      ],
      "by": "dark",
      "tol": 50,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "margin": 2,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "capture",
@@ -39525,14 +39538,17 @@
      "box": [
       59,
       26,
-      127,
+      124,
       46
      ],
      "by": "dark",
      "tol": 50,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "margin": 2,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "capture",
@@ -39558,7 +39574,12 @@
      "tol": 50,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "margin": 2,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 4,
+     "hd_ink": 14,
+     "hd_stroke": 3
     },
     {
      "op": "ctext",
@@ -39594,7 +39615,7 @@
     {
      "op": "inpaint",
      "box": [
-      1,
+      3,
       65,
       127,
       92
@@ -39606,7 +39627,10 @@
      "margin": 2,
      "bg": "#e4e0c4",
      "hd_grow": 0,
-     "hd_cols": 2.0
+     "hd_cols": 2.0,
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
@@ -39641,7 +39665,7 @@
     {
      "op": "inpaint",
      "box": [
-      1,
+      3,
       95,
       83,
       124
@@ -39651,7 +39675,10 @@
      "dilate": 1,
      "grain": 0.4,
      "margin": 2,
-     "bg": "#e4e0c4"
+     "bg": "#e4e0c4",
+     "hd_method": "lama",
+     "hd_trust": true,
+     "hd_lama_grow": 3
     },
     {
      "op": "ctext",
