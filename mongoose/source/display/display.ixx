@@ -136,6 +136,14 @@ static bool MonitorRect(HWND hWindow, RECT& rect)
     return true;
 }
 
+// Alt+Tab and the taskbar skip a top level window that has an owner or is a tool window, unless it
+// says it is an app window. With its frame gone the game window sometimes dropped out of Alt+Tab
+// while still running behind the others, reachable only by minimising everything.
+static LONG AppWindowExStyle(LONG nExStyle)
+{
+    return (nExStyle & ~WS_EX_TOOLWINDOW) | WS_EX_APPWINDOW;
+}
+
 // Fullscreen leaves the window to the game; the other two put the frame on or off.
 static void ApplyDisplayMode(int nMode, int nWidth, int nHeight)
 {
@@ -160,14 +168,16 @@ static void ApplyDisplayMode(int nMode, int nWidth, int nHeight)
             return;
 
         const auto nStyle = (nSavedStyle & ~(WS_CAPTION | WS_BORDER | WS_DLGFRAME | WS_THICKFRAME | WS_MINIMIZEBOX | WS_MAXIMIZEBOX)) | WS_POPUP;
+        const auto nExStyle = AppWindowExStyle(nSavedExStyle & ~(WS_EX_DLGMODALFRAME | WS_EX_WINDOWEDGE | WS_EX_CLIENTEDGE | WS_EX_STATICEDGE));
 
         // The game drops its mouse capture whenever the window moves, so touch nothing if correct.
         RECT window{};
-        if (GetWindowLongW(hWindow, GWL_STYLE) == nStyle && GetWindowRect(hWindow, &window) && EqualRect(&window, &rect))
+        if (GetWindowLongW(hWindow, GWL_STYLE) == nStyle && GetWindowLongW(hWindow, GWL_EXSTYLE) == nExStyle
+            && GetWindowRect(hWindow, &window) && EqualRect(&window, &rect))
             return;
 
         SetWindowLongW(hWindow, GWL_STYLE, nStyle);
-        SetWindowLongW(hWindow, GWL_EXSTYLE, nSavedExStyle & ~(WS_EX_DLGMODALFRAME | WS_EX_WINDOWEDGE | WS_EX_CLIENTEDGE | WS_EX_STATICEDGE));
+        SetWindowLongW(hWindow, GWL_EXSTYLE, nExStyle);
 
         SetWindowPos(hWindow, HWND_TOP, rect.left, rect.top, rect.right - rect.left, rect.bottom - rect.top,
             SWP_FRAMECHANGED | SWP_NOOWNERZORDER);
@@ -183,12 +193,13 @@ static void ApplyDisplayMode(int nMode, int nWidth, int nHeight)
     // on whenever it is missing rather than once. The size is asked for once per SetRes: a client
     // the window manager will not hand back at exactly this size never compares equal, and resizing
     // it every present stalls the loading screen.
-    const auto bStyleWrong = GetWindowLongW(hWindow, GWL_STYLE) != nSavedStyle;
+    const auto bStyleWrong = GetWindowLongW(hWindow, GWL_STYLE) != nSavedStyle
+        || GetWindowLongW(hWindow, GWL_EXSTYLE) != AppWindowExStyle(nSavedExStyle);
 
     if (bStyleWrong)
     {
         SetWindowLongW(hWindow, GWL_STYLE, nSavedStyle);
-        SetWindowLongW(hWindow, GWL_EXSTYLE, nSavedExStyle);
+        SetWindowLongW(hWindow, GWL_EXSTYLE, AppWindowExStyle(nSavedExStyle));
     }
     else if (bSizeApplied)
     {
