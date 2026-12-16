@@ -47890,17 +47890,17 @@
     {
      "op": "ctext",
      "box": [
-      17,
-      55,
-      242,
-      202
+      10,
+      40,
+      248,
+      216
      ],
      "text": "哗啦",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
+      "weight": 0.125,
       "slant": 0.12,
       "jitter": [
        0,
@@ -47911,10 +47911,10 @@
       "cover_max": 0.5
      },
      "outline": {
-      "width": 4.6,
+      "width": 3.2,
       "color": "#000400"
      },
-     "tracking": 0.0,
+     "tracking": 0.06,
      "line_gap": -0.05,
      "angle": -10
     }
