@@ -38619,8 +38619,10 @@
      ],
      "method": "smooth",
      "grain": 0.12,
-     "hd_method": "smooth",
-     "hd_trust": true
+     "hd_trust": true,
+     "hd_tol": 40,
+     "hd_redink": 32,
+     "hd_method": "smooth"
     },
     {
      "op": "inpaint",
@@ -38786,8 +38788,10 @@
        ]
       ]
      ],
-     "hd_method": "smooth",
-     "hd_trust": true
+     "hd_trust": true,
+     "hd_tol": 40,
+     "hd_redink": 32,
+     "hd_method": "smooth"
     },
     {
      "op": "ctext",

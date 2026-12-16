@@ -518,6 +518,14 @@ def apply_ops_hd(lo, hi, ops, fonts):
                         hole = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)) > 0
                         h = np.asarray(hi).astype(np.float32).copy()
                         hole &= h[..., 3] >= 128
+                        if op.get('hd_redink') and hole.any():
+                            # red lettering on a yellow or cream cloth: only the red
+                            # strokes as the larger picture has them, so the folds
+                            # around them stay the picture's own
+                            red = hole & ((h[..., 0] - h[..., 1]) > op['hd_redink'])
+                            red = np.asarray(Image.fromarray((red * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(s)) + 1))) > 0
+                            HD_KEPT.append(hole & ~red)
+                            hole &= red
                         if op.get('hd_ink') and hole.any():
                             # only the old letters as the larger picture has them
                             # (darker than the surface they sit on by this much),
