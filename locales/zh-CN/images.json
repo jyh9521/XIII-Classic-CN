@@ -47698,36 +47698,70 @@
     {
      "op": "ctext",
      "box": [
-      4,
-      28,
-      124,
-      98
+      12,
+      16,
+      92,
+      114
      ],
-     "text": "轰轰",
+     "text": "轰",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.09,
+      "weight": 0.1,
       "slant": 0.12,
       "jitter": [
        0,
-       0.05,
-       6
+       0.02,
+       4
       ],
       "bounce": 0.03,
-      "ramp": [
-       1.08,
-       0.9
-      ],
-      "cover_max": 0.5
+      "cover_max": 0.5,
+      "gap_fill": 0.75,
+      "min_frac": 0.5,
+      "condense": 0.92
      },
      "outline": {
       "width": 1.6,
       "color": "#080408"
      },
      "tracking": 0.0,
-     "line_gap": -0.05
+     "line_gap": -0.05,
+     "angle": -6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      90,
+      26,
+      120,
+      108
+     ],
+     "text": "！",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.13,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.02,
+       4
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5,
+      "gap_fill": 0.75,
+      "min_frac": 0.5,
+      "condense": 0.92
+     },
+     "outline": {
+      "width": 1.6,
+      "color": "#080408"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -6
     }
    ]
   },
