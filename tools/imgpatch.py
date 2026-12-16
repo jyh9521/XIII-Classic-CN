@@ -518,6 +518,26 @@ def apply_ops_hd(lo, hi, ops, fonts):
                         hole = np.asarray(Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)) > 0
                         h = np.asarray(hi).astype(np.float32).copy()
                         hole &= h[..., 3] >= 128
+                        if op.get('hd_whiteink') and hole.any():
+                            # white print over painted art (blond hair, a face):
+                            # only the bright colourless strokes, the art stays
+                            mg, ms = op['hd_whiteink']
+                            # all of the box: the small picture's mask may have
+                            # missed letters the larger one shows plainly
+                            x0, y0, x1, y1 = (int(round(v * s)) for v in op['box'])
+                            hole[y0:y1, x0:x1] = h[y0:y1, x0:x1, 3] >= 128
+                            gg = h[..., :3].mean(2)
+                            ss = h[..., :3].max(2) - h[..., :3].min(2)
+                            wt = hole & (gg > mg) & (ss < ms)
+                            for zx0, zy0, zx1, zy1, zg, zs in op.get('hd_whiteink_zones', []):
+                                # over pale art (hair) only the plainly white strokes
+                                zx0, zy0, zx1, zy1 = (int(round(v * s)) for v in (zx0, zy0, zx1, zy1))
+                                z = np.zeros(wt.shape, bool)
+                                z[zy0:zy1, zx0:zx1] = True
+                                wt = np.where(z, hole & (gg > zg) & (ss < zs), wt)
+                            wt = np.asarray(Image.fromarray((wt * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(op.get('hd_wgrow', 1) * s)) + 1))) > 0
+                            HD_KEPT.append(hole & ~wt)
+                            hole &= wt
                         if op.get('hd_redink') and hole.any():
                             # red lettering on a yellow or cream cloth: only the red
                             # strokes as the larger picture has them, so the folds

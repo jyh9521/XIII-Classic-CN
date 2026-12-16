@@ -40109,7 +40109,31 @@
      "grain": 0.1,
      "halo": 1,
      "halo_tol": 25,
-     "hd_upscale": true
+     "hd_whiteink": [
+      135,
+      58
+     ],
+     "hd_method": "smooth",
+     "hd_trust": true,
+     "hd_wgrow": 1.5,
+     "hd_whiteink_zones": [
+      [
+       34,
+       67,
+       84,
+       84,
+       195,
+       38
+      ],
+      [
+       22,
+       67,
+       34,
+       84,
+       150,
+       55
+      ]
+     ]
     },
     {
      "op": "ctext",
@@ -40158,7 +40182,13 @@
      "max_sat": 82,
      "method": "smooth",
      "grain": 0.15,
-     "hd_upscale": true
+     "hd_whiteink": [
+      125,
+      62
+     ],
+     "hd_method": "smooth",
+     "hd_trust": true,
+     "hd_wgrow": 1.5
     },
     {
      "op": "ctext",
@@ -40205,7 +40235,13 @@
      "max_sat": 54,
      "method": "smooth",
      "grain": 0.15,
-     "hd_upscale": true
+     "hd_whiteink": [
+      125,
+      62
+     ],
+     "hd_method": "smooth",
+     "hd_trust": true,
+     "hd_wgrow": 1.5
     },
     {
      "op": "ctext",
