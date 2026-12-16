@@ -103,6 +103,9 @@ def main():
     ap.add_argument('--strict', action='store_true', help='fail on any untranslated entry')
     ap.add_argument('--hd', help='folder of a high-resolution texture pack (with Textures/ and System/); '
                     'its textures become the base of the redrawn ones and the rest of it is installed alongside')
+    ap.add_argument('--keep-images', action='store_true',
+                    help='reuse the redrawn textures already in dist/ instead of redrawing them '
+                         '(after a change that touches only text, fonts or subtitles)')
     ap.add_argument('--allow-unknown-input', action='store_true',
                     help='build even when the originals do not match manifests/inputs-steam.json (unsupported)')
     args = ap.parse_args()
@@ -205,6 +208,13 @@ def main():
     table.save(gpath)
     print(f'{len(table.chars)} glyphs')
 
+    kept = DIST.parent / (DIST.name + '.textures')
+    if args.keep_images:
+        if not (DIST / 'TexturesPC').is_dir():
+            sys.exit('--keep-images: no redrawn textures in ' + str(DIST / 'TexturesPC'))
+        if kept.exists():
+            shutil.rmtree(kept)
+        (DIST / 'TexturesPC').rename(kept)
     if DIST.exists():
         shutil.rmtree(DIST)
     (DIST / 'system' / 'plugins' / 'XIIIChinese').mkdir(parents=True)
@@ -233,7 +243,9 @@ def main():
     loader = ROOT / 'deps' / 'mongoose' / 'dinput8.dll'
     shutil.copy2(loader, DIST / 'system')
     # image text: redrawn from the original textures; the backup wins over a patched game folder
-    if (LOCALE / 'images.json').exists():
+    if args.keep_images:
+        kept.rename(DIST / 'TexturesPC')
+    elif (LOCALE / 'images.json').exists():
         subprocess.check_call([sys.executable, str(ROOT / 'tools' / 'imgpatch.py'),
                                str(Path(args.game) / BACKUP_DIR / 'TexturesPC'),
                                str(Path(args.game) / 'TexturesPC')]

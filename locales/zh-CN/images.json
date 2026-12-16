@@ -5791,7 +5791,14 @@
        85
       ]
      ],
-     "grain": 0.3
+     "grain": 0.3,
+     "hd_src": [
+      4,
+      46,
+      125,
+      85
+     ],
+     "hd_tol": 20
     },
     {
      "op": "ctext",
@@ -6047,7 +6054,16 @@
      "method": "smooth",
      "plate": "#bdbdba",
      "plate_grain": 6,
-     "grain": 0
+     "grain": 0,
+     "hd_method": "smooth",
+     "hd_ink": 30,
+     "hd_keep_clean": true,
+     "hd_src": [
+      1,
+      49,
+      62,
+      63
+     ]
     },
     {
      "op": "ctext",
@@ -7076,10 +7092,10 @@
     {
      "op": "inpaint",
      "box": [
-      3,
-      24,
-      61,
-      62
+      4,
+      25,
+      60,
+      61
      ],
      "alpha": true
     },
@@ -7126,10 +7142,10 @@
     {
      "op": "inpaint",
      "box": [
-      3,
-      24,
-      61,
-      62
+      4,
+      25,
+      60,
+      61
      ],
      "alpha": true
     },
@@ -8047,10 +8063,10 @@
     {
      "op": "inpaint",
      "box": [
-      3,
-      24,
-      61,
-      62
+      4,
+      25,
+      60,
+      61
      ],
      "alpha": true
     },
@@ -12891,7 +12907,7 @@
       ]
      ],
      "hd_method": "smooth",
-     "hd_ink": 60,
+     "hd_ink": 40,
      "hd_inset": 0.5
     },
     {
@@ -38605,7 +38621,9 @@
       ]
      ],
      "method": "smooth",
-     "grain": 0.12
+     "grain": 0.12,
+     "hd_method": "smooth",
+     "hd_trust": true
     },
     {
      "op": "inpaint",
@@ -38770,7 +38788,9 @@
         88.3
        ]
       ]
-     ]
+     ],
+     "hd_method": "smooth",
+     "hd_trust": true
     },
     {
      "op": "ctext",
@@ -40088,8 +40108,7 @@
      "grain": 0.1,
      "halo": 1,
      "halo_tol": 25,
-     "hd_accept": 0.6,
-     "hd_half": 8
+     "hd_upscale": true
     },
     {
      "op": "ctext",
@@ -40137,7 +40156,8 @@
      "dilate": 1,
      "max_sat": 82,
      "method": "smooth",
-     "grain": 0.15
+     "grain": 0.15,
+     "hd_upscale": true
     },
     {
      "op": "ctext",
@@ -40183,7 +40203,8 @@
      "dilate": 1,
      "max_sat": 54,
      "method": "smooth",
-     "grain": 0.15
+     "grain": 0.15,
+     "hd_upscale": true
     },
     {
      "op": "ctext",
@@ -41250,7 +41271,16 @@
      "tol": 70,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "margin": 2,
+     "hd_method": "smooth",
+     "hd_keep_clean": true,
+     "hd_trust": true,
+     "hd_src": [
+      5,
+      7,
+      59,
+      25
+     ]
     },
     {
      "op": "ctext",
@@ -44595,14 +44625,14 @@
     {
      "op": "inpaint",
      "box": [
-      48,
+      42,
       78,
       216,
       176
      ],
      "mask_box": [
       [
-       52,
+       44,
        82,
        212,
        172
@@ -46032,7 +46062,10 @@
      "tol": 50,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2
+     "margin": 2,
+     "hd_ink": 40,
+     "hd_method": "smooth",
+     "hd_stroke": 7
     },
     {
      "op": "ctext",

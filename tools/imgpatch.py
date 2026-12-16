@@ -449,6 +449,9 @@ def _foreign(h, hole, avoid, win, s, tol, rows=False, scratch=True):
     return out
 
 
+HD_KEPT = []
+
+
 def apply_ops_hd(lo, hi, ops, fonts):
     """Run the steps on the original-size picture lo (as always, with all its
     checks) and carry them to the larger picture hi: lettering is drawn again
@@ -492,6 +495,17 @@ def apply_ops_hd(lo, hi, ops, fonts):
                 _apply_one(lo, op, fonts, store, rng)
                 after = np.asarray(lo)
                 d = (np.abs(after.astype(np.int16) - before).max(2) > 0)
+                if op.get('alpha') and op.get('box') and op['op'] in ('inpaint', 'erase'):
+                    # a cut-out decal: what the erase leaves see-through must be
+                    # see-through in the larger picture too, also where its own
+                    # lettering reached past the small one's
+                    x0, y0, x1, y1 = op['box']
+                    inb = np.zeros(d.shape, bool)
+                    inb[y0:y1, x0:x1] = True
+                    d |= inb & (after[..., 3] < 128)
+                    alpha_box = (x0, y0, x1, y1)
+                else:
+                    alpha_box = None
                 k_rm += 1
                 if d.any():
                     # one original pixel more all round: the larger picture's
@@ -540,6 +554,9 @@ def apply_ops_hd(lo, hi, ops, fonts):
                                 if max(np.ptp(yy), np.ptp(xx)) > op.get('hd_letter', 16) * s and len(yy) < 2.5 * s * max(np.ptp(yy), np.ptp(xx)):
                                     ink[yy, xx] = False
                             ink = np.asarray(Image.fromarray((ink * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(s)) + 1))) > 0
+                            # what the larger picture keeps on purpose (art between
+                            # the strokes) is not left-over lettering
+                            HD_KEPT.append(hole & ~ink)
                             hole &= ink
                         later = np.zeros(hole.shape, bool)
                         for m in holes[k_rm:]:
@@ -562,7 +579,10 @@ def apply_ops_hd(lo, hi, ops, fonts):
                                 # ribbon): spread its own larger-size shading over
                                 # the letters only, its edges stay as they are
                                 X0, Y0, X1, Y1 = win
-                                keep = (~hole & ~later & (h[..., 3] >= 128))[Y0:Y1, X0:X1].astype(np.float32)
+                                keep = ~hole & ~later & (h[..., 3] >= 128)
+                                if op.get('hd_keep_clean'):
+                                    keep &= ~avoid
+                                keep = keep[Y0:Y1, X0:X1].astype(np.float32)
                                 pp = imgstyle._pullpush(h[Y0:Y1, X0:X1, :3], keep)
                                 sub = h[Y0:Y1, X0:X1, :3]
                                 hb_ = hole[Y0:Y1, X0:X1]
@@ -591,10 +611,10 @@ def apply_ops_hd(lo, hi, ops, fonts):
                                 bl = lambda e: np.asarray(Image.fromarray(np.clip(e, 0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))).astype(np.float32)
                                 b1, b2 = bl(e1), bl(e2)
                                 bad = dd & (((b1 > 28) & (b2 > 28)) | (b1 > 55))
-                                if dd.any() and (bad.sum() <= op.get('hd_accept', 0.25) * dd.sum() or op.get('hd_ink') or os.environ.get('HD_FORCE_PF')):
+                                if dd.any() and (bad.sum() <= op.get('hd_accept', 0.25) * dd.sum() or op.get('hd_ink') or op.get('hd_trust') or os.environ.get('HD_FORCE_PF')):
                                     hi.paste(Image.fromarray(np.clip(h, 0, 255).astype(np.uint8), 'RGBA'))
                                     # the few wrong patches: the checked small fill there
-                                    if op.get('hd_ink'):
+                                    if op.get('hd_ink') or op.get('hd_trust'):
                                         # the small fill repainted more than the
                                         # letters; the larger picture keeps the rest
                                         bad = np.zeros_like(bad)
@@ -613,6 +633,12 @@ def apply_ops_hd(lo, hi, ops, fonts):
                     w = Image.fromarray((d * 255).astype(np.uint8)).resize(hi.size, Image.NEAREST)
                     w = w.filter(ImageFilter.GaussianBlur(max(0.5, s / 2)))
                     w = np.clip(np.asarray(w).astype(np.float32) / 255 * 2, 0, 1)[..., None]
+                    if alpha_box:
+                        # no soft spill onto a decal's border outside the erase
+                        x0, y0, x1, y1 = (int(round(v * s)) for v in alpha_box)
+                        cut = np.zeros(w.shape, np.float32)
+                        cut[y0:y1, x0:x1] = 1
+                        w = w * cut
                     up = np.asarray(Image.fromarray(after, 'RGBA').resize(hi.size, Image.LANCZOS)).astype(np.float32)
                     h = np.asarray(hi).astype(np.float32)
                     hi.paste(Image.fromarray(np.clip(h * (1 - w) + up * w, 0, 255).astype(np.uint8), 'RGBA'))
@@ -754,7 +780,11 @@ def patch(orig_dirs, dist, hd_dir=None):
                     y += lth[r]
                 lo0 = np.asarray(lo).astype(np.int16)
                 hi0 = np.asarray(canvas.resize(lo.size, Image.BOX)).astype(np.int16)
+                HD_KEPT.clear()
                 ink = apply_ops_hd(lo, canvas, g['ops'], fonts)
+                kept = np.zeros((lo.height, lo.width), bool)
+                for m in HD_KEPT:
+                    kept |= np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize(lo.size, Image.BOX)) > 127
                 # the new lettering itself is drawn at each size on its own and may differ
                 # by a pixel; only what lies away from it counts
                 near_ink = np.asarray(Image.fromarray((ink * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 0
@@ -768,7 +798,7 @@ def patch(orig_dirs, dist, hd_dir=None):
                 diff = np.abs(small[..., :3] - ref[..., :3]).max(2) * vis
                 changed_lo = np.abs(ref[..., :3] - lo0[..., :3]).max(2) > 40
                 same_hi = np.abs(small[..., :3] - hi0[..., :3]).max(2) < 24
-                left = changed_lo & same_hi & (diff > 50) & ~near_ink
+                left = changed_lo & same_hi & (diff > 50) & ~near_ink & ~kept
                 big = np.asarray(Image.fromarray((left * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3))) > 0
                 big = big | (left & (np.asarray(Image.fromarray((left * 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))) > 110))
                 HD_REPORT.append((f'{pname}/{tiles[0][0]}', s, float(diff[vis].mean()) if vis.any() else 0.0, int(big.sum())))
