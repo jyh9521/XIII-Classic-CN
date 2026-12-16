@@ -46054,7 +46054,7 @@
     {
      "op": "inpaint",
      "box": [
-      36,
+      37,
       14,
       94,
       35
@@ -46063,15 +46063,26 @@
      "tol": 50,
      "dilate": 1,
      "grain": 0.4,
-     "margin": 2,
+     "margin": 1,
      "hd_ink": 40,
      "hd_method": "smooth",
-     "hd_stroke": 7
+     "hd_stroke": 7,
+     "hd_grow": 0
+    },
+    {
+     "op": "fill",
+     "box": [
+      84,
+      13,
+      92,
+      36
+     ],
+     "color": "#da1e08"
     },
     {
      "op": "ctext",
      "box": [
-      37,
+      39,
       15,
       93,
       34
