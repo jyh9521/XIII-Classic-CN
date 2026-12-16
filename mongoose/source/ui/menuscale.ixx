@@ -1526,7 +1526,7 @@ static void __fastcall FunctionPostLoad(uint8_t* pFunction, void*)
                 + FoldMeasuredCentre(pScript, nSize)
                 + SwapMeasuredCentre(pScript, nSize);
 
-            if (std::strstr(szFullName, ".XIIIMenuSkill.Paint"))
+            if (std::strstr(szFullName, ".XIIIMenuSkill.Paint") || std::strstr(szFullName, ".XIIIMenuCompetencesIngame.Paint"))
                 nTotal += NeutraliseCaptionStep(pScript, nSize);
 
             if (std::strstr(szFullName, ".XIIIWindow.DrawLabel"))
