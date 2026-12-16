@@ -556,13 +556,22 @@ def apply_ops_hd(lo, hi, ops, fonts):
                             gg = h[..., :3].mean(2)
                             ss = h[..., :3].max(2) - h[..., :3].min(2)
                             wt = hole & (gg > mg) & (ss < ms)
-                            for zx0, zy0, zx1, zy1, zg, zs in op.get('hd_whiteink_zones', []):
-                                # over pale art (hair) only the plainly white strokes
-                                zx0, zy0, zx1, zy1 = (int(round(v * s)) for v in (zx0, zy0, zx1, zy1))
+                            grow = lambda m, r: np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(r * s)) + 1))) > 0
+                            zones = []
+                            for zz in op.get('hd_whiteink_zones', []):
+                                # over pale art (hair) only the plainly white strokes,
+                                # and (optional last value) a narrower margin round
+                                # them so thin strands next to the letters stay
+                                zx0, zy0, zx1, zy1 = (int(round(v * s)) for v in zz[:4])
                                 z = np.zeros(wt.shape, bool)
                                 z[zy0:zy1, zx0:zx1] = True
-                                wt = np.where(z, hole & (gg > zg) & (ss < zs), wt)
-                            wt = np.asarray(Image.fromarray((wt * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2 * int(round(op.get('hd_wgrow', 1) * s)) + 1))) > 0
+                                wt = np.where(z, hole & (gg > zz[4]) & (ss < zz[5]), wt)
+                                zones.append((z, zz[6] if len(zz) > 6 else None))
+                            wraw = wt
+                            wt = grow(wraw, op.get('hd_wgrow', 1))
+                            for z, r in zones:
+                                if r is not None:
+                                    wt = np.where(z, grow(wraw, r) & z, wt)
                             HD_KEPT.append(hole & ~wt)
                             hole &= wt
                         if op.get('hd_redink') and hole.any():
