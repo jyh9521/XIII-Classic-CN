@@ -47913,21 +47913,23 @@
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.13,
+      "weight": 0.09,
       "slant": 0.08,
-      "condense": 0.78,
+      "condense": 0.85,
       "jitter": [
        0,
        0.03,
        5
       ],
-      "cover_max": 0.5
+      "cover_max": 0.5,
+      "min_frac": 0.5,
+      "gap_fill": 0.7
      },
      "outline": {
-      "width": 2.6,
+      "width": 2.2,
       "color": "#000000"
      },
-     "tracking": -0.04,
+     "tracking": 0.02,
      "pad": 6,
      "arc": {
       "cx": 128,
