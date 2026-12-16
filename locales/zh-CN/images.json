@@ -49217,6 +49217,57 @@
    "package": "XIIIXboxPacket",
    "tiles": [
     [
+     "Textures.weapon_FLUMP"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      0,
+      128,
+      64
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      4,
+      4,
+      124,
+      60
+     ],
+     "text": "噗嗵",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.15,
+      "slant": 0.12,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 2.3,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -8
+    }
+   ]
+  },
+  {
+   "package": "XIIIXboxPacket",
+   "tiles": [
+    [
      "Textures.weapon_CRACK"
     ]
    ],
