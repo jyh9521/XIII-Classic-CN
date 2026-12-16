@@ -47790,38 +47790,95 @@
     {
      "op": "ctext",
      "box": [
-      6,
-      12,
-      250,
-      244
+      16,
+      14,
+      124,
+      210
      ],
-     "text": "呼呼呼",
+     "text": "呼",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.1,
+      "slant": 0.3,
+      "jitter": [
+       0,
+       0.02,
+       4
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5,
+      "gap_fill": 0.75
+     },
+     "outline": {
+      "width": 3.0,
+      "color": "#000400"
+     },
+     "tracking": 0.0,
+     "angle": -6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      122,
+      96,
+      188,
+      186
+     ],
+     "text": "呼",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.1,
+      "slant": 0.3,
+      "jitter": [
+       0,
+       0.02,
+       4
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5,
+      "gap_fill": 0.75
+     },
+     "outline": {
+      "width": 2.4,
+      "color": "#000400"
+     },
+     "tracking": 0.0,
+     "angle": -6
+    },
+    {
+     "op": "ctext",
+     "box": [
+      190,
+      114,
+      240,
+      170
+     ],
+     "text": "呼",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
       "weight": 0.11,
-      "slant": 0.7,
+      "slant": 0.3,
       "jitter": [
        0,
-       0.05,
-       6
+       0.02,
+       4
       ],
       "bounce": 0.03,
-      "ramp": [
-       1.45,
-       0.6
-      ],
-      "cover_max": 0.5
+      "cover_max": 0.5,
+      "gap_fill": 0.75
      },
      "outline": {
-      "width": 3.4,
+      "width": 2.0,
       "color": "#000400"
      },
      "tracking": 0.0,
-     "line_gap": -0.05,
-     "angle": 18,
-     "slant": 0.7
+     "angle": -6
     }
    ]
   },
