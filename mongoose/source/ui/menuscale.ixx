@@ -970,6 +970,32 @@ static int NeutraliseCaptionStep(uint8_t* pScript, int nSize)
     return nCount;
 }
 
+// The multiplayer bots page wraps its "no bots on this map" note the same way, line step H*V*fRatioY
+// with H already in screen pixels, and places it at raw 120,220 in a 400 wide column.
+static int NeutraliseBotsLineStep(uint8_t* pScript, int nSize)
+{
+    const auto cOne = FloatConst(1.0f);
+    auto nCount = 0;
+
+    for (auto i = 0; i + 21 <= nSize; i++)
+    {
+        auto p = pScript + i;
+
+        if (p[0] == nMultiplyFloat && p[1] == nMultiplyFloat
+            && p[2] == nLocalVariable && Measured(p + 3)
+            && std::memcmp(p + 7, nCastIntToFloat, sizeof(nCastIntToFloat)) == 0
+            && p[9] == nLocalVariable && p[14] == nEndFunctionParms
+            && p[15] == nInstanceVariable && p[20] == nEndFunctionParms)
+        {
+            injector::WriteMemoryRaw(p + 15, const_cast<uint8_t*>(cOne.aBytes), nConstSize, true);
+            i += 20;
+            nCount++;
+        }
+    }
+
+    return nCount;
+}
+
 static SafetyHookInline shFunctionPostLoad{};
 
 static bool OwnedByAny(const char* szFullName, std::initializer_list<const char*> aOwners)
@@ -1531,6 +1557,21 @@ static void __fastcall FunctionPostLoad(uint8_t* pFunction, void*)
 
             if (std::strstr(szFullName, ".XIIIWindow.DrawLabel"))
                 nTotal += FixLabelWiden(pScript, nSize);
+
+            // Page counter under the save list, raw 640x480 numbers on a screen pixel canvas.
+            if (std::strstr(szFullName, ".XIIIMenuLoadGameWindow.Paint"))
+            {
+                for (const auto nPixels : { 133, 134, 209, 210 })
+                    nTotal += RecordLive(pScript, nSize, nPixels, Live::Pixels);
+            }
+
+            if (std::strstr(szFullName, ".XIIIMenuBotsSetupClient.Paint"))
+            {
+                nTotal += NeutraliseBotsLineStep(pScript, nSize);
+
+                for (const auto nPixels : { 120, 220, 400 })
+                    nTotal += RecordLive(pScript, nSize, nPixels, Live::Pixels);
+            }
         }
     }
 
