@@ -2,64 +2,64 @@
  "_note": "过场视频字幕。时间以秒计，从视频开头算起。只存中文译文；英文转写只保存在本地 work/cine",
  "cine00": [
   {
-   "start": 59.77,
-   "end": 64.98,
+   "start": 57.95,
+   "end": 64.27,
    "text": "没错，我会继续完成我哥哥威廉未竟的事业！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 67.64,
-   "end": 72.98,
+   "start": 65.51,
+   "end": 71.71,
    "text": "没错，白宫将再次迎来一位谢里丹！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 76.12,
-   "end": 81.99,
+   "start": 76.81,
+   "end": 81.59,
    "text": "你觉得你那帮 FBI 文书对付得了刺杀谢里丹的凶手吗，阿莫斯？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 82.04,
-   "end": 83.99,
+   "start": 82.05,
+   "end": 83.25,
    "text": "我看不行！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 84.04,
-   "end": 86.98,
+   "start": 83.93,
+   "end": 87.51,
    "text": "收起你的高见吧，卡林顿将军。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 87.03,
-   "end": 91.98,
+   "start": 88.11,
+   "end": 91.89,
    "text": "你也知道，没有证据，调查就没法进行。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 92.03,
-   "end": 96.99,
+   "start": 91.99,
+   "end": 96.59,
    "text": "谁也拦不住我自己去查，听见没有，阿莫斯？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 99.51,
-   "end": 103.85,
+   "start": 101.09,
+   "end": 104.85,
    "text": "十三号很快就不再是问题了",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 113.03,
-   "end": 117.1,
+   "start": 113.77,
+   "end": 117.71,
    "text": "先生们，我们准备开始行动。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -71,78 +71,78 @@
    "pos": "top"
   },
   {
-   "start": 131.43,
-   "end": 134.11,
+   "start": 133.23,
+   "end": 134.42,
    "text": "弗兰克，我是珍妮特。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 134.16,
-   "end": 137.25,
+   "start": 134.47,
+   "end": 137.99,
    "text": "我刚巡逻完一圈。这一带还需要我吗？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 137.3,
-   "end": 139.53,
+   "start": 138.11,
+   "end": 140.28,
    "text": "好，那我回总部了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 139.58,
-   "end": 142.49,
+   "start": 140.33,
+   "end": 142.81,
    "text": "看来今天会挺清闲的，是吧？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 143.04,
-   "end": 144.99,
+   "start": 143.47,
+   "end": 145.73,
    "text": "你看今天早上的海水了吗？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 145.04,
-   "end": 146.89,
+   "start": 146.21,
+   "end": 147.16,
    "text": "哇，那是什么？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 146.94,
-   "end": 149.14,
+   "start": 147.21,
+   "end": 149.89,
    "text": "等等，我一会儿打给你。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 153.31,
-   "end": 155.86,
+   "start": 154.43,
+   "end": 156.63,
    "text": "先生，你听得见吗？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 155.91,
-   "end": 158.95,
+   "start": 159.95,
+   "end": 161.15,
    "text": "别动",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 160.16,
-   "end": 162.38,
+   "start": 161.45,
+   "end": 163.15,
    "text": "看起来是枪伤",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 163.66,
-   "end": 166.71,
+   "start": 165.45,
+   "end": 167.13,
    "text": "你的腿能动吗？",
    "pos": "bottom",
    "kind": "dialogue"
@@ -225,71 +225,71 @@
    "pos": "top"
   },
   {
-   "start": 3.4,
-   "end": 6.99,
+   "start": 4.61,
+   "end": 7.37,
    "text": "你这一失忆，可让我们前功尽弃了，孩子。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 7.04,
-   "end": 10.99,
+   "start": 7.87,
+   "end": 11.09,
    "text": "该死，我们差一点就揪出那帮混蛋了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 11.04,
-   "end": 14.99,
+   "start": 11.53,
+   "end": 15.73,
    "text": "你失踪那天晚上，正要查清一号的身份。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 15.04,
-   "end": 17.99,
+   "start": 16.09,
+   "end": 19.03,
    "text": "当然，这些你现在一点印象都没有了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 18.04,
-   "end": 20.99,
+   "start": 19.27,
+   "end": 20.98,
    "text": "听着，孩子，他们一共有二十个人。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 21.04,
-   "end": 22.99,
+   "start": 21.03,
+   "end": 23.72,
    "text": "二十个阴谋者，躲在编号后面。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 23.04,
-   "end": 26.99,
+   "start": 23.77,
+   "end": 27.6,
    "text": "史蒂夫·罗兰上尉就是其中之一，也就是臭名昭著的十三号。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 27.04,
-   "end": 33.45,
+   "start": 27.65,
+   "end": 33.6,
    "text": "他刺杀了总统，可他的同伙出卖了他，还雇了猫鼬去杀他。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 33.5,
-   "end": 35.47,
+   "start": 33.65,
+   "end": 36.15,
    "text": "而现在，他真的死了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 35.52,
-   "end": 38.01,
+   "start": 36.29,
+   "end": 38.39,
    "text": "那我到底是谁？",
    "pos": "bottom",
    "kind": "dialogue"
@@ -297,8 +297,8 @@
  ],
  "cine06": [
   {
-   "start": 0.0,
-   "end": 3.95,
+   "start": 1.87,
+   "end": 5.23,
    "text": "该死，这玩意儿不行了，我们得降落。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -310,79 +310,72 @@
    "pos": "top"
   },
   {
-   "start": 6.35,
-   "end": 9.65,
+   "start": 8.33,
+   "end": 10.16,
    "text": "真够刺激的，将军。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 10.0,
-   "end": 11.95,
+   "start": 10.21,
+   "end": 12.89,
    "text": "不过，是不是该告诉我我是谁了？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 12.0,
-   "end": 14.95,
+   "start": 13.03,
+   "end": 15.33,
    "text": "将军！听到请回答！将军！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 15.0,
-   "end": 18.97,
+   "start": 16.29,
+   "end": 19.63,
    "text": "猫鼬带着手下来抓我了，他们什么都知道了！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 19.02,
-   "end": 22.95,
+   "start": 19.71,
+   "end": 23.18,
    "text": "听到了，金。待在屋里，我们会把你救出来。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 23.0,
-   "end": 24.97,
+   "start": 23.23,
+   "end": 25.42,
    "text": "这回我完了，将军，你听见了吗？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 25.02,
-   "end": 27.95,
+   "start": 25.47,
+   "end": 28.22,
    "text": "她这次又要把我们拖进什么烂摊子？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 28.0,
-   "end": 32.07,
+   "start": 28.27,
+   "end": 32.24,
    "text": "航向 270，凯洛尼湖离这儿只有几公里。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 32.12,
-   "end": 32.87,
+   "start": 32.29,
+   "end": 32.98,
    "text": "那是谁？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 32.92,
-   "end": 35.19,
+   "start": 33.03,
+   "end": 35.97,
    "text": "和我们一起办这个案子的特工",
-   "pos": "bottom",
-   "kind": "dialogue"
-  },
-  {
-   "start": 35.24,
-   "end": 40.83,
-   "text": "该死！找错木屋了！找不到目标！",
    "pos": "bottom",
    "kind": "dialogue"
   },
@@ -393,8 +386,15 @@
    "pos": "top"
   },
   {
-   "start": 40.88,
-   "end": 43.77,
+   "start": 38.31,
+   "end": 41.16,
+   "text": "该死！找错木屋了！找不到目标！",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 41.21,
+   "end": 44.15,
    "text": "继续找！猫鼬马上就到！",
    "pos": "bottom",
    "kind": "dialogue"
@@ -408,14 +408,14 @@
    "pos": "top"
   },
   {
-   "start": 3.8,
-   "end": 5.91,
+   "start": 4.77,
+   "end": 6.04,
    "text": "坐到方向盘后面，开车。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 5.96,
+   "start": 6.09,
    "end": 7.93,
    "text": "嘿，求你别伤害我。",
    "pos": "bottom",
@@ -423,56 +423,56 @@
   },
   {
    "start": 7.98,
-   "end": 9.93,
+   "end": 10.18,
    "text": "快开！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 9.98,
-   "end": 12.59,
+   "start": 11.19,
+   "end": 12.9,
    "text": "开这辆救护车你哪儿也去不了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 12.64,
-   "end": 13.93,
+   "start": 12.95,
+   "end": 14.16,
    "text": "我们在沙漠正中间",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 13.98,
-   "end": 15.17,
+   "start": 14.21,
+   "end": 15.38,
    "text": "方圆几英里什么都没有",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 15.22,
-   "end": 16.17,
+   "start": 15.43,
+   "end": 16.44,
    "text": "简直疯了",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 16.22,
-   "end": 18.05,
+   "start": 16.49,
+   "end": 18.39,
    "text": "他们会像宰狗一样宰了你",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 19.6,
-   "end": 21.55,
+   "start": 21.57,
+   "end": 22.77,
    "text": "小心！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 22.06,
-   "end": 23.97,
+   "start": 23.51,
+   "end": 24.71,
    "text": "不！",
    "pos": "bottom",
    "kind": "dialogue"
@@ -480,36 +480,36 @@
  ],
  "cine09": [
   {
-   "start": 0.84,
-   "end": 5.09,
+   "start": 1.01,
+   "end": 5.78,
    "text": "琼斯，总算出来了。我感觉在铁罐头里闷了三个月。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 5.14,
-   "end": 9.38,
+   "start": 5.83,
+   "end": 10.13,
    "text": "好了。咱们去墨西哥兜一圈怎么样，上尉？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 9.43,
-   "end": 12.69,
+   "start": 10.89,
+   "end": 13.08,
    "text": "嗯，在海滩上喝玛格丽特？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 12.74,
-   "end": 15.75,
+   "start": 13.13,
+   "end": 15.72,
    "text": "更像是游骑兵和红色贝雷帽。把裤腰带系紧了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 15.8,
-   "end": 17.29,
+   "start": 15.77,
+   "end": 16.97,
    "text": "我们要超音速了",
    "pos": "bottom",
    "kind": "dialogue"
@@ -521,63 +521,63 @@
    "pos": "top"
   },
   {
-   "start": 30.5,
-   "end": 37.97,
-   "text": "麦考尔上校掌管这个 SPADS 训练营，金怀疑他是阴谋集团的人。",
-   "pos": "bottom",
-   "kind": "dialogue"
-  },
-  {
    "start": 31.0,
    "end": 35.8,
    "text": "上午 7:00，SPADS 营地，卡拉维里塔斯岛，墨西哥",
    "pos": "top"
   },
   {
-   "start": 38.02,
+   "start": 32.79,
+   "end": 38.05,
+   "text": "麦考尔上校掌管这个 SPADS 训练营，金怀疑他是阴谋集团的人。",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 38.41,
    "end": 42.99,
    "text": "那地方可没几个文化人，多半是黑色行动的莽夫。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 43.04,
-   "end": 45.97,
+   "start": 43.55,
+   "end": 45.86,
    "text": "这说不定又是那个金发女人的骗局",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 46.02,
-   "end": 46.98,
+   "start": 45.91,
+   "end": 46.82,
    "text": "我相信她",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 47.03,
-   "end": 47.98,
+   "start": 46.87,
+   "end": 48.07,
    "text": "嗯哼",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 48.03,
-   "end": 49.97,
+   "start": 48.27,
+   "end": 49.94,
    "text": "你救了她一命，她转身就跑了",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 50.02,
-   "end": 51.0,
+   "start": 49.99,
+   "end": 50.94,
    "text": "吃醋了，少校？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 51.05,
-   "end": 53.34,
+   "start": 50.99,
+   "end": 52.75,
    "text": "少废话，快上船",
    "pos": "bottom",
    "kind": "dialogue"
@@ -592,8 +592,8 @@
  ],
  "cine11": [
   {
-   "start": 1.0,
-   "end": 3.35,
+   "start": 1.05,
+   "end": 4.45,
    "text": "下潜至 60 英尺，检查所有舱门。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -605,78 +605,78 @@
    "pos": "top"
   },
   {
-   "start": 11.0,
-   "end": 15.35,
+   "start": 11.17,
+   "end": 15.91,
    "text": "史蒂夫·罗兰，你因谋杀威廉·谢里丹被捕了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 26.6,
-   "end": 29.35,
+   "start": 27.71,
+   "end": 29.73,
    "text": "而现在，他真的死了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 37.5,
-   "end": 39.98,
+   "start": 37.53,
+   "end": 40.3,
    "text": "外科医生的手艺真是出色",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 40.03,
-   "end": 42.74,
+   "start": 40.35,
+   "end": 42.7,
    "text": "他们一见到史蒂夫的鬼魂，就会露出马脚。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 42.79,
-   "end": 43.58,
+   "start": 42.75,
+   "end": 43.72,
    "text": "我是谁？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 43.63,
-   "end": 46.19,
+   "start": 43.77,
+   "end": 46.65,
    "text": "弗莱！他叫杰森·弗莱！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 48.63,
-   "end": 52.12,
+   "start": 49.45,
+   "end": 52.63,
    "text": "我说了，十三号还活着！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 52.17,
-   "end": 55.26,
+   "start": 52.83,
+   "end": 55.65,
    "text": "他还活着？不可能！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 55.31,
-   "end": 59.01,
+   "start": 56.97,
+   "end": 59.06,
    "text": "各就各位，各就各位。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 59.24,
-   "end": 60.75,
+   "start": 59.11,
+   "end": 60.9,
    "text": "15 分钟后起航",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 60.8,
-   "end": 62.39,
+   "start": 60.95,
+   "end": 62.75,
    "text": "全员就位",
    "pos": "bottom",
    "kind": "dialogue"
@@ -684,8 +684,8 @@
  ],
  "cine12": [
   {
-   "start": 0.04,
-   "end": 6.36,
+   "start": 1.99,
+   "end": 7.07,
    "text": "史蒂夫·罗兰上尉伪造了自己的死亡，官方记录是执行任务时阵亡。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -697,8 +697,8 @@
    "pos": "top"
   },
   {
-   "start": 6.41,
-   "end": 10.96,
+   "start": 7.47,
+   "end": 11.32,
    "text": "这样一来，他就能刺杀总统，而不会有任何人怀疑他。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -710,8 +710,8 @@
    "pos": "top"
   },
   {
-   "start": 11.01,
-   "end": 14.1,
+   "start": 11.37,
+   "end": 14.85,
    "text": "可他没料到会被雇主卸磨杀驴",
    "pos": "bottom",
    "kind": "dialogue"
@@ -723,22 +723,22 @@
    "pos": "top"
   },
   {
-   "start": 14.15,
-   "end": 17.24,
+   "start": 15.29,
+   "end": 17.65,
    "text": "没错，被猫鼬杀了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 17.29,
-   "end": 20.92,
+   "start": 17.87,
+   "end": 21.65,
    "text": "可他不知怎么回到了妻子家里，死在了那儿。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 20.97,
-   "end": 26.07,
+   "start": 23.05,
+   "end": 26.39,
    "text": "找替身这个主意是金·罗兰想出来的",
    "pos": "bottom",
    "kind": "dialogue"
@@ -750,43 +750,43 @@
    "pos": "top"
   },
   {
-   "start": 30.05,
-   "end": 36.0,
+   "start": 30.91,
+   "end": 36.43,
    "text": "我安排这个人做了整容手术，让他长得像史蒂夫·罗兰。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 36.05,
-   "end": 39.99,
+   "start": 36.71,
+   "end": 40.79,
    "text": "诱饵效果奇佳，狼群都出洞了。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 41.52,
-   "end": 45.0,
+   "start": 40.97,
+   "end": 44.65,
    "text": "阿莫斯上校，这个人是无辜的。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 45.05,
-   "end": 48.99,
+   "start": 45.87,
+   "end": 49.29,
    "text": "我们早该互通情报了",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 49.04,
-   "end": 51.0,
+   "start": 49.59,
+   "end": 51.01,
    "text": "你怎么看？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 51.05,
-   "end": 55.35,
+   "start": 51.21,
+   "end": 55.87,
    "text": "他们在策划政变，将军。今晚他们有两个人碰头，我知道在哪儿。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -798,29 +798,29 @@
    "pos": "top"
   },
   {
-   "start": 60.05,
-   "end": 63.59,
+   "start": 60.51,
+   "end": 64.33,
    "text": "检查突击小组。掩护一组、二组，就位了吗？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 63.64,
-   "end": 65.65,
+   "start": 64.99,
+   "end": 66.41,
    "text": "一组就绪",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 65.7,
-   "end": 69.01,
+   "start": 66.63,
+   "end": 69.46,
    "text": "很好！突击小组已就位。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 69.06,
-   "end": 70.62,
+   "start": 69.51,
+   "end": 70.97,
    "text": "行动吧，弗莱",
    "pos": "bottom",
    "kind": "dialogue"
@@ -835,8 +835,8 @@
    "size": 18
   },
   {
-   "start": 2.0,
-   "end": 7.83,
+   "start": 2.45,
+   "end": 7.73,
    "text": "圣所的地址……他们的总部就在威拉德的庄园。逮到他们了！",
    "pos": "bottom",
    "kind": "dialogue"
@@ -862,78 +862,78 @@
    "pos": "top"
   },
   {
-   "start": 21.08,
-   "end": 23.05,
+   "start": 21.75,
+   "end": 23.27,
    "text": "华特·谢里丹参议员？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 23.1,
-   "end": 25.8,
+   "start": 23.75,
+   "end": 25.1,
    "text": "卡林顿把一切都告诉我了",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 25.85,
-   "end": 27.95,
+   "start": 25.15,
+   "end": 28.31,
    "text": "我想帮你们抓住杀害我哥哥的凶手",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 28.34,
-   "end": 33.57,
+   "start": 28.83,
+   "end": 34.38,
    "text": "阴谋集团有二十个首脑，个个身居要职。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 33.62,
-   "end": 40.31,
+   "start": 34.43,
+   "end": 40.52,
    "text": "他们的目标是废除我国的民主，建立极权统治。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 40.36,
-   "end": 42.03,
+   "start": 40.57,
+   "end": 42.73,
    "text": "这是个骇人的计划",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 42.08,
-   "end": 47.89,
+   "start": 43.17,
+   "end": 47.88,
    "text": "他们打算在明天的战争演习中夺取全国的战略网络。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 47.94,
-   "end": 50.03,
+   "start": 47.93,
+   "end": 50.37,
    "text": "控制中心就在 SSH1",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 50.08,
-   "end": 53.07,
+   "start": 50.91,
+   "end": 53.58,
    "text": "我随时都能进去",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 53.12,
-   "end": 54.91,
+   "start": 53.63,
+   "end": 54.92,
    "text": "在那里就能找到一号",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 54.96,
-   "end": 60.78,
+   "start": 54.97,
+   "end": 60.63,
    "text": "我跟你们一起去。之后，将军，我们接着把没聊完的话聊完。",
    "pos": "bottom",
    "kind": "dialogue"
@@ -959,78 +959,78 @@
    "pos": "top"
   },
   {
-   "start": 30.05,
-   "end": 34.16,
+   "start": 30.43,
+   "end": 34.46,
    "text": "我们都感受到了当选总统华特·谢里丹演讲中的激情。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 34.21,
-   "end": 38.8,
+   "start": 34.51,
+   "end": 39.38,
    "text": "我不太确定，不过沃利好像正要接受我们的采访。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 38.85,
-   "end": 40.46,
+   "start": 39.43,
+   "end": 41.23,
    "text": "现在把画面交还给演播室",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 40.51,
-   "end": 44.48,
+   "start": 42.05,
+   "end": 44.74,
    "text": "以上是 CDN 新闻记者温迪·麦吉尔的报道",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 44.53,
-   "end": 45.68,
+   "start": 44.79,
+   "end": 46.18,
    "text": "有消息随时告诉我们，温迪。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 45.73,
-   "end": 49.2,
+   "start": 46.23,
+   "end": 49.56,
    "text": "别跟我说你对我的过去一无所知，将军。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 49.25,
-   "end": 52.23,
+   "start": 49.61,
+   "end": 52.46,
    "text": "孩子，我招你进来那天，可没问过你的履历。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 52.28,
-   "end": 56.28,
+   "start": 52.51,
+   "end": 56.96,
    "text": "我挑人向来只看本事，而你是最拔尖的。",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 56.33,
-   "end": 58.57,
+   "start": 57.01,
+   "end": 58.85,
    "text": "嗯，那琼斯呢？",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 58.91,
-   "end": 61.04,
+   "start": 59.03,
+   "end": 61.56,
    "text": "你一向欣赏她守口如瓶",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 61.09,
-   "end": 62.96,
+   "start": 61.61,
+   "end": 63.65,
    "text": "嘿，她也受到邀请了",
    "pos": "bottom",
    "kind": "dialogue"
@@ -1043,8 +1043,8 @@
    "size": 18
   },
   {
-   "start": 63.01,
-   "end": 65.49,
+   "start": 63.91,
+   "end": 65.87,
    "text": "也许她会知道些什么",
    "pos": "bottom",
    "kind": "dialogue"
@@ -1052,50 +1052,50 @@
  ],
  "cine07": [
   {
-   "start": 8.6,
-   "end": 10.6,
+   "start": 9.71,
+   "end": 10.5,
    "text": "他在这儿！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 10.65,
-   "end": 11.55,
+   "start": 10.55,
+   "end": 11.93,
    "text": "别杀他！",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 11.6,
-   "end": 15.85,
+   "start": 13.05,
+   "end": 15.91,
    "text": "我另有打算",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 17.4,
-   "end": 19.64,
+   "start": 17.71,
+   "end": 18.95,
    "text": "夜深的时候……",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 19.69,
-   "end": 22.14,
+   "start": 19.33,
+   "end": 21.94,
    "text": "……医生，那些声音告诉我……",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 22.19,
-   "end": 24.11,
+   "start": 21.99,
+   "end": 24.17,
    "text": "……那只是情报",
    "pos": "bottom",
    "kind": "dialogue"
   },
   {
-   "start": 24.16,
-   "end": 26.85,
+   "start": 24.25,
+   "end": 26.57,
    "text": "C 区需要护工",
    "pos": "bottom",
    "kind": "dialogue"
