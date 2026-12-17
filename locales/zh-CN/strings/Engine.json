@@ -248,7 +248,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "ef6f4780e27152beb0b2da5a8412579cedacb10014e8dc6799e157150d2ca4b2",
-  "target": "荣誉？你在说什么？@小心！有狙击手！@牛仔已经不如从前了……",
+  "target": "荣誉？你在说什么？@小心！有狙击手！@现在的牛仔真是大不如前了……",
   "text_role": "dialogue"
  },
  "Engine.int:EndMsgMap:CTF_temple#0": {
@@ -455,7 +455,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "4125a78d66d5e602760273422f1e5aecaa3a1ec84450420c40f38861a451d4f3",
-  "target": "好，我回总部去。@就是这个，大鱼在这儿！@我们要把他们全部定罪！从二十号到一号！",
+  "target": "好，我回总部去。@就是这个大宝贝！@我们要把他们全部定罪！从二十号到一号！",
   "text_role": "dialogue"
  },
  "Engine.int:EndMsgMap:PRock01a#0": {
@@ -599,7 +599,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "fd047d00fcbfdfd952e68d52e1d3c56c729d13e7a0a8c3cfc5dc5a44dcc807c3",
-  "target": "加尔布雷恩总统相信模拟战争状态……",
+  "target": "加尔布雷恩总统以为这只是一场模拟战争……",
   "text_role": "dialogue"
  },
  "Engine.int:EndMsgMap:SSH101a#0": {

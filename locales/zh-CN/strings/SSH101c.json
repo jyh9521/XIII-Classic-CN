@@ -221,7 +221,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "5d98f74aa082b15e8ce0371e36f86c2bd08754378b38fcd1d05db19eec0d0544",
-  "target": "我们脚底下有两千万吨当量的炸弹随时会爆炸！",
+  "target": "我们脚底下有二十亿吨当量的炸弹随时会爆炸！",
   "text_role": "dialogue"
  },
  "SSH101c.int:DialogueManager11:Speakers#0/Sentences.0": {
@@ -581,7 +581,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "5d98f74aa082b15e8ce0371e36f86c2bd08754378b38fcd1d05db19eec0d0544",
-  "target": "我们脚底下有两千万吨当量的炸弹随时会爆炸！",
+  "target": "我们脚底下有二十亿吨当量的炸弹随时会爆炸！",
   "text_role": "dialogue"
  },
  "SSH101c.int:DialogueManager6:Speakers#0/Sentences.9": {

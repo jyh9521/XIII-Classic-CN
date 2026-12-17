@@ -527,7 +527,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "17372fc6a721b4fdf5d5d055a2cbd9903c39df9c6b313d6c5e42604fca104b54",
-  "target": "RT 新闻，布里奇特·柯蒂斯报道。下面回到排行榜，为您播放李布莱恩的最新单曲。",
+  "target": "RT 新闻，布里奇特·柯蒂斯报道。下面回到排行榜，为您播放布莱恩·李的最新单曲。",
   "text_role": "dialogue"
  },
  "Toits01.int:DialogueManager9:Speakers#0/Sentences.3": {
@@ -608,7 +608,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "606a15d48434a50250d06f3bf52400a2d87851033bc5f5268bbeb7a7b1401d21",
-  "target": "你失去了保护对象",
+  "target": "你失去了你的保镖",
   "text_role": "other"
  },
  "Toits01.int:Toits0:Objectif#0/GoalText.0": {

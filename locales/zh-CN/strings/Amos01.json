@@ -383,7 +383,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "45350b0cbd538b01d5d06af6df4d5c73ab7235c784a4c5543ffa1b66afd4eb95",
-  "target": "不！别开枪！",
+  "target": "这些家伙到底是什么人？",
   "text_role": "dialogue"
  },
  "Amos01.int:DialogueManager6:Speakers#0/Sentences.0": {
@@ -419,7 +419,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e",
-  "target": "阿莫斯 第二检查点",
+  "target": "嗯？",
   "text_role": "dialogue"
  },
  "Amos01.int:DialogueManager7:Speakers#0/Sentences.2": {
@@ -428,7 +428,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "d84d1c266529dbc41c2acb957a28ae3321fec9e0e2b29dc04b69f609595ca6c2",
-  "target": "嗯？",
+  "target": "不！别开枪！",
   "text_role": "dialogue"
  },
  "Amos01.int:DialogueManager8:Speakers#0/Sentences.0": {
@@ -563,7 +563,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "fc67648581f48099f7e694605408cae5bcc640c75a93f82efb9eb1d09e34d59b",
-  "target": "这些家伙到底是什么人？",
+  "target": "阿莫斯 第二检查点",
   "text_role": "other"
  },
  "Amos01.int:XIIISaveGameTrigger2:SaveDescription#0": {
