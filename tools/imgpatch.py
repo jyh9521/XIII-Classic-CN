@@ -850,9 +850,16 @@ def patch(orig_dirs, dist, hd_dir=None):
     count = 0
     losses = []
     only = [q for q in os.environ.get('IMGPATCH_ONLY', '').split(',') if q]
+    # IMGPATCH_TEX=Package/Texture,...: redraw only these groups and keep every
+    # other texture as it already is in the written package
+    only_tex = [q for q in os.environ.get('IMGPATCH_TEX', '').split(',') if q]
     for pname, groups in sorted(by_pkg.items()):
         if only and pname not in only:
             continue
+        if only_tex:
+            groups = [g for g in groups if f"{pname}/{g['tiles'][0][0]}" in only_tex]
+            if not groups:
+                continue
         src = find_package(orig_dirs, pname)
         lo_pkg = Package(str(src))
         lo_index = {lo_pkg.full_name(i + 1): i for i in textures.textures(lo_pkg)}
@@ -860,6 +867,11 @@ def patch(orig_dirs, dist, hd_dir=None):
         # the high-resolution package, when there is one, is the base that is written
         pkg = Package(str(hd)) if hd else lo_pkg
         data = bytearray(pkg.data)
+        if only_tex:
+            prev = out_dir / f'{pname}.utx'
+            if not prev.exists() or prev.stat().st_size != len(pkg.data):
+                raise SystemExit(f'{pname}.utx: no earlier written package to update; redraw the whole package')
+            data = bytearray(prev.read_bytes())
         index = {pkg.full_name(i + 1): i for i in textures.textures(pkg)}
         expected = {}
         for g in groups:
