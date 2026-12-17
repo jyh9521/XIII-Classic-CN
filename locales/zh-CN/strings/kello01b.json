@@ -212,7 +212,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "03b841388ad03233aed13bb72d8c393ecc6b5ae8b9ffde0f7fa5c03ae31e0338",
-  "target": "来，看看……",
+  "target": "来，你看……",
   "text_role": "dialogue"
  },
  "kello01b.int:DialogueManager1:Speakers#0/Sentences.5": {

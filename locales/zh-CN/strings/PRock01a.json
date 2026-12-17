@@ -122,7 +122,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "1c5eba55efba759a997cf6b7cc905ce613e33332241fd1e33664d6a54e23d630",
-  "target": "是，长官，上校！",
+  "target": "是，上校！",
   "text_role": "dialogue"
  },
  "PRock01a.int:DialogueManager0:Speakers#0/Sentences.4": {
@@ -248,7 +248,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "e1e1fe3450383a3c86d80012ad6395f5a10506ee18c6c059c28ae29f4fc37936",
-  "target": "过来，小子！过来，小子！",
+  "target": "过来，乖狗狗！过来！",
   "text_role": "dialogue"
  },
  "PRock01a.int:DialogueManager14:Speakers#0/Sentences.0": {

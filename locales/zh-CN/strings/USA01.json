@@ -50,7 +50,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "1c5eba55efba759a997cf6b7cc905ce613e33332241fd1e33664d6a54e23d630",
-  "target": "是，长官，上校！",
+  "target": "是，上校！",
   "text_role": "dialogue"
  },
  "USA01.int:DialogueManager1:Speakers#0/Sentences.0": {

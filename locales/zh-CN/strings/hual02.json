@@ -311,7 +311,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "75745792ebaf386ad26d264a838086631d52cb412a21b00f8d26913b68b831af",
-  "target": "这是你的高频发报机。",
+  "target": "给，你的高频发报机。",
   "text_role": "dialogue"
  },
  "hual02.int:DialogueManager5:Speakers#0/Sentences.15": {
