@@ -1,4 +1,4 @@
-﻿《XIII - Classic》（杀手13）简体中文汉化补丁
+﻿《XIII - Classic》简体中文汉化补丁
 
 本补丁基于 XIII: Mongoose Fix（https://github.com/TGP482/XIII-MongooseFix，MIT 许可）制作，中文显示作为它的一个模块实现，补丁内已附带该插件。
 
