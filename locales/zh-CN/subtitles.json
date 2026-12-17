@@ -224,14 +224,35 @@
    "text": "FBI 特别探员"
   },
   {
+   "start": 7.72,
+   "end": 13.31,
+   "text": "失忆，是吧？这倒确实是最好的辩护。",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
    "start": 12.9,
    "end": 17.0,
    "text": "警察局　史蒂夫·罗兰\n编号 B-26-04-67　档案 452-WF-47000261\nFBI WWFO　03-10-21"
   },
   {
+   "start": 13.36,
+   "end": 18.63,
+   "text": "你有权保持沉默。你所说的一切都可能在法庭上作为对你不利的证据。",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
    "start": 17.0,
    "end": 19.8,
    "text": "纽约警察局犯罪报告　01年10月28日 17:30\n名：史蒂夫　姓：罗兰\n人种：白人　性别：男　年龄：36\n出生日期：67年4月26日　罪名：谋杀"
+  },
+  {
+   "start": 18.68,
+   "end": 21.69,
+   "text": "什么都不记得了，请律师又有什么用？",
+   "pos": "bottom",
+   "kind": "dialogue"
   },
   {
    "start": 19.8,
@@ -247,9 +268,37 @@
  ],
  "cine03": [
   {
+   "start": 5.12,
+   "end": 7.33,
+   "text": "开这架飞机可飞不了多远。",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 11.78,
+   "end": 15.87,
+   "text": "好，到了。翡翠基地，十二点方向。",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
    "start": 13.8,
    "end": 17.8,
    "text": "06:00\n军事基地　翡翠"
+  },
+  {
+   "start": 17.9,
+   "end": 19.77,
+   "text": "你经常“借”武装直升机吗？",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 19.82,
+   "end": 21.43,
+   "text": "你是真的什么都不记得了，是吧？",
+   "pos": "bottom",
+   "kind": "dialogue"
   }
  ],
  "cine04": [
@@ -264,6 +313,27 @@
    "text": "（哈哈！）",
    "pos": "top",
    "size": 20
+  },
+  {
+   "start": 20.46,
+   "end": 22.79,
+   "text": "喂，这该死的缆车到底还能不能动了？",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 22.84,
+   "end": 25.61,
+   "text": "能啊，等你找到那该死的保险丝就行！",
+   "pos": "bottom",
+   "kind": "dialogue"
+  },
+  {
+   "start": 26.16,
+   "end": 29.45,
+   "text": "那帮蠢货到现在都没想出办法修好这个缆车站。",
+   "pos": "bottom",
+   "kind": "dialogue"
   }
  ],
  "cine05": [
