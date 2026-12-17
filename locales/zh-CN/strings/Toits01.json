@@ -41,7 +41,7 @@
   "review": "draft",
   "review_source_sha256": null,
   "source_sha256": "e989797e44443051387be3b695ca0a7b5ea2a7ef8f94718f7e709f52ed7886a3",
-  "target": "我在等一个线人的电话，他知道卡林顿被关在哪儿。",
+  "target": "我在等一个线人跟我联络，他知道卡林顿被关在哪儿。",
   "text_role": "dialogue"
  },
  "Toits01.int:DialogueManager0:Speakers#0/Sentences.12": {
