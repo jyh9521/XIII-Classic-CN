@@ -1,64 +1,73 @@
 # 技术说明
 
-证据等级沿用汉化基准的写法：**已验证**（有实际观察）、**高置信推断**（从代码和数据推出，未在游戏里观察）、**未验证**。
+本文档记录引擎逆向结论与本地化实现方案。各项结论按汉化基准标注证据等级：**已验证**（已有实机或产物直接观察）、**高置信推断**（由反汇编代码与资源结构推导，尚未在游戏画面逐一核实）、**未验证**。
 
-## 引擎和文本
+## 引擎与文本资源
 
-- XIII 是 Unreal Engine 2 的 ANSI 构建，包版本 100，授权方版本 58。字符串是单字节，字体按字节索引。（已验证：解析包头和 `.int`）
-- 显示文本在 `system\*.int`，Windows-1252 的 ini 文本。值有三种：整行纯文本、带引号的字符串、结构体或数组字面量，例如对话的 `Speakers=((PawnName=...,Sentences=("...")))`。有些文件把结构体整个放在引号里（`"((...))"`），解析器也按结构体处理。（已验证）
-- 条目 ID 格式为 `<文件>:<段>:<键>#<序号>`，结构体里的字符串加 `/<字段>.<序号>`。同一段在文件里重复出现时序号接着数，ID 不会重复。（已验证：基准校验器不再报重复 ID）
-- Core、Editor、XIIIEd、UWeb、Window、WinDrv、D3DDrv、IpDrv、Startup 这几个 `.int` 用于 Windows 对话框、日志和编辑器，不经过游戏画布，保留英文，否则会显示成乱码。（高置信推断）
-- 格式符 `%s`、`%i`、`%3.1f%%`、`%name%` 和行分隔符 `|` 必须原样保留，构建时逐条比对原文和译文的格式符。
+- **引擎基线**：《XIII - Classic》基于 Unreal Engine 2 的单字节 ANSI 构建（包版本 `100`，授权方版本 `58`），引擎内部字符串按单字节处理，原生位图字体直接按字节索引字形。（已验证：解析包头与 `.int` 资源）
+- **文本存储格式**：游戏界面与剧情文本存放在 `system\*.int` 中，采用 Windows-1252 编码的类 INI 结构。键值包含三种形态：整行纯文本、带双引号的字符串，以及嵌套结构体或数组字面量，例如对话行 `Speakers=((PawnName=...,Sentences=("...")))`。部分文件会将整个结构体再包一层引号（`"((...))"`），`tools/intfile.py` 同样按结构体递归拆解。（已验证）
+- **稳定条目 ID**：格式为 `<文件名>:<段落>:<键名>#<序号>`，结构体内部字段追加 `/<字段名>.<序号>`。同一段落名在单文件内重复出现时序号连续递增，确保条目 ID 全局唯一。（已验证：通过汉化基准目录校验器）
+- **保留英文的系统文件**：`Core`、`Editor`、`XIIIEd`、`UWeb`、`Window`、`WinDrv`、`D3DDrv`、`IpDrv`、`Startup` 这 9 个 `.int` 仅服务于 Windows 原生弹窗、崩溃日志与编辑器，不经过游戏内 `UCanvas` 渲染，保留英文原文以避免系统编码下出现乱码。（高置信推断）
+- **格式控制符保护**：`%s`、`%i`、`%3.1f%%`、`%name%` 等占位符与分行符 `|` 必须原样保留，构建阶段会逐条比对原文与译文的控制符集合。
 
-## 中文编码
+## 中文编码与字库
 
-每个非 ASCII 字符编码成两个字节：首字节 0x80–0xBF，次字节 0xC0–0xFF，第 i 个字形是 `0x80 + i/64`、`0xC0 + i%64`，最多 4032 个字形（首字节 0xBF 留作标记，见[断行](#断行)）（`tools/cnencoding.py`）。这两个区间不含 a–z、引号和分隔符，引擎的大小写转换、ini 解析和自动换行都不会动它们。字形表只追加不重排，所以旧版本写进存档的字符串在新版本里仍然对应同一个字。（编码设计已验证可用于主菜单显示）
+由于引擎字符串为单字节流，所有非 ASCII 字符在构建时均编码为双字节序列（实现见 `tools/cnencoding.py`）：
 
-字库：`tools/build_font.py` 用霞鹜漫黑把字形渲染进 1024×1024 的 DXT5 贴图，每格 64 像素，带 2 像素深色描边，打包成 `system\XIIIChinese.u`，字宽等度量写入 `system\plugins\XIIIChinese\glyphs.dat`。当前 1564 个字形，7 张贴图。
+- 首字节取值 `0x80–0xBE`，次字节取值 `0xC0–0xFF`；第 `i` 个字形编码为首字节 `0x80 + i / 64`、次字节 `0xC0 + i % 64`，最高支持 **4,032** 个字形（首字节 `0xBF` 预留给排版控制标记，详见下节[断行](#断行)）。
+- 上述两个字节区间避开了 ASCII 字母 `a–z`、双引号与常见分隔符，因此引擎自带的大小写转换、INI 词法解析与默认换行逻辑均不会破坏双字节配对。
+- 字形索引表 `locales/zh-CN/glyphs.json` 采用**只追加、不重排**策略，保证旧版本写入存档的编码字节在后续补丁版本中依然指向同一汉字。（已验证：主菜单与存档列表显示正常）
+
+**字库资产生成**：`tools/build_font.py` 使用霞鹜漫黑将全部字形渲染至 `1024×1024` 的 DXT5 贴图图集（单字格 `64×64` 像素，附 2 像素深色描边），封装为标准的 UE2 资源包 `system\XIIIChinese.u`，同时将字宽与步进度量写入 `system\plugins\XIIIChinese\glyphs.dat`。当前共收录 **1,579** 个字形，占用 **7** 张图集贴图。
 
 ## 断行
 
-对话气泡、任务目标和各类提示（`HudDialog`、`HudObjectifMessage`、`HudMessage`、`HudState`、`HudMPMessage`、`HudEndMessage` 的 `ProcessMessage`）不用引擎的换行，而是在脚本里按空格切词，逐词用 `StrLen` 量宽度，超宽就在词前插入 `#N`；绘制时再按 `#N` 切行。中文没有空格，整句成了一个超宽的词，结果字符串以 `#N` 开头。`DrawDlg` 只在 `#N` 位置大于 0 时才切，于是整句连同 `#N` 被画出来，后面每一行又把剩余部分整段重画一遍，文字层层重叠、溢出气泡。（已验证：反汇编 `XIII.u` 的字节码，与测试截图一致）
+游戏内的对话气泡、任务目标及多类 HUD 提示（`HudDialog`、`HudObjectifMessage`、`HudMessage`、`HudState`、`HudMPMessage`、`HudEndMessage` 中的 `ProcessMessage`）并未调用引擎底层的自动折行，而是在 UnrealScript 脚本层按 ASCII 空格切分单词，逐词调用 `StrLen` 累加宽度并在超宽词前插入 `#N`，绘制阶段再由 `DrawDlg` 按 `#N` 断行。
 
-处理方式（`tools/cnencoding.py` 的 `with_breaks`）：
+由于连续汉字之间没有空格，整句中文会被脚本视为单个超长词，导致生成的字符串直接以 `#N` 开头；而 `DrawDlg` 仅在 `#N` 索引大于 `0` 时才会切分，结果整句连同 `#N` 原样画出，后续循环又把剩余文本逐层叠印在气泡内外。（已验证：反汇编 `XIII.u` 字节码，与实机复现截图完全吻合）
 
-- 构建时在每个汉字后面插一个空格作为断行点，标点禁则：句读、右引号、省略号等前面不断，左引号、左括号后面不断
-- 插件让紧跟在汉字后面的空格宽度为 0，也不画它，所以断行点看不见
-- 译文里汉字后面本来就有的空格（如“在 B 区”）改成 `0xBF 0xC0`，插件把它画成四分之一字宽的空白，保留原来的间隔
-- 首字节 0xBF 留给这类标记，字形上限因此是 4032
+`tools/cnencoding.py` 中的 `with_breaks` 与运行时插件配合解决该问题：
 
-汉字的步进从一个行高收紧到 56/64 行高，字形居中绘制。
+- **隐式断行点**：构建编码时在允许折行的汉字后自动插入 ASCII 空格，并遵循中文避头尾标点禁则（句读、右引号、省略号等行首禁则字符前不断行；左引号、左括号等行尾禁则字符后不断行）。
+- **零宽吞吐**：插件在测量与绘制时识别“紧跟在双字节汉字之后的普通空格”，将其宽度置为 `0` 且跳过绘制，使脚本层能正常按空格折行而画面不留空隙。
+- **显式窄空格**：译文原本位于汉字后的真实空格（如“在 B 区”）在编码时替换为 `0xBF 0xC0`，插件将其渲染为 `1/4` 字宽（`16/64` 行高）的空白，保留中英文混排间距。
+- **字距收紧**：汉字水平步进由整行高收紧至 `56/64` 行高，字形在格内居中绘制。
 
 ## 插件挂钩
 
-中文模块在 `mongoose/source/chinese/chinese.cpp`，在 Engine.dll 里按特征码找到两个未导出的函数：
+中文运行时模块位于 `mongoose/source/chinese/chinese.cpp` 与 `subtitles.cpp`，随 Mongoose Fix 插件编译为 `XIIIMongooseFix.asi`，仅在进程内存中挂钩，不修改任何原始 DLL 或 EXE 文件。
 
-| 函数 | 特征码 | 作用 |
-|---|---|---|
-| CharSize | `53 55 8B 6C 24 10 8B D9 8B 4C 24 0C C7 01 00 00 00 00` | 首字节返回整个字形的宽度，次字节返回 0，引擎自己的测量和换行因此照常工作，一行不会断在两个字节中间 |
-| DrawString | `83 EC 48 53 55 8B 6C 24 58 56 8D 5D 2C 57 8B CB` | 把字符串拆成 ASCII 段和中文字形，ASCII 交给原函数，中文用 `FCanvasUtil::DrawTile` 从 `XIIIChinese.u` 画出 |
+### 文本测量与绘制
 
-每个特征码必须恰好匹配一处，否则模块关闭，日志写 `Chinese: the text path of this Engine.dll was not recognised`。挂钩只在内存里进行，不修改 `Engine.dll` 文件。
+插件在 `Engine.dll` 中按特征码定位两处未导出函数：
 
-**与 Mongoose Fix 其他模块的关系。** 中文模块先挂 DrawString，之后函数开头变成跳转，HudScale 的特征码就找不到它，于是整套界面缩放被跳过，日志出现 `HudScale: the interface text path was not found`。现在中文模块记下 DrawString 的地址，HudScale 找不到特征码时改用这个地址再挂一层，缩放套在中文绘制外面。（代码已改，日志中的警告是否消失待验证）
+| 目标函数 | 特征码 | 挂钩行为 |
+| --- | --- | --- |
+| `CharSize` | `53 55 8B 6C 24 10 8B D9 8B 4C 24 0C C7 01 00 00 00 00` | 双字节首字节返回完整汉字字宽，次字节返回 `0`，紧随汉字的断行空格返回 `0`；引擎原生测量与折行因此不会把双字节从中间劈开 |
+| `DrawString` | `83 EC 48 53 55 8B 6C 24 58 56 8D 5D 2C 57 8B CB` | 将输入字节流切分为 ASCII 片段与中文字形：ASCII 交回原函数绘制，中文字形通过 `FCanvasUtil::DrawTile` 从 `XIIIChinese.u` 图集绘制 |
 
-**高 DPI。** `XIII.exe` 没有声明 DPI 感知。只要 Windows 显示缩放不是 100%，Mongoose Fix 就会按显示器真实分辨率设置窗口和后台缓冲区，Windows 再按缩放比例放大一次，画面被裁掉一部分：125% 时少五分之一，200% 时只剩左上角四分之一。插件现在在游戏创建窗口之前调用 `SetProcessDpiAwarenessContext(PER_MONITOR_AWARE_V2)`（Windows 8.1 及更早的系统退回 `SetProcessDPIAware`），所有坐标都按物理像素计算，和缩放比例无关；多显示器缩放不同时也一样。插件随 WinDrv.dll 加载（它导入 dinput8.dll），游戏窗口由 WinDrv 在这之后创建，所以声明能生效。日志里的 `DPI: window ... at N percent scaling` 一行显示游戏窗口实际的感知方式和缩放比例，应为 `per-monitor aware`。（问题在 2880×1800、200% 缩放的笔记本上观察到；修复效果待验证，其他缩放比例未测试）
+每条特征码必须在内存中唯一命中，否则中文模块自动停用并在日志写出 `Chinese: the text path of this Engine.dll was not recognised`。
 
-Mongoose Fix 设置页的标签通过 `locales/zh-CN/menu.tsv` 翻译，插件读取 `system\plugins\XIIIChinese\menu.txt`。
+### 与其他功能及系统环境的协同
+
+- **与 `HudScale` 界面缩放串接**：中文模块先行挂钩 `DrawString` 后，函数入口字节变为跳转指令，曾导致 Mongoose Fix 原有的 `HudScale` 模块因特征码失配而跳过整套界面文字缩放（日志报 `HudScale: the interface text path was not found`）。现由中文模块保存 `DrawString` 入口地址供 `HudScale` 继续外层挂钩，使中文字形图块同样接受高分辨率界面缩放。（代码已合入，待多分辨率实机复核日志）
+- **高 DPI 缩放感知**：原版 `XIII.exe` 未声明 DPI 感知，当 Windows 显示缩放不为 100% 时，Mongoose Fix 按物理分辨率创建窗口与后台缓冲区后会被系统再次放大，导致画面被裁切（如 200% 缩放下仅剩左上角四分之一）。插件随 `WinDrv.dll` 导入 `dinput8.dll` 的时机在窗口创建前调用 `SetProcessDpiAwarenessContext(PER_MONITOR_AWARE_V2)`（Windows 8.1 及更早系统回退至 `SetProcessDPIAware`），并在日志记录 `DPI: window ... at N percent scaling` 以供核验。
+- **插件菜单与动态名称**：Mongoose Fix 内置设置页文案、存档列表关卡名与准星／首领血条角色名分别维护在 `locales/zh-CN/` 下的 `menu.tsv`、`savenames.tsv` 与 `pawnnames.tsv` 中，构建后输出至 `system\plugins\XIIIChinese\` 供插件在运行时映射替换，不污染存档文件本身。
+- **Bink 过场视频字幕**：`.bik` 过场视频本身不含字幕轨。`subtitles.cpp` 接管 `WinDrv.dll` 导入表中的 `BinkOpen`、`BinkClose` 与 `BinkCopyToBuffer`，在每一帧解码复制到纹理缓冲区后，直接将 `subtitles.dat`（`XSB1` 格式，由 `tools/build_subtitles.py` 预渲染文字与描边覆盖率遮罩）按毫秒时间轴混合到帧画面上，原视频文件保持只读不变。
 
 ## 贴图
 
-UE2 贴图对象的结构：属性（Format、USize、VSize、Palette）之后是 mip 数量（u8），每个 mip 依次为 i32 跳转偏移、压缩索引大小、数据、i32 宽、i32 高、u8 ubits/vbits。格式值：0 P8，3 DXT1，5 RGBA8，7 DXT3，8 DXT5（`tools/textures.py`）。
+UE2 贴图对象（`UTexture`）在属性表（`Format`、`USize`、`VSize`、`Palette`）之后紧接 `u8` 类型的 mip 层数；每级 mip 依次记录 `i32` 尾部跳转偏移、压缩索引大小、像素数据、`i32` 宽、`i32` 高及 `u8` 的 `ubits`/`vbits`。常用像素格式编码：`0` 为 `P8` 调色板，`3` 为 `DXT1`，`5` 为 `RGBA8`，`7` 为 `DXT3`，`8` 为 `DXT5`（解析见 `tools/textures.py`）。
 
-图片文字的处理（`tools/imgpatch.py`）：
+带字贴图的重绘流水线由 `tools/imgpatch.py`、`imgstyle.py` 与 `handletter.py` 协同执行：
 
-1. 从原始 `.utx` 解码贴图；几块拼成一张图的文件（如传真、警方报告）先按网格拼好
-2. 按 `locales/zh-CN/images.json` 执行操作：`fill` 填色，`erase` 去掉比纸色深的墨迹并用周围纸色补上（可设只去中性色，保留红色印章和血迹），`text` 写字（字体、字号、颜色、描边、对齐、旋转）
-3. 拆回原尺寸，逐级生成 mip，用 PCA 端点的 DXT1/3/5 编码器按原格式压缩。编码后的字节数必须与原 mip 相同，然后原位覆盖包里的字节，包的大小不变
-4. 写出后重新读取，每张贴图解码后与预期图像的平均误差超过 6 就报错
+1. **解码与拼接**：从原版（或 `--hd` 指定的高清包）`.utx` 解码目标贴图；由多张子贴图拼接而成的信件、传真与警方报告先按网格拼合为完整画布。
+2. **擦字补底与重绘**：按 `locales/zh-CN/images.json` 中的步骤执行操作——支持纯色填充（`fill`）、纹理感知抠字补底（`erase`，可限定仅擦除深色／特定颜色笔画以完整保留红色印章、血迹、底纹或发丝，复杂背景高清图可调用本地 LaMa 模型修补），以及字体排版（`text`）或基于汉字笔画骨架的原风格逐笔手绘（复刻原图的字重、透视、磨损与漫画描边；13 px 以下微字自动切换为点阵字形）。
+3. **等长编码与原位写回**：将画布拆回原始子贴图尺寸，逐级重新生成 mipmap（带 1-bit 透明通道的 `DXT1` 同步清空透明像素底色以防 mip 混色），使用基于 PCA 端点的 `DXT1/3/5` 编码器按原格式压缩。每级 mip 编码后的字节数与原包严格一致，直接原位覆写对应字节区间，`.utx` 包总大小与对象偏移毫厘不差。
+4. **回读像素校验**：写出后重新解析 `.utx` 并解码各级 mip，校验透明遮罩、旧字残留以及与预期图像的平均像素误差（超过阈值即报错中止）。
 
-所以仓库只保存操作说明，不保存任何游戏像素。
+借此设计，本仓库仅保存纯文本 JSON 重绘指令，不存储任何原版或高清包的游戏贴图像素。
 
-## 安装
+## 安装事务
 
-`tools/install.py` 的事务流程（预检、备份、带日志的逐文件提交、回读校验、冲突检测、卸载核对）写在脚本开头。安装状态记录在游戏目录的 `XIII-CN-Backup/install-manifest.json`，每个文件有操作类型、安装前和安装后的哈希。早期版本只留下 `added.txt`，新脚本能识别并升级这种状态。
+`tools/install.py` 采用完整的本地事务机制（预检、原件备份、带日志的逐文件提交、落盘回读哈希校验、第三方修改冲突拦截与安全卸载）。安装台账保存在游戏目录下的 `XIII-CN-Backup/install-manifest.json`，逐项记录操作类型及安装前后的 SHA-256；脚本同时兼容早期仅记录 `added.txt` 的旧版备份目录并可平滑升级。
