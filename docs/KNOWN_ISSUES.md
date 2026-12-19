@@ -39,11 +39,11 @@
 
 ## XCN-9 第六感脚步声“嗒”不显示
 
-- **状态**：`fix_pending_verification` · **严重程度**：`high`
+- **状态**：`verified`（4K 实机已能看到脚步标记） · **严重程度**：`high`
 - **归因**：`upstream`（Mongoose Fix 的 `HudScale`，见上游 [issue 9](https://github.com/TGP482/XIII-MongooseFix/issues/9)），与重绘贴图无关 · **置信度**：`verified`（脚本字节码与 `Engine.dll` 反汇编一致）
 - **现象**：站定不动时，敌人脚步处应出现的“嗒”（原文 `TAP`）看不到；分辨率越高越明显
 - **原因**：脚步位置由 `SixSenseSkill.Heard` 在 HUD 绘制之外调用 `WorldToScreen` 算出，得到实际像素坐标；随后 `UCanvas::DrawPlayerInfo` 在 HUD 绘制中使用它，又被 `HudScale` 放大一次（2160 行高时为 4.5 倍），绝大多数落到屏幕外。另外原版每画一帧固定扣 0.025，高刷新率下消失过快
-- **修复进展**：插件把这一处坐标换算成 HUD 单位，并让淡出速度按 60 帧计时；待实机复测
+- **修复进展**：插件把这一处坐标换算成 HUD 单位，并让淡出速度按 60 帧计时。实机显示的 `TAP` 实际取自图标合集 `XIIIMenu/HUD.HudIcons` 左下角，此前只重绘了 `SFX.sonvisual`，现已一并改为“嗒”
 
 ## XCN-4 全量译文尚未完成逐场景人工审校
 

@@ -45036,9 +45036,9 @@
      "op": "inpaint",
      "alpha": true,
      "box": [
-      2,
+      0,
       22,
-      62,
+      64,
       42
      ]
     },
@@ -48843,18 +48843,18 @@
     {
      "op": "ctext",
      "box": [
+      1,
       2,
-      3,
-      62,
-      62
+      63,
+      63
      ],
      "text": "嗒",
      "fill": "#ffffff",
      "hand": {
       "skeleton": "sans",
       "pen": "square",
-      "weight": 0.15,
-      "slant": 0.12,
+      "weight": 0.1,
+      "slant": 0.1,
       "jitter": [
        0,
        0.05,
@@ -48864,7 +48864,58 @@
       "cover_max": 0.5
      },
      "outline": {
-      "width": 1.6,
+      "width": 1.4,
+      "color": "#000000"
+     },
+     "tracking": 0.0,
+     "line_gap": -0.05,
+     "angle": -5
+    }
+   ]
+  },
+  {
+   "package": "XIIIMenu",
+   "tiles": [
+    [
+     "HUD.HudIcons"
+    ]
+   ],
+   "ops": [
+    {
+     "op": "inpaint",
+     "alpha": true,
+     "box": [
+      0,
+      64,
+      64,
+      128
+     ]
+    },
+    {
+     "op": "ctext",
+     "box": [
+      1,
+      66,
+      63,
+      127
+     ],
+     "text": "嗒",
+     "fill": "#ffffff",
+     "hand": {
+      "skeleton": "sans",
+      "pen": "square",
+      "weight": 0.1,
+      "slant": 0.1,
+      "jitter": [
+       0,
+       0.05,
+       6
+      ],
+      "bounce": 0.03,
+      "cover_max": 0.5
+     },
+     "outline": {
+      "width": 1.4,
       "color": "#000000"
      },
      "tracking": 0.0,
