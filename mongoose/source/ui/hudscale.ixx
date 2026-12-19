@@ -201,13 +201,32 @@ static void __fastcall DrawLine(uint8_t* pThis, void*, float fX1, float fY1, flo
 
 // WorldToScreen projects through the viewport, not the canvas, so it answers real pixels whatever
 // the canvas reports and the HUD pass would scale script's target boxes again. Handed pass units.
+//
+// The sixth sense footsteps are projected while the enemy's noise is heard, outside the pass, and
+// only drawn later by UCanvas::DrawPlayerInfo, inside it. Left in real pixels they were scaled on
+// the way out and landed off screen, so that one caller gets pass units as well.
 static SafetyHookInline shWorldToScreen{};
+static const char* (__thiscall* pGetName)(void*) = nullptr;
+static constexpr auto nOffsetFrameObject = 0x08;    // FFrame
+static constexpr auto nOffsetClass = 0x24;          // UObject
+
+static bool IsSixSense(void* pStack)
+{
+    if (!pStack || !pGetName)
+        return false;
+
+    auto pCaller = *reinterpret_cast<uint8_t**>(static_cast<uint8_t*>(pStack) + nOffsetFrameObject);
+    auto pClass = pCaller ? *reinterpret_cast<void**>(pCaller + nOffsetClass) : nullptr;
+    auto szName = pClass ? pGetName(pClass) : nullptr;
+
+    return szName && !strcmp(szName, "SixSenseSkill");
+}
 
 static void __fastcall WorldToScreen(uint8_t* pThis, void*, void* pStack, float* pResult)
 {
     shWorldToScreen.thiscall<void>(pThis, pStack, pResult);
 
-    if (!pResult || !bHudPass.load())
+    if (!pResult || (!bHudPass.load() && !IsSixSense(pStack)))
         return;
 
     const auto fScale = fHudScale.load();
@@ -851,8 +870,32 @@ static void __fastcall GuiPostRender(uint8_t* pMaster, void*, uint8_t* pCanvas)
     RestoreBox(pCanvas, saved);
 }
 
+// DrawPlayerInfo takes a fixed 0.025 off each footstep every time it draws, 40 frames whatever the
+// frame rate, so they are gone in a blink on a fast monitor. The load is repointed here and the
+// amount follows the clock at the authored 60 fps. Never above stock.
+static constexpr auto fStockSixSenseFade = 0.025f;
+static constexpr auto fAuthoredFrameRate = 60.0f;
+static float fSixSenseFade = fStockSixSenseFade;
+
+static void UpdateSixSenseFade()
+{
+    static LARGE_INTEGER liFreq{}, liLast{};
+    if (!liFreq.QuadPart)
+        QueryPerformanceFrequency(&liFreq);
+
+    LARGE_INTEGER liNow{};
+    QueryPerformanceCounter(&liNow);
+
+    const auto fDelta = static_cast<float>(static_cast<double>(liNow.QuadPart - liLast.QuadPart) / liFreq.QuadPart);
+    liLast = liNow;
+
+    fSixSenseFade = fStockSixSenseFade * std::clamp(fDelta * fAuthoredFrameRate, 0.0f, 1.0f);
+}
+
 static void __fastcall HudPostRender(uint8_t* pHud, void*, uint8_t* pCanvas)
 {
+    UpdateSixSenseFade();
+
     // The HUD lays out against the whole screen, so inside the interface pass the real values go
     // back for its length.
     const auto bRestoreBox = pCanvas && bGuiClamped.load();
@@ -882,6 +925,7 @@ static void __fastcall HudPostRender(uint8_t* pHud, void*, uint8_t* pCanvas)
     // Nothing to gain below the height the art was drawn at.
     if (fClipY <= fAuthoredHeight)
     {
+        fHudScale = 1.0f;
         shHudPostRender.thiscall<void>(pHud, pCanvas);
         ReClamp();
         return;
@@ -1031,6 +1075,20 @@ static void InitEngine()
 
     if (auto pWorldToScreen = GetProcAddress(hEngine, "?execWorldToScreen@UInteraction@@QAEXAAUFFrame@@QAX@Z"))
         shWorldToScreen = safetyhook::create_inline(pWorldToScreen, WorldToScreen);
+
+    if (auto hCore = GetModuleHandleW(L"Core.dll"))
+        pGetName = reinterpret_cast<decltype(pGetName)>(GetProcAddress(hCore, "?GetName@UObject@@QBEPBDXZ"));
+
+    if (!shWorldToScreen || !pGetName)
+        LogWarn("HudScale: the sixth sense footsteps could not be placed, they are drawn off screen");
+
+    // FLD [EDI+EAX*4+0x300] / MOV ECX,EAX / FSUB [0.025]: the fade at the end of the footstep loop.
+    auto patternSixSense = module_pattern(L"Engine.dll", "D9 84 87 00 03 00 00 8B C8 D8 25");
+
+    if (!patternSixSense.empty())
+        injector::WriteMemory(patternSixSense.get_first(11), &fSixSenseFade, true);
+    else
+        LogWarn("HudScale: the sixth sense fade was not found, footsteps fade faster at high frame rates");
 
     if (auto pSetOrigin = GetProcAddress(hEngine, "?execSetOrigin@UCanvas@@QAEXAAUFFrame@@QAX@Z"))
         shSetOrigin = safetyhook::create_inline(pSetOrigin, SetOrigin);
